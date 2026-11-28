@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-28T17:37:38Z",
+ "updated": "2026-11-28T23:44:54Z",
  "gear": [
   {
    "brand": "SOLAKAKA",
@@ -129,15 +129,6 @@
   },
   {
    "brand": "Satechi",
-   "name": "Slim EX3 Wireless Keyboard",
-   "price": 48.99,
-   "was": 69.99,
-   "off": 30,
-   "url": "https://satechi.pxf.io/c/8059330/3856653/50830?prodsku=8546727723096&u=https%3A%2F%2Fsatechi.com%2Fproducts%2Fslim-ex3-wireless-keyboard&intsrc=APIG_32670",
-   "img": "https://cdn.shopify.com/s/files/1/1520/4366/files/slim-ex3-wireless-keyboard-satechi-853405.webp?v=1766771020"
-  },
-  {
-   "brand": "Satechi",
    "name": "Slim EX1 Wireless Keyboard",
    "price": 34.99,
    "was": 49.99,
@@ -146,13 +137,13 @@
    "img": "https://cdn.shopify.com/s/files/1/1520/4366/files/slim-ex1-wireless-keyboard-satechi-879769.webp?v=1770747426"
   },
   {
-   "brand": "SOLAKAKA",
-   "name": "SOLAKAKA A99 Pro Mechanical Keyboard",
-   "price": 69.99,
-   "was": 99.99,
+   "brand": "Satechi",
+   "name": "Slim EX3 Wireless Keyboard",
+   "price": 48.99,
+   "was": 69.99,
    "off": 30,
-   "url": "https://solakaka.sjv.io/c/8059330/4088125/59170?prodsku=10921453912367&u=https%3A%2F%2Fsolakaka.com%2Fproducts%2Fsolakaka-a99-pro-mechanical-keyboard&intsrc=APIG_37975",
-   "img": "https://cdn.shopify.com/s/files/1/0910/3661/4959/files/a99-pro-zhutu-brown.jpg?v=1792651068"
+   "url": "https://satechi.pxf.io/c/8059330/3856653/50830?prodsku=8546727723096&u=https%3A%2F%2Fsatechi.com%2Fproducts%2Fslim-ex3-wireless-keyboard&intsrc=APIG_32670",
+   "img": "https://cdn.shopify.com/s/files/1/1520/4366/files/slim-ex3-wireless-keyboard-satechi-853405.webp?v=1766771020"
   },
   {
    "brand": "SOLAKAKA",
@@ -162,6 +153,15 @@
    "off": 30,
    "url": "https://solakaka.sjv.io/c/8059330/4088125/59170?prodsku=10464499859759&u=https%3A%2F%2Fsolakaka.com%2Fproducts%2Fsolakaka-ki75-gaming-keyboard&intsrc=APIG_37975",
    "img": "https://cdn.shopify.com/s/files/1/0910/3661/4959/files/Ki75WirelessKeyboard.png?v=1792119354"
+  },
+  {
+   "brand": "SOLAKAKA",
+   "name": "SOLAKAKA A99 Pro Mechanical Keyboard",
+   "price": 69.99,
+   "was": 99.99,
+   "off": 30,
+   "url": "https://solakaka.sjv.io/c/8059330/4088125/59170?prodsku=10921453912367&u=https%3A%2F%2Fsolakaka.com%2Fproducts%2Fsolakaka-a99-pro-mechanical-keyboard&intsrc=APIG_37975",
+   "img": "https://cdn.shopify.com/s/files/1/0910/3661/4959/files/a99-pro-zhutu-brown.jpg?v=1792651068"
   },
   {
    "brand": "SOLAKAKA",
@@ -244,6 +244,14 @@
    "img": "https://cdn.loaded.com/500x706/media/catalog/product/m/o/monster_hunter_wilds_1.png"
   },
   {
+   "name": "Cyberpunk 2077: Ultimate Edition PC (GOG)",
+   "price": 27.89,
+   "was": 79.79,
+   "off": 65,
+   "url": "https://go.loaded.com/c/8059330/1625317/18216?prodsku=CPK77UEPC_GOG&u=https%3A%2F%2Fwww.loaded.com%2Fcyberpunk-2077-ultimate-edition-pc-gog%3F__currency%3Dusd&intsrc=APIG_12134",
+   "img": "https://cdn.loaded.com/500x706/media/catalog/product/c/y/cyberpunk_gog.png"
+  },
+  {
    "name": "Borderlands 4 PC",
    "price": 32.99,
    "was": 69.99,
@@ -258,6 +266,14 @@
    "off": 43,
    "url": "https://go.loaded.com/c/8059330/1625317/18216?prodsku=BF6EAPC&u=https%3A%2F%2Fwww.loaded.com%2Fbattlefield-6-pc-eaapp%3F__currency%3Dusd&intsrc=APIG_12134",
    "img": "https://cdn.loaded.com/500x706/media/catalog/product/b/a/battlefield_6_pc_cdkeys_1.png"
+  },
+  {
+   "name": "Black Myth: Wukong Digital Deluxe Edition PC",
+   "price": 44.49,
+   "was": 69.99,
+   "off": 36,
+   "url": "https://go.loaded.com/c/8059330/1625317/18216?prodsku=BCKMWGDEPC&u=https%3A%2F%2Fwww.loaded.com%2Fblack-myth-wukong-digital-deluxe-edition-pc-steam%3F__currency%3Dusd&intsrc=APIG_12134",
+   "img": "https://cdn.loaded.com/500x706/media/catalog/product/b/l/black_myth_wukong_de.jpg"
   },
   {
    "name": "Hogwarts Legacy PC",
@@ -340,14 +356,6 @@
    "img": "https://cdn.loaded.com/500x706/media/catalog/product/h/e/helldivers_2.png"
   },
   {
-   "name": "DOOM VFR PC",
-   "price": 3.99,
-   "was": 26.59,
-   "off": 85,
-   "url": "https://go.loaded.com/c/8059330/1625317/18216?prodsku=DOOMVRPC&u=https%3A%2F%2Fwww.loaded.com%2Fdoom-vfr-pc-steam-cd-key%3F__currency%3Dusd&intsrc=APIG_12134",
-   "img": "https://cdn.loaded.com/500x706/media/catalog/product/d/o/doom_vfr_pc.jpg"
-  },
-  {
    "name": "Silent Hill Homecoming PC",
    "price": 2.69,
    "was": 23.89,
@@ -364,20 +372,20 @@
    "img": "https://cdn.loaded.com/500x706/media/catalog/product/n/e/new_project_7__2.jpg"
   },
   {
+   "name": "Assassin's Creed Revelations PC",
+   "price": 4.79,
+   "was": 16.59,
+   "off": 71,
+   "url": "https://go.loaded.com/c/8059330/1625317/18216?prodsku=3307215588277&u=https%3A%2F%2Fwww.loaded.com%2Fassassin-s-creed-revelations-pc%3F__currency%3Dusd&intsrc=APIG_12134",
+   "img": "https://cdn.loaded.com/500x706/media/catalog/product/a/s/assassin_s_creed_revelations_pc.png"
+  },
+  {
    "name": "Final Fantasy XIII PC",
    "price": 5.69,
    "was": 14.59,
    "off": 61,
    "url": "https://go.loaded.com/c/8059330/1625317/18216?prodsku=FINALFANT13PC&u=https%3A%2F%2Fwww.loaded.com%2Ffinal-fantasy-xiii-pc-steam%3F__currency%3Dusd&intsrc=APIG_12134",
    "img": "https://cdn.loaded.com/500x706/media/catalog/product/f/i/final_fantasy_xiii_pc.jpg"
-  },
-  {
-   "name": "Final Fantasy III PC",
-   "price": 5.69,
-   "was": 14.59,
-   "off": 61,
-   "url": "https://go.loaded.com/c/8059330/1625317/18216?prodsku=FINALFANT3PC&u=https%3A%2F%2Fwww.loaded.com%2Ffinal-fantasy-3-pc-steam%3F__currency%3Dusd&intsrc=APIG_12134",
-   "img": "https://cdn.loaded.com/500x706/media/catalog/product/f/f/ffcover_1_.jpg"
   },
   {
    "name": "Assassin's Creed 2 PC",
