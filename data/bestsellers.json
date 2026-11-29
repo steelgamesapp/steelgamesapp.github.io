@@ -1,5 +1,5 @@
 {
-"updated": "2026-11-29T03:02:25Z",
+"updated": "2026-11-29T13:21:11Z",
 "source": "Amazon Best Sellers: PC Games & Accessories",
 "items": [
 {
@@ -130,21 +130,21 @@
 },
 {
 "rank": 18,
-"asin": "B0BGJT87N2",
-"name": "Razer Naga V2 HyperSpeed Wireless MMO Gaming Mouse, 400 Hr Battery, Black | 19 Programmable Buttons, HyperScroll Technology,",
-"short": "Razer Naga V2 HyperSpeed Wireless MMO Gaming Mouse",
-"img": "https://images-na.ssl-images-amazon.com/images/I/61YULkQowXL._AC_SL400_.jpg",
-"url": "https://www.amazon.com/dp/B0BGJT87N2?tag=steelgames-20",
-"kind": "mouse"
-},
-{
-"rank": 19,
 "asin": "B0C7GW9F88",
 "name": "GameSir G7 SE Wired Controller for Xbox Series X|S, Xbox One & Windows 10/11, Plug and Play Gaming Gamepad with Hall Effect J",
 "short": "GameSir G7 SE Wired Controller for Xbox Series X|S",
 "img": "https://images-na.ssl-images-amazon.com/images/I/51iXILIT27L._AC_SL400_.jpg",
 "url": "https://www.amazon.com/dp/B0C7GW9F88?tag=steelgames-20",
 "kind": "controller"
+},
+{
+"rank": 19,
+"asin": "B0BGJT87N2",
+"name": "Razer Naga V2 HyperSpeed Wireless MMO Gaming Mouse, 400 Hr Battery, Black | 19 Programmable Buttons, HyperScroll Technology,",
+"short": "Razer Naga V2 HyperSpeed Wireless MMO Gaming Mouse",
+"img": "https://images-na.ssl-images-amazon.com/images/I/61YULkQowXL._AC_SL400_.jpg",
+"url": "https://www.amazon.com/dp/B0BGJT87N2?tag=steelgames-20",
+"kind": "mouse"
 },
 {
 "rank": 20,
@@ -193,20 +193,20 @@
 },
 {
 "rank": 25,
-"asin": "B074NBSF9N",
-"name": "HyperX Cloud Alpha - Gaming Headset, Dual Chamber Drivers, Legendary Comfort, Aluminum Frame, Detachable Microphone, Works on",
-"short": "HyperX Cloud Alpha",
-"img": "https://images-na.ssl-images-amazon.com/images/I/71++S+DNJ+L._AC_SL400_.jpg",
-"url": "https://www.amazon.com/dp/B074NBSF9N?tag=steelgames-20",
-"kind": "headset"
-},
-{
-"rank": 26,
 "asin": "B0FRPH94LH",
 "name": "SteelSeries Arctis Nova 7X Wireless Gen 2 Gaming Headset - Black | Real-Time App Control, 50+ HR Play, Neodymium Drivers, Mix",
 "short": "SteelSeries Arctis Nova 7X Wireless Gen 2 Gaming Headset",
 "img": "https://images-na.ssl-images-amazon.com/images/I/71wGjrmGo6L._AC_SL400_.jpg",
 "url": "https://www.amazon.com/dp/B0FRPH94LH?tag=steelgames-20",
+"kind": "headset"
+},
+{
+"rank": 26,
+"asin": "B074NBSF9N",
+"name": "HyperX Cloud Alpha - Gaming Headset, Dual Chamber Drivers, Legendary Comfort, Aluminum Frame, Detachable Microphone, Works on",
+"short": "HyperX Cloud Alpha",
+"img": "https://images-na.ssl-images-amazon.com/images/I/71++S+DNJ+L._AC_SL400_.jpg",
+"url": "https://www.amazon.com/dp/B074NBSF9N?tag=steelgames-20",
 "kind": "headset"
 },
 {
