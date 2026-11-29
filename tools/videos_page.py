@@ -20,7 +20,7 @@ DATA = json.load(open(os.path.join(ROOT, "data", "videos.json")))
 OUT = os.path.join(ROOT, "s", "index.html")
 e = html.escape
 
-TOPICS = {"mouse": "Mice", "fps": "Shooter settings", "pc": "PC and Windows", "console": "PS5 and Xbox", "monitor": "Monitors"}
+TOPICS = {"mouse": "Mice", "fps": "Shooter settings", "pc": "PC and Windows", "console": "PS5 and Xbox", "monitor": "Monitors", "headset": "Headsets"}
 PRIME = "https://www.amazon.com/amazonprime?tag=" + gs.TAG
 
 BRAND_IMG = {(c["brand"], it["handle"]): it.get("img", "") for c in gs.DATA["brand_cats"] for it in c["items"]}
