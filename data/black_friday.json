@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-29T17:57:48Z",
+ "updated": "2026-11-29T20:53:49Z",
  "gear": [
   {
    "brand": "SOLAKAKA",
@@ -56,6 +56,15 @@
    "img": "https://cdn.shopify.com/s/files/1/0303/9805/4531/files/C3_Pro_Black_A4_Pro_Main_Image_01_Product_image_front.png?v=1793932617"
   },
   {
+   "brand": "AutoFull",
+   "name": "AutoFull G7 Ergonomic Gaming Chair",
+   "price": 455.99,
+   "was": 699.99,
+   "off": 35,
+   "url": "https://go.sjv.io/c/8059330/2860735/32662?prodsku=8752318054649&u=https%3A%2F%2Fwww.autofull.com%2Fproducts%2Fautofull-g7&intsrc=APIG_22782",
+   "img": "https://cdn.shopify.com/s/files/1/0303/9805/4531/files/G7_RGB_Main_Image_03_Product_image_Back_webp_37ab08d6-1767-4bdc-b50c-371024947795.webp?v=1778408723"
+  },
+  {
    "brand": "SOLAKAKA",
    "name": "SOLAKAKA Z2 Dual 8K Polling Rate Lightweight Gaming Mouse",
    "price": 45.99,
@@ -81,15 +90,6 @@
    "off": 33,
    "url": "https://go.sjv.io/c/8059330/2860735/32662?prodsku=8947849101561&u=https%3A%2F%2Fwww.autofull.com%2Fproducts%2Fg7-gaming-chair-and-a4-pro-desk-chair-combo-%25F0%259F%2592%25A5combo-off&intsrc=APIG_22782",
    "img": "https://cdn.shopify.com/s/files/1/0303/9805/4531/files/20251109-151002.jpg?v=1762672486"
-  },
-  {
-   "brand": "AutoFull",
-   "name": "AutoFull G7 Ergonomic Gaming Chair",
-   "price": 455.99,
-   "was": 669.99,
-   "off": 32,
-   "url": "https://go.sjv.io/c/8059330/2860735/32662?prodsku=10254852358393&u=https%3A%2F%2Fwww.autofull.com%2Fproducts%2Fautofull-g7-ergonomic-gaming-chair-1&intsrc=APIG_22782",
-   "img": "https://cdn.shopify.com/s/files/1/0303/9805/4531/files/G7_RGB_Main_Image_03_Product_image_Back_webp_37ab08d6-1767-4bdc-b50c-371024947795.webp?v=1778408723"
   },
   {
    "brand": "AutoFull",
@@ -129,21 +129,21 @@
   },
   {
    "brand": "Satechi",
-   "name": "Slim EX3 Wireless Keyboard",
-   "price": 48.99,
-   "was": 69.99,
-   "off": 30,
-   "url": "https://satechi.pxf.io/c/8059330/3856653/50830?prodsku=8546727723096&u=https%3A%2F%2Fsatechi.com%2Fproducts%2Fslim-ex3-wireless-keyboard&intsrc=APIG_32670",
-   "img": "https://cdn.shopify.com/s/files/1/1520/4366/files/slim-ex3-wireless-keyboard-satechi-853405.webp?v=1766771020"
-  },
-  {
-   "brand": "Satechi",
    "name": "Slim EX1 Wireless Keyboard",
    "price": 34.99,
    "was": 49.99,
    "off": 30,
    "url": "https://satechi.pxf.io/c/8059330/3856653/50830?prodsku=8546716188760&u=https%3A%2F%2Fsatechi.com%2Fproducts%2Fslim-ex1-wireless-keyboard&intsrc=APIG_32670",
    "img": "https://cdn.shopify.com/s/files/1/1520/4366/files/slim-ex1-wireless-keyboard-satechi-879769.webp?v=1770747426"
+  },
+  {
+   "brand": "Satechi",
+   "name": "Slim EX3 Wireless Keyboard",
+   "price": 48.99,
+   "was": 69.99,
+   "off": 30,
+   "url": "https://satechi.pxf.io/c/8059330/3856653/50830?prodsku=8546727723096&u=https%3A%2F%2Fsatechi.com%2Fproducts%2Fslim-ex3-wireless-keyboard&intsrc=APIG_32670",
+   "img": "https://cdn.shopify.com/s/files/1/1520/4366/files/slim-ex3-wireless-keyboard-satechi-853405.webp?v=1766771020"
   },
   {
    "brand": "SOLAKAKA",
@@ -396,20 +396,20 @@
    "img": "https://cdn.loaded.com/500x706/media/catalog/product/a/s/assassin_s_creed_revelations_pc.png"
   },
   {
+   "name": "Final Fantasy III PC",
+   "price": 5.69,
+   "was": 14.59,
+   "off": 61,
+   "url": "https://go.loaded.com/c/8059330/1625317/18216?prodsku=FINALFANT3PC&u=https%3A%2F%2Fwww.loaded.com%2Ffinal-fantasy-3-pc-steam%3F__currency%3Dusd&intsrc=APIG_12134",
+   "img": "https://cdn.loaded.com/500x706/media/catalog/product/f/f/ffcover_1_.jpg"
+  },
+  {
    "name": "Assassin's Creed 2 PC",
    "price": 3.29,
    "was": 13.29,
    "off": 75,
    "url": "https://go.loaded.com/c/8059330/1625317/18216?prodsku=ASSNSCR2PC&u=https%3A%2F%2Fwww.loaded.com%2Fassassins-creed-2-uplay-pc%3F__currency%3Dusd&intsrc=APIG_12134",
    "img": "https://cdn.loaded.com/500x706/media/catalog/product/a/s/assassins-creed-2-pc-cover-cdkeys.jpg"
-  },
-  {
-   "name": "Final Fantasy VII PC",
-   "price": 5.69,
-   "was": 13.29,
-   "off": 57,
-   "url": "https://go.loaded.com/c/8059330/1625317/18216?prodsku=FINALFAN7PC&u=https%3A%2F%2Fwww.loaded.com%2Ffinal-fantasy-vii-pc-steam%3F__currency%3Dusd&intsrc=APIG_12134",
-   "img": "https://cdn.loaded.com/500x706/media/catalog/product/f/i/final_fantasy_vii.png"
   }
  ],
  "cards": [
@@ -424,12 +424,12 @@
   },
   {
    "card": "Xbox",
-   "face": 50,
+   "face": 15,
    "store": "Kinguin",
-   "usd": 46.41,
+   "usd": 12.98,
    "approx": true,
-   "off": 7,
-   "url": "https://kinguin.sjv.io/c/8059330/3856237/50048?prodsku=7234&u=https%3A%2F%2Fwww.kinguin.net%2Fen%2Fcategory%2F7234%2Fxbox-live-usd-50-prepaid-card-us%3Fnosalesbooster%3D1%26currency%3DUSD&intsrc=APIG_32658&subId1=site-bf-card-xbox50-kinguin"
+   "off": 13,
+   "url": "https://kinguin.sjv.io/c/8059330/3856237/50048?prodsku=6319&u=https%3A%2F%2Fwww.kinguin.net%2Fen%2Fcategory%2F6319%2Fxbox-live-usd-15-prepaid-card-us%3Fnosalesbooster%3D1%26currency%3DUSD&intsrc=APIG_32658&subId1=site-bf-card-xbox15-kinguin"
   },
   {
    "card": "Nintendo eShop",
@@ -478,12 +478,12 @@
   },
   {
    "card": "Xbox",
-   "face": 15,
-   "store": "Kinguin",
-   "usd": 14.26,
-   "approx": true,
+   "face": 20,
+   "store": "Loaded",
+   "usd": 18.99,
+   "approx": false,
    "off": 5,
-   "url": "https://kinguin.sjv.io/c/8059330/3856237/50048?prodsku=6319&u=https%3A%2F%2Fwww.kinguin.net%2Fen%2Fcategory%2F6319%2Fxbox-live-usd-15-prepaid-card-us%3Fnosalesbooster%3D1%26currency%3DUSD&intsrc=APIG_32658&subId1=site-bf-card-xbox15-kinguin"
+   "url": "https://go.loaded.com/c/8059330/1625317/18216?prodsku=CDK0624513975&u=https%3A%2F%2Fwww.loaded.com%2Fxbox-gift-card-20-usd%3F__currency%3Dusd&intsrc=APIG_12134&subId1=site-bf-card-xbox20-loaded"
   }
  ]
 }
