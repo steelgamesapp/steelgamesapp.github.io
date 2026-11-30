@@ -227,6 +227,15 @@ JS = """<script>
 </script>"""
 
 
+def shorts_picks():
+    """Gear from our Cyber Monday Shorts: entries in data/videos.json marked "cm": true with an Amazon pick."""
+    try:
+        vids = json.load(open(os.path.join(ROOT, "data", "videos.json")))["videos"]
+    except Exception:
+        return []
+    return [v for v in vids if v.get("cm") and v.get("pick", {}).get("amazon")]
+
+
 def page(d):
     today = date.today()
     bf_on = today <= date(2026, 12, 1)
@@ -249,6 +258,13 @@ def page(d):
     stores = "".join(f'<div class="bf-st"><b>{e(s["name"])}</b><span class="fine">{e(s["what"])}</span>'
                      f'<a href="{e(s["url"])}" target="_blank" rel="sponsored nofollow noopener" data-bf="store">{e(s["btn"])} &#8599;</a></div>'
                      for s in STORE_SALES)
+    sp = shorts_picks()
+    shorts_html = "".join(f'<div class="bf-st"><b>#{v["n"]} {e(v["pick"]["name"])}</b><span class="fine">{e(v["pick"]["why"])}</span>'
+                          f'<a href="https://www.amazon.com/dp/{e(v["pick"]["amazon"])}?tag=steelgames-20" target="_blank" rel="sponsored nofollow noopener" data-bf="short">Check today&#x27;s price on Amazon &#8599;</a></div>'
+                          for v in sp)
+    shorts_sec = (f'<section class="bf-sec" id="shorts"><h2>Deals from our Cyber Monday Shorts</h2>'
+                  f'<p>The gear from our latest Shorts. <a href="/s/">See the gear from every video</a>.</p>'
+                  f'<div class="bf-store">{shorts_html}</div></section>\n') if sp else ""
     upd = d.get("updated", "")
     body = f"""<main id="main"><div class="wrap">
 <section class="bf-hero">
@@ -256,9 +272,9 @@ def page(d):
 <h1>{e(title)}</h1>
 <p class="lede">Real sale prices on gaming gear, PC games and gift cards, pulled live from each store's own product feed and checked every few hours. Every deal shows the store's own list price next to the sale price.</p>
 <span class="bf-count">{e(count_label)} <b id="bfLeft"></b></span>
-<nav class="bf-jump" aria-label="Jump to"><a href="#gear">Gear deals ({len(gear)})</a><a href="#games">PC game deals ({len(d.get("games", []))})</a><a href="#cards">Gift cards</a><a href="#stores">Store-wide sales</a><a href="/s/">Gear from our videos</a></nav>
+<nav class="bf-jump" aria-label="Jump to">{'<a href="#shorts">From our Shorts</a>' if sp else ''}<a href="#gear">Gear deals ({len(gear)})</a><a href="#games">PC game deals ({len(d.get("games", []))})</a><a href="#cards">Gift cards</a><a href="#stores">Store-wide sales</a><a href="/s/">Gear from our videos</a></nav>
 </section>
-<section class="bf-sec" id="gear"><h2>Gaming gear on sale</h2>
+{shorts_sec}<section class="bf-sec" id="gear"><h2>Gaming gear on sale</h2>
 <p>Keyboards, mice, chairs, monitors, audio and lights from brands we work with, sorted by the biggest discount.</p>
 <div class="bf-chips" id="bfChips" role="group" aria-label="Filter gear">{chips}</div>
 <div class="bf-grid" id="bfGear">{gear_html or '<p class="fine">Gear deals are loading. Check back in a few hours.</p>'}</div></section>

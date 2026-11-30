@@ -33,6 +33,12 @@
      "pick": {"name": "Razer BlackShark V2 X Headset", "amazon": "B086PKMZ21", "why": "A light, budget esports headset. Hearing footsteps matters in Apex."},
      "alt": {"name": "Redragon H510 Zeus Headset", "brand": "Redragon", "handle": "h510-zeus", "why": "Budget wired headset with 7.1 surround on PC."}},
     {"n": 14, "title": "Valorant Settings: Low Input Lag First", "topic": "fps", "tip": "Lowest input lag settings first, then raw input and a low sensitivity.",
-     "pick": {"name": "Redragon Vampire Elite M686", "brand": "Redragon", "handle": "vampire-elite-m686", "why": "Wireless mouse with a budget price for tactical shooters."}}
-  ]
+     "pick": {"name": "Redragon Vampire Elite M686", "brand": "Redragon", "handle": "vampire-elite-m686", "why": "Wireless mouse with a budget price for tactical shooters."}},
+    {"n": 15, "title": "Cyber Monday: Razer BlackShark V2 Pro", "topic": "headset", "cm": true, "tip": "A wireless headset with a detachable mic and up to 70 hours of battery. Sale prices change fast, so check today's price before you buy.",
+     "pick": {"name": "Razer BlackShark V2 Pro (2023)", "amazon": "B0BY1FXC9N", "why": "Light wireless headset with a clear detachable mic for PC, PS5 and Switch 2."}},
+    {"n": 16, "title": "Cyber Monday: Logitech G Pro X Superlight 2 DEX SE", "topic": "mouse", "cm": true, "tip": "A 60 g right-handed wireless mouse built for shooters. Sale prices change fast, so check today's price before you buy.",
+     "pick": {"name": "Logitech G Pro X Superlight 2 DEX SE", "amazon": "B0H8B81P61", "why": "About 60 g with a pro-grade sensor and a shape made for right-handed grips."}},
+    {"n": 17, "title": "Cyber Monday: Logitech G502 Lightspeed", "topic": "mouse", "cm": true, "tip": "The wireless G502 with 11 programmable buttons and adjustable weights. Sale prices change fast, so check today's price before you buy.",
+     "pick": {"name": "Logitech G502 Lightspeed Wireless", "amazon": "B07QKC4WWD", "why": "Lots of buttons for MMO and shooter binds, with weights you can tune."}}
+]
 }

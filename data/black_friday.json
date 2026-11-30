@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-28T07:59:38Z",
+ "updated": "2026-11-30T13:50:29Z",
  "gear": [
   {
    "brand": "SOLAKAKA",
@@ -29,15 +29,6 @@
    "img": "https://cdn.shopify.com/s/files/1/0303/9805/4531/files/gaming_chair_1_c5f546de-af69-4926-b5e4-a859ea893772.jpg?v=1777458714"
   },
   {
-   "brand": "AutoFull",
-   "name": "AutoFull G7 RGB Ergonomic Gaming Chair",
-   "price": 471.99,
-   "was": 799.99,
-   "off": 41,
-   "url": "https://go.sjv.io/c/8059330/2860735/32662?prodsku=48259707633913&u=https%3A%2F%2Fwww.autofull.com%2Fproducts%2Fautofull-g7-rgb-ergonomic-gaming-chair&intsrc=APIG_22782",
-   "img": "https://cdn.shopify.com/s/files/1/0303/9805/4531/files/G7_RGB_MainImage_03_41abd7e1-be56-4dba-b398-b5283ab185b3.png?v=1778730828"
-  },
-  {
    "brand": "SOLAKAKA",
    "name": "SOLAKAKA AX68 SE Magnetic 68-key Gaming Wired Keyboard",
    "price": 39.99,
@@ -56,15 +47,6 @@
    "img": "https://cdn.shopify.com/s/files/1/0303/9805/4531/files/C3_Pro_Black_A4_Pro_Main_Image_01_Product_image_front.png?v=1793932617"
   },
   {
-   "brand": "AutoFull",
-   "name": "AutoFull G7 Pink Ergonomic Gaming Chair",
-   "price": 455.99,
-   "was": 699.99,
-   "off": 35,
-   "url": "https://go.sjv.io/c/8059330/2860735/32662?prodsku=46556947284217&u=https%3A%2F%2Fwww.autofull.com%2Fproducts%2Fautofull-g7-ergonomic-gaming-chair-pink&intsrc=APIG_22782",
-   "img": "https://cdn.shopify.com/s/files/1/0303/9805/4531/files/20250415-090041_1_aaf1f535-be9e-433a-ac12-0a68bd00f9cc.jpg?v=1755739130"
-  },
-  {
    "brand": "SOLAKAKA",
    "name": "SOLAKAKA Z2 Dual 8K Polling Rate Lightweight Gaming Mouse",
    "price": 45.99,
@@ -72,6 +54,15 @@
    "off": 34,
    "url": "https://solakaka.sjv.io/c/8059330/4088125/59170?prodsku=16242011930927&u=https%3A%2F%2Fsolakaka.com%2Fproducts%2Fsolakaka-z2-tri-mode-mouse&intsrc=APIG_37975",
    "img": "https://cdn.shopify.com/s/files/1/0910/3661/4959/files/z2_1.png?v=1793943256"
+  },
+  {
+   "brand": "AutoFull",
+   "name": "AutoFull G7 RGB Ergonomic Gaming Chair",
+   "price": 471.99,
+   "was": 719.99,
+   "off": 34,
+   "url": "https://go.sjv.io/c/8059330/2860735/32662?prodsku=49026088337657&u=https%3A%2F%2Fwww.autofull.com%2Fproducts%2Fautofull-g7-rgb-ergonomic-gaming-chair-1&intsrc=APIG_22782",
+   "img": "https://cdn.shopify.com/s/files/1/0303/9805/4531/files/G7_RGB_MainImage_03_41abd7e1-be56-4dba-b398-b5283ab185b3.png?v=1778730828"
   },
   {
    "brand": "AutoFull",
@@ -102,6 +93,15 @@
   },
   {
    "brand": "AutoFull",
+   "name": "AutoFull G7 Pink Ergonomic Gaming Chair",
+   "price": 455.99,
+   "was": 669.99,
+   "off": 32,
+   "url": "https://go.sjv.io/c/8059330/2860735/32662?prodsku=49026173141241&u=https%3A%2F%2Fwww.autofull.com%2Fproducts%2Fautofull-g7-ergonomic-gaming-chair-pink-1&intsrc=APIG_22782",
+   "img": "https://cdn.shopify.com/s/files/1/0303/9805/4531/files/20250415-090041_1_aaf1f535-be9e-433a-ac12-0a68bd00f9cc.jpg?v=1755739130"
+  },
+  {
+   "brand": "AutoFull",
    "name": "AutoFull M6 Ultra+ 2.0 Shiatsu Massage Gaming Chair & A4 Pro Gaming Desk Bundle",
    "price": 1319.98,
    "was": 1899.99,
@@ -115,8 +115,8 @@
    "price": 479.99,
    "was": 699.99,
    "off": 31,
-   "url": "https://go.sjv.io/c/8059330/2860735/32662?prodsku=8996768547065&u=https%3A%2F%2Fwww.autofull.com%2Fproducts%2Fm6-ultra-2-0-new-upgraded&intsrc=APIG_22782",
-   "img": "https://cdn.shopify.com/s/files/1/0303/9805/4531/files/M602_MainImage_01_Productimage_front_webp_2e0b5122-4aa4-425a-b6cf-92aee82804d6.webp?v=1778408270"
+   "url": "https://go.sjv.io/c/8059330/2860735/32662?prodsku=9313644282105&u=https%3A%2F%2Fwww.autofull.com%2Fproducts%2Fautofull-m6-ultra-2-ergonomic-gaming-chair&intsrc=APIG_22782",
+   "img": "https://cdn.shopify.com/s/files/1/0303/9805/4531/files/M602_Main_Image_01_Product_image_front_a23d8a92-2184-4bab-9ee6-7288dcac2373.png?v=1787040981"
   },
   {
    "brand": "Satechi",
@@ -129,21 +129,21 @@
   },
   {
    "brand": "Satechi",
-   "name": "Slim LX3 Wired Keyboard",
-   "price": 34.99,
-   "was": 49.99,
-   "off": 30,
-   "url": "https://satechi.pxf.io/c/8059330/3856653/50830?prodsku=8699869954136&u=https%3A%2F%2Fsatechi.com%2Fproducts%2Fslim-lx3-wired-keyboard&intsrc=APIG_32670",
-   "img": "https://cdn.shopify.com/s/files/1/1520/4366/files/SATECHI_Keyboard_BANANABREAD_silver_US_2bcopy.webp?v=1775758574"
-  },
-  {
-   "brand": "Satechi",
    "name": "Slim EX3 Wireless Keyboard",
    "price": 48.99,
    "was": 69.99,
    "off": 30,
    "url": "https://satechi.pxf.io/c/8059330/3856653/50830?prodsku=8546727723096&u=https%3A%2F%2Fsatechi.com%2Fproducts%2Fslim-ex3-wireless-keyboard&intsrc=APIG_32670",
    "img": "https://cdn.shopify.com/s/files/1/1520/4366/files/slim-ex3-wireless-keyboard-satechi-853405.webp?v=1766771020"
+  },
+  {
+   "brand": "Satechi",
+   "name": "Slim LX3 Wired Keyboard",
+   "price": 34.99,
+   "was": 49.99,
+   "off": 30,
+   "url": "https://satechi.pxf.io/c/8059330/3856653/50830?prodsku=8699869954136&u=https%3A%2F%2Fsatechi.com%2Fproducts%2Fslim-lx3-wired-keyboard&intsrc=APIG_32670",
+   "img": "https://cdn.shopify.com/s/files/1/1520/4366/files/SATECHI_Keyboard_BANANABREAD_silver_US_2bcopy.webp?v=1775758574"
   },
   {
    "brand": "SOLAKAKA",
@@ -260,6 +260,14 @@
    "img": "https://cdn.loaded.com/500x706/media/catalog/product/b/a/battlefield_6_pc_cdkeys_1.png"
   },
   {
+   "name": "Black Myth: Wukong Digital Deluxe Edition PC",
+   "price": 44.49,
+   "was": 69.99,
+   "off": 36,
+   "url": "https://go.loaded.com/c/8059330/1625317/18216?prodsku=BCKMWGDEPC&u=https%3A%2F%2Fwww.loaded.com%2Fblack-myth-wukong-digital-deluxe-edition-pc-steam%3F__currency%3Dusd&intsrc=APIG_12134",
+   "img": "https://cdn.loaded.com/500x706/media/catalog/product/b/l/black_myth_wukong_de.jpg"
+  },
+  {
    "name": "Hogwarts Legacy PC",
    "price": 5.29,
    "was": 66.49,
@@ -324,14 +332,6 @@
    "img": "https://cdn.loaded.com/500x706/media/catalog/product/s/i/sims4swe.jpg"
   },
   {
-   "name": "The Sims 4 - Cottage Living PC",
-   "price": 12.59,
-   "was": 46.49,
-   "off": 73,
-   "url": "https://go.loaded.com/c/8059330/1625317/18216?prodsku=TS4CTLVPC&u=https%3A%2F%2Fwww.loaded.com%2Fthe-sims-4-cottage-living-pc-origin%3F__currency%3Dusd&intsrc=APIG_12134",
-   "img": "https://cdn.loaded.com/500x706/media/catalog/product/s/i/sims4cl.jpg"
-  },
-  {
    "name": "The Sims 4 - Get Together PC",
    "price": 11.29,
    "was": 39.99,
@@ -362,6 +362,14 @@
    "off": 81,
    "url": "https://go.loaded.com/c/8059330/1625317/18216?prodsku=5050013388898&u=https%3A%2F%2Fwww.loaded.com%2Fdoom-pc-cd-key-steam%3F__currency%3Dusd&intsrc=APIG_12134",
    "img": "https://cdn.loaded.com/500x706/media/catalog/product/n/e/new_project_7__2.jpg"
+  },
+  {
+   "name": "Assassin's Creed Brotherhood (PC)",
+   "price": 3.69,
+   "was": 16.59,
+   "off": 78,
+   "url": "https://go.loaded.com/c/8059330/1625317/18216?prodsku=3307217926909&u=https%3A%2F%2Fwww.loaded.com%2Fassassin-s-creed-brotherhood-pc%3F__currency%3Dusd&intsrc=APIG_12134",
+   "img": "https://cdn.loaded.com/500x706/media/catalog/product/a/s/assassin_s_creed_brotherhood_pc.png"
   },
   {
    "name": "Assassin's Creed Revelations PC",
@@ -409,25 +417,25 @@
    "card": "Nintendo eShop",
    "face": 10,
    "store": "Kinguin",
-   "usd": 8.23,
+   "usd": 8.19,
    "approx": true,
    "off": 18,
    "url": "https://kinguin.sjv.io/c/8059330/3856237/50048?prodsku=3926&u=https%3A%2F%2Fwww.kinguin.net%2Fen%2Fcategory%2F3926%2Fnintendo-eshop-prepaid-card-usd-10-us-key%3Fnosalesbooster%3D1%26currency%3DUSD&intsrc=APIG_32658&subId1=site-bf-card-nintendo10-kinguin"
   },
   {
-   "card": "Nintendo eShop",
-   "face": 35,
-   "store": "Gameseal",
-   "usd": 32.51,
+   "card": "Xbox",
+   "face": 50,
+   "store": "Kinguin",
+   "usd": 46.73,
    "approx": true,
    "off": 7,
-   "url": "https://impact.gameseal.com/c/8059330/3722709/25825?prodsku=1004&u=https%3A%2F%2Fgameseal.com%2Fnintendo-eshop-card-35-usd-key-united-states%3Fcurrency%3DUSD&intsrc=APIG_29769&subId1=site-bf-card-nintendo35-gameseal"
+   "url": "https://kinguin.sjv.io/c/8059330/3856237/50048?prodsku=7234&u=https%3A%2F%2Fwww.kinguin.net%2Fen%2Fcategory%2F7234%2Fxbox-live-usd-50-prepaid-card-us%3Fnosalesbooster%3D1%26currency%3DUSD&intsrc=APIG_32658&subId1=site-bf-card-xbox50-kinguin"
   },
   {
    "card": "Xbox",
    "face": 10,
    "store": "Kinguin",
-   "usd": 9.37,
+   "usd": 9.39,
    "approx": true,
    "off": 6,
    "url": "https://kinguin.sjv.io/c/8059330/3856237/50048?prodsku=11097&u=https%3A%2F%2Fwww.kinguin.net%2Fen%2Fcategory%2F11097%2Fxbox-live-us-10-usd-prepaid%3Fnosalesbooster%3D1%26currency%3DUSD&intsrc=APIG_32658&subId1=site-bf-card-xbox10-kinguin"
@@ -454,7 +462,7 @@
    "card": "Roblox",
    "face": 50,
    "store": "Gameseal",
-   "usd": 46.76,
+   "usd": 46.82,
    "approx": false,
    "off": 6,
    "url": "https://impact.gameseal.com/c/8059330/3035464/25825?prodsku=48597&u=https%3A%2F%2Fgameseal.com%2Froblox-card-50-usd-key-united-states%3Fcurrency%3DUSD&intsrc=APIG_24509&subId1=site-bf-card-roblox50-gameseal"
