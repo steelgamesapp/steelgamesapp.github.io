@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-29T20:53:49Z",
+ "updated": "2026-11-30T00:23:36Z",
  "gear": [
   {
    "brand": "SOLAKAKA",
@@ -147,21 +147,21 @@
   },
   {
    "brand": "SOLAKAKA",
-   "name": "SOLAKAKA A99 Pro Mechanical Keyboard",
-   "price": 69.99,
-   "was": 99.99,
-   "off": 30,
-   "url": "https://solakaka.sjv.io/c/8059330/4088125/59170?prodsku=10921453912367&u=https%3A%2F%2Fsolakaka.com%2Fproducts%2Fsolakaka-a99-pro-mechanical-keyboard&intsrc=APIG_37975",
-   "img": "https://cdn.shopify.com/s/files/1/0910/3661/4959/files/a99-pro-zhutu-brown.jpg?v=1792651068"
-  },
-  {
-   "brand": "SOLAKAKA",
    "name": "SOLAKAKA Ki75 Wireless Mechanical Keyboard",
    "price": 69.99,
    "was": 100.0,
    "off": 30,
    "url": "https://solakaka.sjv.io/c/8059330/4088125/59170?prodsku=10464499859759&u=https%3A%2F%2Fsolakaka.com%2Fproducts%2Fsolakaka-ki75-gaming-keyboard&intsrc=APIG_37975",
    "img": "https://cdn.shopify.com/s/files/1/0910/3661/4959/files/Ki75WirelessKeyboard.png?v=1792119354"
+  },
+  {
+   "brand": "SOLAKAKA",
+   "name": "SOLAKAKA A99 Pro Mechanical Keyboard",
+   "price": 69.99,
+   "was": 99.99,
+   "off": 30,
+   "url": "https://solakaka.sjv.io/c/8059330/4088125/59170?prodsku=10921453912367&u=https%3A%2F%2Fsolakaka.com%2Fproducts%2Fsolakaka-a99-pro-mechanical-keyboard&intsrc=APIG_37975",
+   "img": "https://cdn.shopify.com/s/files/1/0910/3661/4959/files/a99-pro-zhutu-brown.jpg?v=1792651068"
   },
   {
    "brand": "SOLAKAKA",
@@ -404,12 +404,12 @@
    "img": "https://cdn.loaded.com/500x706/media/catalog/product/f/f/ffcover_1_.jpg"
   },
   {
-   "name": "Assassin's Creed 2 PC",
-   "price": 3.29,
-   "was": 13.29,
-   "off": 75,
-   "url": "https://go.loaded.com/c/8059330/1625317/18216?prodsku=ASSNSCR2PC&u=https%3A%2F%2Fwww.loaded.com%2Fassassins-creed-2-uplay-pc%3F__currency%3Dusd&intsrc=APIG_12134",
-   "img": "https://cdn.loaded.com/500x706/media/catalog/product/a/s/assassins-creed-2-pc-cover-cdkeys.jpg"
+   "name": "Final Fantasy XIII PC",
+   "price": 5.69,
+   "was": 14.59,
+   "off": 61,
+   "url": "https://go.loaded.com/c/8059330/1625317/18216?prodsku=FINALFANT13PC&u=https%3A%2F%2Fwww.loaded.com%2Ffinal-fantasy-xiii-pc-steam%3F__currency%3Dusd&intsrc=APIG_12134",
+   "img": "https://cdn.loaded.com/500x706/media/catalog/product/f/i/final_fantasy_xiii_pc.jpg"
   }
  ],
  "cards": [
@@ -423,15 +423,6 @@
    "url": "https://kinguin.sjv.io/c/8059330/3856237/50048?prodsku=3926&u=https%3A%2F%2Fwww.kinguin.net%2Fen%2Fcategory%2F3926%2Fnintendo-eshop-prepaid-card-usd-10-us-key%3Fnosalesbooster%3D1%26currency%3DUSD&intsrc=APIG_32658&subId1=site-bf-card-nintendo10-kinguin"
   },
   {
-   "card": "Xbox",
-   "face": 15,
-   "store": "Kinguin",
-   "usd": 12.98,
-   "approx": true,
-   "off": 13,
-   "url": "https://kinguin.sjv.io/c/8059330/3856237/50048?prodsku=6319&u=https%3A%2F%2Fwww.kinguin.net%2Fen%2Fcategory%2F6319%2Fxbox-live-usd-15-prepaid-card-us%3Fnosalesbooster%3D1%26currency%3DUSD&intsrc=APIG_32658&subId1=site-bf-card-xbox15-kinguin"
-  },
-  {
    "card": "Nintendo eShop",
    "face": 35,
    "store": "Gameseal",
@@ -439,6 +430,24 @@
    "approx": true,
    "off": 7,
    "url": "https://impact.gameseal.com/c/8059330/3722709/25825?prodsku=1004&u=https%3A%2F%2Fgameseal.com%2Fnintendo-eshop-card-35-usd-key-united-states%3Fcurrency%3DUSD&intsrc=APIG_29769&subId1=site-bf-card-nintendo35-gameseal"
+  },
+  {
+   "card": "Xbox",
+   "face": 10,
+   "store": "Kinguin",
+   "usd": 9.39,
+   "approx": true,
+   "off": 6,
+   "url": "https://kinguin.sjv.io/c/8059330/3856237/50048?prodsku=11097&u=https%3A%2F%2Fwww.kinguin.net%2Fen%2Fcategory%2F11097%2Fxbox-live-us-10-usd-prepaid%3Fnosalesbooster%3D1%26currency%3DUSD&intsrc=APIG_32658&subId1=site-bf-card-xbox10-kinguin"
+  },
+  {
+   "card": "Xbox",
+   "face": 50,
+   "store": "Kinguin",
+   "usd": 46.84,
+   "approx": true,
+   "off": 6,
+   "url": "https://kinguin.sjv.io/c/8059330/3856237/50048?prodsku=7234&u=https%3A%2F%2Fwww.kinguin.net%2Fen%2Fcategory%2F7234%2Fxbox-live-usd-50-prepaid-card-us%3Fnosalesbooster%3D1%26currency%3DUSD&intsrc=APIG_32658&subId1=site-bf-card-xbox50-kinguin"
   },
   {
    "card": "Xbox",
@@ -475,15 +484,6 @@
    "approx": false,
    "off": 6,
    "url": "https://impact.gameseal.com/c/8059330/3035464/25825?prodsku=48597&u=https%3A%2F%2Fgameseal.com%2Froblox-card-50-usd-key-united-states%3Fcurrency%3DUSD&intsrc=APIG_24509&subId1=site-bf-card-roblox50-gameseal"
-  },
-  {
-   "card": "Xbox",
-   "face": 20,
-   "store": "Loaded",
-   "usd": 18.99,
-   "approx": false,
-   "off": 5,
-   "url": "https://go.loaded.com/c/8059330/1625317/18216?prodsku=CDK0624513975&u=https%3A%2F%2Fwww.loaded.com%2Fxbox-gift-card-20-usd%3F__currency%3Dusd&intsrc=APIG_12134&subId1=site-bf-card-xbox20-loaded"
   }
  ]
 }
