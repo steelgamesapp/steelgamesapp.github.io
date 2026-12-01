@@ -1,5 +1,5 @@
 {
-"updated": "2026-11-30T15:23:36Z",
+"updated": "2026-12-01T06:51:46Z",
 "source": "Amazon Best Sellers: PC Games & Accessories",
 "items": [
 {
@@ -76,12 +76,12 @@
 },
 {
 "rank": 12,
-"asin": "B0943HXDVM",
-"name": "Logitech G502 X Wired Gaming Mouse - Black | Optical Switches, 13 Buttons, Infinite Scroll, PC/MacOS Compatible",
-"short": "Logitech G502 X Wired Gaming Mouse",
-"img": "https://images-na.ssl-images-amazon.com/images/I/61hvcoyQ8cL._AC_SL400_.jpg",
-"url": "https://www.amazon.com/dp/B0943HXDVM?tag=steelgames-20",
-"kind": "mouse"
+"asin": "B0DR8V899R",
+"name": "8Bitdo Ultimate 2 Wireless Controller for PC, Apple, Steam & Android, Black | TMR Joysticks, Hall/Tactile Triggers, 8Speed 2.",
+"short": "8Bitdo Ultimate 2 Wireless Controller for PC",
+"img": "https://images-na.ssl-images-amazon.com/images/I/718TLhNbG-L._AC_SL400_.jpg",
+"url": "https://www.amazon.com/dp/B0DR8V899R?tag=steelgames-20",
+"kind": "controller"
 },
 {
 "rank": 13,
@@ -94,24 +94,15 @@
 },
 {
 "rank": 14,
-"asin": "B0DR8V899R",
-"name": "8Bitdo Ultimate 2 Wireless Controller for PC, Apple, Steam & Android, Black | TMR Joysticks, Hall/Tactile Triggers, 8Speed 2.",
-"short": "8Bitdo Ultimate 2 Wireless Controller for PC",
-"img": "https://images-na.ssl-images-amazon.com/images/I/718TLhNbG-L._AC_SL400_.jpg",
-"url": "https://www.amazon.com/dp/B0DR8V899R?tag=steelgames-20",
-"kind": "controller"
+"asin": "B0943HXDVM",
+"name": "Logitech G502 X Wired Gaming Mouse - Black | Optical Switches, 13 Buttons, Infinite Scroll, PC/MacOS Compatible",
+"short": "Logitech G502 X Wired Gaming Mouse",
+"img": "https://images-na.ssl-images-amazon.com/images/I/61hvcoyQ8cL._AC_SL400_.jpg",
+"url": "https://www.amazon.com/dp/B0943HXDVM?tag=steelgames-20",
+"kind": "mouse"
 },
 {
 "rank": 15,
-"asin": "B0B789CGGQ",
-"name": "XBOX Wireless Gaming Controller | Elite Series 2 Core | White | Adjustable Thumbsticks, Trigger Locks, XBOX Wireless, Bluetoo",
-"short": "XBOX Wireless Gaming Controller Elite Series 2 Core",
-"img": "https://images-na.ssl-images-amazon.com/images/I/61tncw0i36L._AC_SL400_.jpg",
-"url": "https://www.amazon.com/dp/B0B789CGGQ?tag=steelgames-20",
-"kind": "controller"
-},
-{
-"rank": 16,
 "asin": "B00SAYCXWG",
 "name": "HyperX Cloud II Gaming Headset - 7.1 Surround Sound - Memory Foam Ear Pads - Durable Aluminum Frame - Multi Platform Headset",
 "short": "HyperX Cloud II Gaming Headset",
@@ -120,13 +111,22 @@
 "kind": "headset"
 },
 {
-"rank": 17,
-"asin": "B0HGR4SDYC",
-"name": "AOC 2.4GHz Wireless Gaming Headset for PS5, PS4, PC, Switch, 45Hr, White | Bluetooth 6.0 Gaming Headphones with Noise Canceli",
+"rank": 16,
+"asin": "B0HHLTJQCS",
+"name": "AOC 2.4GHz Wireless Gaming Headset for PS5, PS4, PC, Switch, 45Hr, Black | Bluetooth 6.0 Gaming Headphones with Noise Canceli",
 "short": "AOC 2.4GHz Wireless Gaming Headset for PS5",
-"img": "https://images-na.ssl-images-amazon.com/images/I/71hsvNd1BtL._AC_SL400_.jpg",
-"url": "https://www.amazon.com/dp/B0HGR4SDYC?tag=steelgames-20",
+"img": "https://images-na.ssl-images-amazon.com/images/I/71zYGE4o2UL._AC_SL400_.jpg",
+"url": "https://www.amazon.com/dp/B0HHLTJQCS?tag=steelgames-20",
 "kind": "headset"
+},
+{
+"rank": 17,
+"asin": "B0B789CGGQ",
+"name": "XBOX Wireless Gaming Controller | Elite Series 2 Core | White | Adjustable Thumbsticks, Trigger Locks, XBOX Wireless, Bluetoo",
+"short": "XBOX Wireless Gaming Controller Elite Series 2 Core",
+"img": "https://images-na.ssl-images-amazon.com/images/I/61tncw0i36L._AC_SL400_.jpg",
+"url": "https://www.amazon.com/dp/B0B789CGGQ?tag=steelgames-20",
+"kind": "controller"
 },
 {
 "rank": 18,
@@ -148,20 +148,20 @@
 },
 {
 "rank": 20,
-"asin": "B0DXTV9BGJ",
-"name": "Redragon S101M-KS Gaming Keyboard and Mouse Wireless with Tri-Mode, RGB Keyboard and 4800 DPI Gaming Mouse, 10 Independent Mu",
-"short": "Redragon S101M-KS Gaming Keyboard and Mouse Wireless with",
-"img": "https://images-na.ssl-images-amazon.com/images/I/7165L+SRfDL._AC_SL400_.jpg",
-"url": "https://www.amazon.com/dp/B0DXTV9BGJ?tag=steelgames-20",
-"kind": "mouse"
-},
-{
-"rank": 21,
 "asin": "B09C13PZX7",
 "name": "Razer Basilisk V3 Customizable RGB Wired Ergonomic Gaming Mouse, Black | Fastest Gaming Mouse Switch, Chroma RGB Lighting, 26",
 "short": "Razer Basilisk V3 Customizable RGB Wired Ergonomic Gaming",
 "img": "https://images-na.ssl-images-amazon.com/images/I/61AcT0ZuO3L._AC_SL400_.jpg",
 "url": "https://www.amazon.com/dp/B09C13PZX7?tag=steelgames-20",
+"kind": "mouse"
+},
+{
+"rank": 21,
+"asin": "B0DXTV9BGJ",
+"name": "Redragon S101M-KS Gaming Keyboard and Mouse Wireless with Tri-Mode, RGB Keyboard and 4800 DPI Gaming Mouse, 10 Independent Mu",
+"short": "Redragon S101M-KS Gaming Keyboard and Mouse Wireless with",
+"img": "https://images-na.ssl-images-amazon.com/images/I/7165L+SRfDL._AC_SL400_.jpg",
+"url": "https://www.amazon.com/dp/B0DXTV9BGJ?tag=steelgames-20",
 "kind": "mouse"
 },
 {
@@ -184,6 +184,15 @@
 },
 {
 "rank": 24,
+"asin": "B07NSSPV9S",
+"name": "Logitech G703 LIGHTSPEED Wireless Gaming Mouse, Hero 25K Sensor - Black | Lightweight gaming mouse, PowerPlay compatible, Lig",
+"short": "Logitech G703 LIGHTSPEED Wireless Gaming Mouse",
+"img": "https://images-na.ssl-images-amazon.com/images/I/61-jAartdjL._AC_SL400_.jpg",
+"url": "https://www.amazon.com/dp/B07NSSPV9S?tag=steelgames-20",
+"kind": "mouse"
+},
+{
+"rank": 25,
 "asin": "B074NBSF9N",
 "name": "HyperX Cloud Alpha - Gaming Headset, Dual Chamber Drivers, Legendary Comfort, Aluminum Frame, Detachable Microphone, Works on",
 "short": "HyperX Cloud Alpha",
@@ -192,30 +201,21 @@
 "kind": "headset"
 },
 {
-"rank": 25,
+"rank": 26,
+"asin": "B08SJ5Z8JL",
+"name": "Redragon M612 Wired RGB Optical Gaming Mouse 8000 DPI Remapping Keys | Stable Lag-Free Connection, Redefine Keybinding Macro,",
+"short": "Redragon M612 Wired RGB Optical Gaming Mouse 8000 DPI",
+"img": "https://images-na.ssl-images-amazon.com/images/I/61vF4LdktpL._AC_SL400_.jpg",
+"url": "https://www.amazon.com/dp/B08SJ5Z8JL?tag=steelgames-20",
+"kind": "mouse"
+},
+{
+"rank": 27,
 "asin": "B0G12HGHGM",
 "name": "Logitech G PRO X2 SUPERSTRIKE Wireless Gaming Mouse - Black/White | Customizable Rapid Trigger Magnetic Analog Switches, Adju",
 "short": "Logitech G PRO X2 SUPERSTRIKE Wireless Gaming Mouse",
 "img": "https://images-na.ssl-images-amazon.com/images/I/51+51Ur4jzL._AC_SL400_.jpg",
 "url": "https://www.amazon.com/dp/B0G12HGHGM?tag=steelgames-20",
-"kind": "mouse"
-},
-{
-"rank": 26,
-"asin": "B0C1GTXY5S",
-"name": "IMYB A36 Gaming Headset with Mic Stereo Headphones for Pc PS5, Xbox | RGB Wired Over-Ear Noise Cancelling for Xbox Series X/S",
-"short": "IMYB A36 Gaming Headset with Mic Stereo Headphones for Pc",
-"img": "https://images-na.ssl-images-amazon.com/images/I/61n3DWmBUTL._AC_SL400_.jpg",
-"url": "https://www.amazon.com/dp/B0C1GTXY5S?tag=steelgames-20",
-"kind": "headset"
-},
-{
-"rank": 27,
-"asin": "B09ZY348SY",
-"name": "Redragon M810 PRO Wireless RGB Gaming Mouse 10000 DPI Remapping Keys | Cable-Free 0 Delay, Rapid-Fire Macro Keybinds, Vibing",
-"short": "Redragon M810 PRO Wireless RGB Gaming Mouse 10000 DPI",
-"img": "https://images-na.ssl-images-amazon.com/images/I/51UCF1KOnKL._AC_SL400_.jpg",
-"url": "https://www.amazon.com/dp/B09ZY348SY?tag=steelgames-20",
 "kind": "mouse"
 }
 ]
