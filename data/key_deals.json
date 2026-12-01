@@ -2,7 +2,7 @@
  "days": [
   {
    "date": "2026-12-01",
-   "updated": "2026-12-01 00:20 UTC",
+   "updated": "2026-12-01 08:01 UTC",
    "picks": [
     {
      "gameID": "256932",
@@ -16,7 +16,7 @@
      "reviews": 634,
      "steam": "1815570",
      "thumb": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1815570/capsule_231x87.jpg?t=1731955791",
-     "score": 9.9,
+     "score": 9.8,
      "low": 1.45
     },
     {
@@ -28,10 +28,10 @@
      "normal": 69.99,
      "off": 92,
      "rating": 90,
-     "reviews": 153742,
+     "reviews": 153772,
      "steam": "648168",
      "thumb": "https://shared.fastly.steamstatic.com/store_item_assets/steam/subs/648168/capsule_231x87.jpg?t=1773778564",
-     "score": 9.9,
+     "score": 9.8,
      "low": 5.59
     },
     {
@@ -43,10 +43,10 @@
      "normal": 69.99,
      "off": 92,
      "rating": 90,
-     "reviews": 38615,
+     "reviews": 38623,
      "steam": "785847",
      "thumb": "https://shared.fastly.steamstatic.com/store_item_assets/steam/subs/785847/capsule_231x87.jpg?t=1698432746",
-     "score": 9.9,
+     "score": 9.8,
      "low": 5.91
     },
     {
@@ -58,10 +58,10 @@
      "normal": 13.99,
      "off": 93,
      "rating": 91,
-     "reviews": 251,
+     "reviews": 252,
      "steam": "1676910",
      "thumb": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1676910/capsule_231x87.jpg?t=1777453459",
-     "score": 9.6,
+     "score": 9.4,
      "low": 0.97
     },
     {
@@ -76,23 +76,8 @@
      "reviews": 625,
      "steam": "465200",
      "thumb": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/465200/capsule_231x87.jpg?t=1773911906",
-     "score": 9.5,
-     "low": 1.59
-    },
-    {
-     "gameID": "220402",
-     "dealID": "eq18LBufARHLswerUh6mD4lwnFsbjITt%2FyRbhkSrcOc%3D",
-     "title": "Riders Republic",
-     "store": "Green Man Gaming",
-     "sale": 4.0,
-     "normal": 39.99,
-     "off": 90,
-     "rating": 82,
-     "reviews": 8316,
-     "steam": "2290180",
-     "thumb": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/2290180/08b6b879baa6e345bd4f57ef656b35dffd4dc828/capsule_231x87.jpg?t=1794307112",
      "score": 9.3,
-     "low": 3.6
+     "low": 1.59
     },
     {
      "gameID": "167316",
@@ -103,10 +88,10 @@
      "normal": 19.99,
      "off": 88,
      "rating": 90,
-     "reviews": 3759,
+     "reviews": 3760,
      "steam": "578330",
      "thumb": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/578330/capsule_231x87.jpg?t=1780600124",
-     "score": 9.3,
+     "score": 9.2,
      "low": 2.3
     },
     {
@@ -121,7 +106,7 @@
      "reviews": 7562,
      "steam": "332310",
      "thumb": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/332310/capsule_231x87.jpg?t=1794606367",
-     "score": 9.2,
+     "score": 9.1,
      "low": 2.35
     },
     {
@@ -133,10 +118,10 @@
      "normal": 17.99,
      "off": 90,
      "rating": 93,
-     "reviews": 1362,
+     "reviews": 1364,
      "steam": "1252830",
      "thumb": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1252830/capsule_231x87.jpg?t=1785148149",
-     "score": 9.2,
+     "score": 9.1,
      "low": 1.79
     },
     {
@@ -148,10 +133,10 @@
      "normal": 29.99,
      "off": 83,
      "rating": 88,
-     "reviews": 40419,
+     "reviews": 40425,
      "steam": "128345",
      "thumb": "https://shared.fastly.steamstatic.com/store_item_assets/steam/subs/128345/capsule_231x87.jpg?t=1698957925",
-     "score": 9.2,
+     "score": 9.0,
      "low": 3.74
     },
     {
@@ -166,7 +151,7 @@
      "reviews": 16551,
      "steam": "337000",
      "thumb": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/337000/96fc2a82c1820c77aae26304c62388841c2a93be/capsule_231x87.jpg?t=1780670420",
-     "score": 9.1,
+     "score": 9.0,
      "low": 0.0
     },
     {
@@ -181,8 +166,23 @@
      "reviews": 3452,
      "steam": "699170",
      "thumb": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/699170/capsule_231x87.jpg?t=1789474578",
-     "score": 9.1,
+     "score": 8.9,
      "low": 2.49
+    },
+    {
+     "gameID": "198016",
+     "dealID": "PiN5W28rzqQl0HfeL8AJCuiglA7v2bgQTyX%2B2vVauDQ%3D",
+     "title": "A Plague Tale: Innocence",
+     "store": "Gamesplanet",
+     "sale": 3.59,
+     "normal": 39.99,
+     "off": 91,
+     "rating": 92,
+     "reviews": 23065,
+     "steam": "752590",
+     "thumb": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/752590/capsule_231x87.jpg?t=1784712345",
+     "score": 9.0,
+     "low": 3.55
     }
    ]
   },
