@@ -2,7 +2,7 @@
  "days": [
   {
    "date": "2026-12-02",
-   "updated": "2026-12-02 09:15 UTC",
+   "updated": "2026-12-02 14:43 UTC",
    "picks": [
     {
      "gameID": "152578",
@@ -13,7 +13,7 @@
      "normal": 59.99,
      "off": 96,
      "rating": 85,
-     "reviews": 108368,
+     "reviews": 108367,
      "steam": "289070",
      "thumb": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/289070/capsule_231x87.jpg?t=1792718069",
      "score": 9.6,
@@ -28,7 +28,7 @@
      "normal": 59.99,
      "off": 80,
      "rating": 92,
-     "reviews": 328345,
+     "reviews": 328445,
      "steam": "1174180",
      "thumb": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1174180/capsule_231x87.jpg?t=1759502961",
      "score": 9.4,
@@ -58,7 +58,7 @@
      "normal": 19.99,
      "off": 92,
      "rating": 84,
-     "reviews": 9210,
+     "reviews": 9213,
      "steam": "960990",
      "thumb": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/960990/capsule_231x87.jpg?t=1667468566",
      "score": 9.2,
@@ -125,21 +125,6 @@
      "low": 1.49
     },
     {
-     "gameID": "5740",
-     "dealID": "xOi%2B6LB4mikEim10GPL%2BEMGUM5F%2BdCxeCXw%2FdguccIM%3D",
-     "title": "Stacking",
-     "store": "WinGameStore",
-     "sale": 1.19,
-     "normal": 14.99,
-     "off": 92,
-     "rating": 90,
-     "reviews": 981,
-     "steam": "115110",
-     "thumb": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/115110/capsule_231x87.jpg?t=1793063456",
-     "score": 8.7,
-     "low": 0.99
-    },
-    {
      "gameID": "537",
      "dealID": "3jAEHEX0SOLjd0270PvpTtjLE%2FiPnjDzs3848rpZmtQ%3D",
      "title": "F.E.A.R. 2: Project Origin",
@@ -178,11 +163,26 @@
      "normal": 29.99,
      "off": 92,
      "rating": 90,
-     "reviews": 44151,
+     "reviews": 44153,
      "steam": "552500",
      "thumb": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/552500/capsule_231x87.jpg?t=1764008361",
      "score": 8.7,
      "low": 0.0
+    },
+    {
+     "gameID": "109746",
+     "dealID": "7xy5A9tNsHVw8JjckcBDRr7PL6MXHN4jBwRXQ9GX6Ps%3D",
+     "title": "Metro 2033 Redux",
+     "store": "Fanatical",
+     "sale": 1.99,
+     "normal": 19.99,
+     "off": 90,
+     "rating": 88,
+     "reviews": 30070,
+     "steam": "286690",
+     "thumb": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/286690/capsule_231x87.jpg?t=1792681167",
+     "score": 9.4,
+     "low": 0.99
     }
    ]
   },
