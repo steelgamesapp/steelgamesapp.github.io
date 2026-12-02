@@ -2,7 +2,7 @@
  "days": [
   {
    "date": "2026-12-02",
-   "updated": "2026-12-02 00:33 UTC",
+   "updated": "2026-12-02 09:15 UTC",
    "picks": [
     {
      "gameID": "152578",
@@ -13,10 +13,10 @@
      "normal": 59.99,
      "off": 96,
      "rating": 85,
-     "reviews": 108364,
+     "reviews": 108368,
      "steam": "289070",
      "thumb": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/289070/capsule_231x87.jpg?t=1792718069",
-     "score": 9.7,
+     "score": 9.6,
      "low": 2.29
     },
     {
@@ -28,10 +28,10 @@
      "normal": 59.99,
      "off": 80,
      "rating": 92,
-     "reviews": 328257,
+     "reviews": 328345,
      "steam": "1174180",
      "thumb": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1174180/capsule_231x87.jpg?t=1759502961",
-     "score": 9.5,
+     "score": 9.4,
      "low": 11.96
     },
     {
@@ -43,10 +43,10 @@
      "normal": 29.99,
      "off": 81,
      "rating": 93,
-     "reviews": 25197,
+     "reviews": 25199,
      "steam": "200510",
      "thumb": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/200510/capsule_231x87.jpg?t=1777585174",
-     "score": 9.4,
+     "score": 9.3,
      "low": 1.49
     },
     {
@@ -58,10 +58,10 @@
      "normal": 19.99,
      "off": 92,
      "rating": 84,
-     "reviews": 9207,
+     "reviews": 9210,
      "steam": "960990",
      "thumb": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/960990/capsule_231x87.jpg?t=1667468566",
-     "score": 9.3,
+     "score": 9.2,
      "low": 0.99
     },
     {
@@ -76,7 +76,7 @@
      "reviews": 15988,
      "steam": "312660",
      "thumb": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/312660/capsule_231x87.jpg?t=1681207252",
-     "score": 9.0,
+     "score": 8.8,
      "low": 4.49
     },
     {
@@ -91,7 +91,7 @@
      "reviews": 1047,
      "steam": "301650",
      "thumb": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/301650/capsule_231x87.jpg?t=1579791137",
-     "score": 9.0,
+     "score": 8.8,
      "low": 1.39
     },
     {
@@ -106,7 +106,7 @@
      "reviews": 738,
      "steam": "1049710",
      "thumb": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1049710/capsule_231x87.jpg?t=1728901960",
-     "score": 9.0,
+     "score": 8.9,
      "low": 1.7
     },
     {
@@ -118,10 +118,10 @@
      "normal": 29.99,
      "off": 92,
      "rating": 92,
-     "reviews": 8131,
+     "reviews": 8133,
      "steam": "673880",
      "thumb": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/673880/capsule_231x87.jpg?t=1747933345",
-     "score": 8.9,
+     "score": 8.8,
      "low": 1.49
     },
     {
@@ -136,22 +136,7 @@
      "reviews": 981,
      "steam": "115110",
      "thumb": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/115110/capsule_231x87.jpg?t=1793063456",
-     "score": 8.9,
-     "low": 0.99
-    },
-    {
-     "gameID": "193934",
-     "dealID": "%2FgNU7XVq4DEanFxQxG8ibD2kJl9EHuEY%2Bw%2FQHcgRYfc%3D",
-     "title": "Alan Wake",
-     "store": "WinGameStore",
-     "sale": 1.29,
-     "normal": 14.99,
-     "off": 91,
-     "rating": 88,
-     "reviews": 17539,
-     "steam": "108710",
-     "thumb": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/108710/a0e04fbe5de4b8116dbf8102354fcf4db5503fe1/capsule_231x87.jpg?t=1769717716",
-     "score": 8.9,
+     "score": 8.7,
      "low": 0.99
     },
     {
@@ -163,10 +148,10 @@
      "normal": 14.99,
      "off": 85,
      "rating": 79,
-     "reviews": 3126,
+     "reviews": 3128,
      "steam": "16450",
      "thumb": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/16450/capsule_231x87.jpg?t=1780595030",
-     "score": 8.9,
+     "score": 8.8,
      "low": 2.25
     },
     {
@@ -178,11 +163,26 @@
      "normal": 19.99,
      "off": 84,
      "rating": 94,
-     "reviews": 4050,
+     "reviews": 4049,
      "steam": "213330",
      "thumb": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/213330/capsule_231x87.jpg?t=1794606811",
-     "score": 8.9,
+     "score": 8.8,
      "low": 2.99
+    },
+    {
+     "gameID": "174250",
+     "dealID": "JGpINc61AfxQI66303EJkrVoFeH%2FQr87wFQJnIvEyVc%3D",
+     "title": "Warhammer: Vermintide 2",
+     "store": "Fanatical",
+     "sale": 2.39,
+     "normal": 29.99,
+     "off": 92,
+     "rating": 90,
+     "reviews": 44151,
+     "steam": "552500",
+     "thumb": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/552500/capsule_231x87.jpg?t=1764008361",
+     "score": 8.7,
+     "low": 0.0
     }
    ]
   },
