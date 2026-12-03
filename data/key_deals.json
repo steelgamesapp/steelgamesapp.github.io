@@ -2,7 +2,7 @@
  "days": [
   {
    "date": "2026-12-03",
-   "updated": "2026-12-03 13:44 UTC",
+   "updated": "2026-12-03 19:08 UTC",
    "picks": [
     {
      "gameID": "158443",
@@ -43,7 +43,7 @@
      "normal": 59.99,
      "off": 88,
      "rating": 88,
-     "reviews": 88788,
+     "reviews": 88792,
      "steam": "518699",
      "thumb": "https://shared.fastly.steamstatic.com/store_item_assets/steam/subs/518699/capsule_231x87.jpg?t=1780429573",
      "score": 9.6,
@@ -88,9 +88,9 @@
      "normal": 39.99,
      "off": 90,
      "rating": 82,
-     "reviews": 8348,
+     "reviews": 8351,
      "steam": "2290180",
-     "thumb": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/2290180/08b6b879baa6e345bd4f57ef656b35dffd4dc828/capsule_231x87.jpg?t=1794307112",
+     "thumb": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/2290180/08b6b879baa6e345bd4f57ef656b35dffd4dc828/capsule_231x87.jpg?t=1796292937",
      "score": 9.3,
      "low": 3.6
     },
@@ -148,7 +148,7 @@
      "normal": 19.99,
      "off": 85,
      "rating": 89,
-     "reviews": 6745,
+     "reviews": 6744,
      "steam": "21000",
      "thumb": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/21000/capsule_231x87.jpg?t=1794606586",
      "score": 8.7,
@@ -163,7 +163,7 @@
      "normal": 9.99,
      "off": 93,
      "rating": 85,
-     "reviews": 1015,
+     "reviews": 1016,
      "steam": "91200",
      "thumb": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/91200/capsule_231x87.jpg?t=1634818526",
      "score": 8.6,
