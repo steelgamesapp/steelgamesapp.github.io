@@ -3,8 +3,8 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
-<title>Gaming Gear Shop: Best Sellers and Black Friday Deals | SteelGames</title>
-<meta name="description" content="The best-selling gaming mice, keyboards, headsets, controllers and PC gear on Amazon right now, plus Black Friday picks, updated every day by SteelGames.">
+<title>Gaming Gear Shop: Gear From Our Settings Videos & Best Sellers | SteelGames</title>
+<meta name="description" content="The gaming mice, controllers, mics, storage and PC upgrades featured in SteelGames settings videos, plus Amazon's daily PC gaming best sellers.">
 <link rel="canonical" href="https://steelgamesapp.com/shop/">
 <meta property="og:title" content="Gaming Gear Shop | SteelGames"><meta property="og:url" content="https://steelgamesapp.com/shop/"><meta property="og:image" content="https://steelgamesapp.com/assets/og-steelgames.png">
 <link rel="icon" href="/favicon.ico" sizes="any"><link rel="icon" type="image/svg+xml" href="/favicon.svg"><meta name="theme-color" content="#0F0A24">
@@ -42,19 +42,20 @@
 </div></header>
 <main id="main"><div class="wrap">
 <section class="sh-hero">
-<span class="sh-bf">BLACK FRIDAY WEEK</span>
+<span class="sh-bf">VIDEO PICKS &middot; UPDATED DAILY</span>
 <h1>The SteelGames Gear Shop</h1>
-<p class="lede">The gaming gear people are actually buying right now: Amazon's best sellers in PC gaming, refreshed every day, plus the gear we use in our settings videos.</p>
+<p class="lede">Matched to our Best Settings Shorts, plus Amazon's top-selling PC gaming gear, refreshed daily.</p>
 <p class="sh-note" id="sh-updated"></p>
 </section>
 
-<h2>Best sellers right now</h2>
-<div class="sh-chips" id="sh-chips" role="group" aria-label="Filter by category"></div>
-<div class="sh-grid" id="sh-best"><p class="fine">Loading today's best sellers…</p></div>
-
-<h2 style="margin-top:34px">Gear from our settings videos</h2>
-<p class="fine">The mice, keyboards and headsets we recommend in our "Best Settings" Shorts. Watched one of our videos? <a href="/s/">Find its gear by video number</a>.</p>
+<h2>Gear from our settings videos</h2>
+<p class="fine">Pick the video you watched and we show the gear that goes with it.</p>
+<div class="sh-chips" id="sh-topics" role="group" aria-label="Filter by video topic"></div>
 <div class="sh-grid" id="sh-picks"></div>
+
+<h2 style="margin-top:34px">Amazon best sellers right now</h2>
+<div class="sh-chips" id="sh-chips" role="group" aria-label="Filter by category"></div>
+<div class="sh-grid" id="sh-best"><p class="fine">Loading today's best sellers&hellip;</p></div>
 
 <h2 style="margin-top:34px">More gaming gear</h2>
 <div class="sh-grid" id="sh-more"></div>
@@ -70,15 +71,31 @@
 (function(){
 var TAG='steelgames-20';
 var PICKS=[
- {asin:'B07GBZ4Q68',name:'Logitech G502 HERO Gaming Mouse',why:'From our mouse settings Shorts'},
- {asin:'B07CMS5Q6P',name:'Logitech G305 Wireless Gaming Mouse',why:'Best budget wireless mouse'},
- {asin:'B09NBWL8J5',name:'Logitech PRO X Superlight 2',why:'Pro-level lightweight mouse'},
- {asin:'B0CG7BWG7J',name:'Razer Huntsman V3 Pro TKL',why:'Rapid Trigger keyboard'},
- {asin:'B0C3BV19Q3',name:'HyperX Cloud III Headset',why:'Our GTA 6 headset pick'},
- {asin:'B081415GCS',name:'Logitech G733 Wireless Headset',why:'Wireless headset pick'},
- {asin:'B0D9MCK4R8',name:'HyperX QuadCast 2 USB Mic',why:'For streamers'}
+ {t:'ally',asin:'B0B7NV73PJ',name:'SanDisk 256GB Ultra microSD',why:'Quick handheld storage upgrade',badge:'Under $30 Pick'},
+ {t:'ally',asin:'B08DG7FB61',name:'SanDisk 512GB microSD Card',why:'Room for bigger PC & handheld games',badge:'Handheld Pick'},
+ {t:'ally',asin:'B0D739FJLG',name:'8BitDo Ultimate 2C Wireless Controller',why:'Hall Effect sticks & 1000Hz polling',badge:'Controller Pick'},
+ {t:'ally',asin:'B0C7GW9F88',name:'GameSir G7 SE Wired Controller',why:'Hall Effect sticks for Xbox & PC',badge:'Aim Pick'},
+ {t:'ally',asin:'B0DR8V899R',name:'8BitDo Ultimate 2 Wireless Controller',why:'TMR joysticks & fast triggers',badge:'Pro Controller'},
+ {t:'obs',asin:'B0BMFQP2ZZ',name:'FIFINE AmpliGame AM8 USB/XLR Mic',why:'Budget voice upgrade for OBS & Discord',badge:'OBS Starter'},
+ {t:'obs',asin:'B0D9MCK4R8',name:'HyperX QuadCast 2 USB Mic',why:'Plug-and-play streamer microphone',badge:'Streamer Pick'},
+ {t:'obs',asin:'B097376LKF',name:'Elgato Wave Mic Arm LP',why:'Low-profile boom arm that stays out of frame',badge:'Desk Upgrade'},
+ {t:'obs',asin:'B0GYDFGCCQ',name:'Elgato Key Light Air MK.2',why:'Clean lighting for streams & facecams',badge:'Lighting Pick'},
+ {t:'obs',asin:'B0C3BV19Q3',name:'HyperX Cloud III Gaming Headset',why:'Clear audio for monitoring & gaming',badge:'Headset Pick'},
+ {t:'mouse',asin:'B0D1T1HZCC',name:'SteelSeries QcK XXL Mousepad',why:'Smooth low-friction glide for FPS aim',badge:'Quick Upgrade'},
+ {t:'mouse',asin:'B07GBZ4Q68',name:'Logitech G502 HERO Gaming Mouse',why:'From our mouse settings Shorts',badge:'Our Pick'},
+ {t:'mouse',asin:'B07CMS5Q6P',name:'Logitech G305 LIGHTSPEED Wireless',why:'Best value wireless gaming mouse',badge:'Budget Wireless'},
+ {t:'mouse',asin:'B09NBWL8J5',name:'Logitech PRO X Superlight 2',why:'Ultra-light pro FPS mouse',badge:'Pro Pick'},
+ {t:'mouse',asin:'B0CG7BWG7J',name:'Razer Huntsman V3 Pro TKL',why:'Rapid Trigger competitive keyboard',badge:'FPS Keyboard'},
+ {t:'mouse',asin:'B0D14N2QZF',name:'AULA F75 Pro Wireless Keyboard',why:'Compact mechanical value pick',badge:'Value Pick'},
+ {t:'gpu',asin:'B00A128S24',name:'TP-Link 5-Port Gigabit Ethernet Switch',why:'Wired low-ping fix for PC & consoles',badge:'Quick Fix'},
+ {t:'gpu',asin:'B0B687J37D',name:'NOROCME 192-Piece Cable Management Kit',why:'Clean up GPU & desk cables fast',badge:'Under $30 Pick'},
+ {t:'gpu',asin:'B07HC782D5',name:'ARCTIC P12 PWM PST Case Fans (5-Pack)',why:'Drop GPU & case temps for stable FPS',badge:'Cooling Pick'},
+ {t:'gpu',asin:'B09LGY38L4',name:'Thermalright Peerless Assassin 120 SE',why:'Top-value CPU cooler for steady clocks',badge:'Cooling Pick'},
+ {t:'gpu',asin:'B0CWCWL81G',name:'SANSUI 27" 1440p 180Hz IPS Monitor',why:'High-refresh 1440p gaming monitor',badge:'180Hz Pick'},
+ {t:'gpu',asin:'B081415GCS',name:'Logitech G733 Wireless Headset',why:'Lightweight wireless PC & PS5 headset',badge:'Wireless Pick'}
 ];
-var LABEL={mouse:'Mice',keyboard:'Keyboards',headset:'Headsets',controller:'Controllers',monitor:'Monitors',storage:'Storage',other:'Other'};
+var TOPICS=[['all','All video gear'],['ally','ROG Ally X & handheld'],['obs','OBS & streaming'],['mouse','Mouse & aim'],['gpu','PS5 & GPU setup']];
+var LABEL={mouse:'Mice',keyboard:'Keyboards',headset:'Headsets',controller:'Controllers',monitor:'Monitors',storage:'Storage',other:'Other',gear:'Accessories'};
 function link(asin){return 'https://www.amazon.com/dp/'+asin+'?tag='+TAG}
 function img(asin){return 'https://m.media-amazon.com/images/P/'+asin+'.01._SCLZZZZZZZ_.jpg'}
 function esc(s){return String(s).replace(/[&<>"]/g,function(c){return {'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]})}
@@ -90,9 +107,28 @@ function card(p){
  (p.why?'<span class="sh-meta">'+esc(p.why)+'</span>':'')+
  '<span class="sh-go">See price on Amazon &rarr;</span></div></a>';
 }
-document.getElementById('sh-picks').innerHTML=PICKS.map(function(p){p.badge='Our pick';return card(p)}).join('');
+(function(){
+ var box=document.getElementById('sh-picks'),tb=document.getElementById('sh-topics');
+ box.innerHTML=PICKS.map(function(p){p.kind=p.t;return card(p)}).join('');
+ tb.innerHTML=TOPICS.map(function(t){return '<button class="sh-chip" aria-pressed="false" data-k="'+t[0]+'">'+t[1]+'</button>'}).join('');
+ function setTopic(k){
+  tb.querySelectorAll('.sh-chip').forEach(function(c){c.setAttribute('aria-pressed',c.dataset.k===k)});
+  box.querySelectorAll('.sh-card').forEach(function(c){c.style.display=(k==='all'||c.dataset.kind===k)?'':'none'});
+ }
+ tb.addEventListener('click',function(e){var b=e.target.closest('.sh-chip');if(b)setTopic(b.dataset.k)});
+ var q=(new URLSearchParams(location.search).get('topic')||'all').toLowerCase();
+ if(q==='ps5')q='gpu';
+ if(!TOPICS.some(function(t){return t[0]===q}))q='all';
+ setTopic(q);
+})();
 fetch('/data/bestsellers.json',{cache:'no-store'}).then(function(r){return r.json()}).then(function(d){
- var items=(d.items||[]).slice(0,40);
+ var shown={};PICKS.forEach(function(p){shown[p.asin]=1});
+  var seenModel={};
+  var items=(d.items||[]).filter(function(p){
+   if(shown[p.asin])return false;
+   var key=String(p.name||'').toLowerCase().replace(/[^a-z0-9 ]/g,' ').split(/\s+/).slice(0,4).join(' ');
+   if(seenModel[key])return false;seenModel[key]=1;return true;
+  }).slice(0,40);
  items.forEach(function(p){p.badge='#'+p.rank+' Best seller'});
  var box=document.getElementById('sh-best');box.innerHTML=items.map(card).join('');
  if(d.updated){document.getElementById('sh-updated').textContent='Best sellers updated '+new Date(d.updated).toLocaleString([], {month:'short',day:'numeric',hour:'numeric',minute:'2-digit'})}
