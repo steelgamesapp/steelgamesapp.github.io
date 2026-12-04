@@ -4,6 +4,7 @@
 Run daily by .github/workflows/seo.yml. Standard library only.
 Usage: python3 tools/build_seo.py [--sample path.json]   (--sample skips the network, for tests)
 """
+import glob
 import html, json, os, sys, urllib.parse, urllib.request, urllib.error
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 import layout
@@ -16,6 +17,7 @@ import history
 import waitometer
 import medals
 import steam_meta
+import game_settings
 import shop_pages
 import deal_page
 import gear
@@ -607,6 +609,26 @@ def details_existing_pages():
     print("refreshed game details on", done, "kept pages")
 
 
+def settings_existing_pages():
+    """Add or refresh the Best settings tab on every game page, from saved Steam details only."""
+    was, steam_meta.OFFLINE = steam_meta.OFFLINE, True
+    done = 0
+    try:
+        for f in glob.glob(os.path.join(ROOT, "game", "*", "index.html")):
+            page = open(f).read()
+            m = re.search(r'data-steam="(\d+)"', page)
+            meta = steam_meta.get(m.group(1)) if m else None
+            if not meta:
+                continue
+            new = game_settings.apply(page, meta, m.group(1))
+            if new != page:
+                open(f, "w").write(new)
+                done += 1
+    finally:
+        steam_meta.OFFLINE = was
+    print("best settings updated on", done, "game pages")
+
+
 def normalize_footer():
     """One sitewide commission line. Pages the games step could not rebuild (price API rate limits) keep their old HTML,
     so bring the footer wording on every generated page up to date in place. Safe to re-run: it only rewrites the old wording."""
@@ -703,6 +725,7 @@ def main():
         urls += [f"{SITE}/guides/{n}/" for n in sorted(os.listdir(gdir)) if os.path.exists(os.path.join(gdir, n, "index.html"))]
     gear_existing_pages()
     details_existing_pages()
+    settings_existing_pages()
     try:
         urls += pros.build_all()
     except Exception as ex:
