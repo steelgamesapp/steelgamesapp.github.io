@@ -17,7 +17,7 @@ ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 GEAR = os.path.join(ROOT, "gear.html")
 OUT_DIR = os.path.join(ROOT, "gifts")
 URL = "https://steelgamesapp.com/gifts/"
-BLACK_FRIDAY = "Black Friday is Friday, Nov 27 and Cyber Monday is Monday, Nov 30, 2026"
+HOLIDAY_NOTE = "These sales are run by the stores, can change at any time and some end sooner"
 
 BUDGETS = [("under-25", "Stocking stuffers under $25", 0, 25),
            ("under-50", "Gifts from $25 to $50", 25, 50),
@@ -50,6 +50,8 @@ GAME_LINKS = [("/gift-cards/", "PlayStation and Xbox gift cards"), ("/deals/free
               ("/guides/best-co-op-pc-games-under-10-dollars/", "Best co-op PC games under $10"),
               ("/guides/best-pc-games-under-10-dollars-worth-buying/", "Best PC games under $10 worth buying"),
               ("/games.html", "Every game we track, with the lowest price")]
+GIFTCARD_LINKS = [("/gift-cards/", "PlayStation and Xbox gift cards: compare prices"), ("/keys.html", "Key and gift card stores, compared"),
+                  ("/guides/best-gaming-gifts-under-50/", "Best gaming gifts under $50")]
 GUIDE_LINKS = [("/guides/best-gifts-for-pc-gamers-under-100/", "Best gifts for PC gamers under $100"),
                ("/guides/best-gaming-gifts-under-50/", "Best gaming gifts under $50"),
                ("/guides/best-gaming-headset-under-100/", "Best gaming headset under $100"),
@@ -59,7 +61,7 @@ GUIDE_LINKS = [("/guides/best-gifts-for-pc-gamers-under-100/", "Best gifts for P
 
 
 # Offers marked data-until="YYYY-MM-DD" (copied from gear.html) hide themselves after that day, US Central time.
-HIDE_ENDED = '<script>document.querySelectorAll("[data-until]").forEach(function(e){if(Date.now()>Date.parse(e.dataset.until+"T23:59:59-06:00"))e.remove()});</script>'
+HIDE_ENDED = '<script>document.querySelectorAll("[data-until]").forEach(function(e){if(Date.now()>Date.parse(e.dataset.until+"T23:59:59-06:00"))e.remove()});document.querySelectorAll("main section.group:not(.info)").forEach(function(g){if(!g.querySelector(".item"))g.remove()});document.querySelectorAll("nav.jump a").forEach(function(a){if(!document.querySelector(a.getAttribute("href")))a.remove()});</script>'
 
 
 def esc(t):
@@ -106,6 +108,10 @@ def section(sid, title, intro, inner, extra_class=""):
   </section>"""
 
 
+def links(items):
+    return '<div class="link-list">' + "".join(f'<a href="{h}">{esc(t)}</a>' for h, t in items) + "</div>"
+
+
 def main():
     gear = open(GEAR, encoding="utf-8").read()
     cards = parse(gear)
@@ -119,10 +125,10 @@ def main():
     asof = asof.group(1) if asof else "the date shown on our Gear page"
 
     # ---- head: new title, description, canonical, social tags
-    title = "Gaming gifts for Black Friday and Christmas 2026 | SteelGames"
+    title = "Gaming gifts for Christmas 2026: ideas by budget | SteelGames"
     count_all = len([c for c in cards])
     desc = (f"{count_all} gaming gift ideas for PC and console gamers, sorted by budget and by the kind of gamer: "
-            "stocking stuffers under $25, gifts under $50 and $100, big gifts, Black Friday deals and games to gift.")
+            "stocking stuffers under $25, gifts under $50 and $100, big gifts, holiday deals and last-minute gift cards.")
     head = re.sub(r"<title>.*?</title>", f"<title>{esc(title)}</title>", head, count=1, flags=re.S)
     head = re.sub(r'(<meta name="description" content=")[^"]*(")', lambda m: m.group(1) + esc(desc) + m.group(2), head, count=1)
     head = re.sub(r'(<link rel="canonical" href=")[^"]*(")', lambda m: m.group(1) + URL + m.group(2), head, count=1)
@@ -151,12 +157,16 @@ def main():
 
     # ---- sections
     out_sections, jump, total = [], [], 0
+    out_sections.append(section("last-minute", "Last-minute gifts: gift cards",
+                                "Ordering late? A digital gift card arrives by email in minutes. We compare live prices from key stores, so you can see the lowest price for the same face value. Check each store's rules and region before you buy.",
+                                links(GIFTCARD_LINKS), " info"))
+    jump.append(("last-minute", "Gift cards"))
     deals = [c for c in cards if c["group"] == "deals"]
     if deals:
-        out_sections.append(section("deals", "Black Friday deals now",
-                                    esc(BLACK_FRIDAY) + ". These sales are run by the stores, can change at any time and some end sooner, so check the final price at checkout.",
+        out_sections.append(section("deals", "Holiday deals now",
+                                    esc(HOLIDAY_NOTE) + ", so check the final price at checkout.",
                                     '<div class="cat">' + grid(deals) + "</div>"))
-        jump.append(("deals", "Black Friday deals"))
+        jump.append(("deals", "Holiday deals"))
         total += len(deals)
 
     priced = sorted([c for c in cards if c["price"] is not None and c["group"] != "deals"], key=lambda c: (c["price"], c["name"]))
@@ -195,7 +205,6 @@ def main():
         jump.append(("more", "More ideas"))
         total += len(left)
 
-    links = lambda items: '<div class="link-list">' + "".join(f'<a href="{h}">{esc(t)}</a>' for h, t in items) + "</div>"
     out_sections.append(section("games", "Gift a game", "Our live deal lists show today's lowest prices on official stores and trusted sellers.", links(GAME_LINKS), " info"))
     out_sections.append(section("guides", "Gift guides", "Short buying guides with our top picks and why we chose them.", links(GUIDE_LINKS), " info"))
     jump += [("games", "Gift a game"), ("guides", "Gift guides")]
@@ -209,9 +218,10 @@ def main():
   <section class="intro">
     <div class="wrap">
       {star}
-      <h1>Gaming gifts for Black Friday and Christmas 2026</h1>
-      <p class="lede">{total} gift ideas for PC and console gamers, sorted by budget and by the kind of gamer you are shopping for. Brand-store prices were checked on {esc(asof)}; Amazon buttons show today's price and reviews.</p>
-      <div class="gift-dates"><span><b>Black Friday:</b> Fri, Nov 27</span><span><b>Cyber Monday:</b> Mon, Nov 30</span><span><b>Christmas:</b> Fri, Dec 25. Check each store's holiday shipping dates before you order.</span></div>
+      <h1>Gaming gifts for Christmas 2026</h1>
+      <p class="countdown" id="xmas-days" style="font:700 20px Inter,system-ui,sans-serif;color:#FF8A1A;margin:4px 0 10px"></p>
+      <p class="lede">{total} gift ideas for PC and console gamers, sorted by budget and by the kind of gamer you are shopping for. Brand-store prices were checked on {esc(asof)}; Amazon buttons show today's price and reviews. Need it fast? Jump to <a href="#last-minute">gift cards</a>.</p>
+      <div class="gift-dates"><span><b>Christmas:</b> Fri, Dec 25</span><span>Check each store's holiday shipping dates before you order. Digital gift cards arrive by email.</span></div>
       <p class="notice"><strong>How we make money:</strong> As an Amazon Associate and a partner of the brands featured here, SteelGames earns from qualifying purchases. Every product button on this page is an affiliate link, and it costs you nothing extra. These are picks we chose, and we have not tested them ourselves.</p>
       <div class="gift-search"><input type="search" id="gift-q" placeholder="Search gifts, like keyboard, chair or controller" aria-label="Search gifts"><p id="gift-count" aria-live="polite"></p></div>
     </div>
@@ -235,6 +245,7 @@ def main():
 </main>
 {helper}
 <script>
+(function(){{var el=document.getElementById('xmas-days');if(el){{var d=Math.ceil((Date.parse('2026-12-25T00:00:00-06:00')-Date.now())/864e5);el.textContent=d>1?d+' days until Christmas':(d===1?'Christmas is tomorrow':(d===0?'Merry Christmas!':'Shop early for next year'));}}}})();
 (function(){{var q=document.getElementById('gift-q'),c=document.getElementById('gift-count'),em=document.getElementById('gift-empty');
 var items=[].slice.call(document.querySelectorAll('main .item'));var groups=[].slice.call(document.querySelectorAll('main section.group:not(.info)'));
 function run(){{var v=(q.value||'').trim().toLowerCase(),n=0;items.forEach(function(i){{var ok=!v||i.textContent.toLowerCase().indexOf(v)>-1;i.hidden=!ok;if(ok)n++;}});

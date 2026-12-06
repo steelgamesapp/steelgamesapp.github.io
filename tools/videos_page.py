@@ -97,7 +97,7 @@ def build():
 <p class="lede">Every SteelGames Short and TikTok has a number. Find yours below to see the gear that goes with that tip.</p>
 <form class="s-find" id="sFind" role="search" aria-label="Find a video by number"><label for="sNum">Video #</label><input id="sNum" inputmode="numeric" autocomplete="off" placeholder="12"><button type="submit">Show me</button></form>
 </section>
-<p class="s-prime"><b>Shopping before Christmas?</b> Get free fast delivery on Prime items with a <a href="{PRIME}" target="_blank" rel="sponsored nofollow noopener">free Amazon Prime trial</a>.</p>
+<p class="s-prime"><b>Shopping before Christmas?</b> See our <a href="/gifts/">gaming gift ideas by budget</a> or get free fast delivery on Prime items with a <a href="{PRIME}" target="_blank" rel="sponsored nofollow noopener">free Amazon Prime trial</a>.</p>
 <div class="s-chips" id="sChips" role="group" aria-label="Filter by topic">{chips}</div>
 <div class="s-grid">
 {"".join(card(v) for v in vids)}
