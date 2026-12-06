@@ -1,8 +1,18 @@
 # SteelGames: instructions for any AI agent (Antigravity, Claude Code, others)
 
-Read this file and `memory/BRAIN.md` before doing anything. After any meaningful work, add an entry with
-`python3 tools/brain_log.py "what you did, what is next"` and commit it. That log is the shared memory: every AI
-reads it at the start of a session, so nobody has to be re-told what is going on.
+## How to use the shared brain (token-saving rules, follow every session)
+1. Never read the whole brain. Start with `memory/BRAIN_INDEX.md` only. `memory/BRAIN.md` is a frozen snapshot: do NOT open it.
+2. Read only what the task needs: the index, today's entry in `memory/DAILY_LOG.md` (newest first), and only the relevant files in `memory/topics/`.
+3. Search, do not scroll: `python3 tools/brain_search.py <keyword>` prints only matching lines.
+4. If it is not in the index or the log, assume you do not need it unless the task clearly depends on it.
+5. Do not re-read sections you already covered unless the daily log says they changed.
+6. Do not quote long passages back to the owner; summarize briefly in your own words.
+7. If the index lacks what you need, tell the owner exactly which section is missing. Do not read everything to find it.
+
+End of every session:
+1. Add a delta entry (under 10 lines: did, changed, decided, open): `python3 tools/brain_log.py "Did: ..." "Changed: ..." "Decided: ..." "Open: ..."`
+2. If a topic was created or something important changed, add or edit ONE line in the index and edit only the one topic file that changed.
+3. Never rewrite or re-save the whole brain or the index. Commit the small changes.
 
 **This repo is public (GitHub Pages serves every file). Never write passwords, tokens, API keys, account
 numbers, earnings or personal details into any file here.**

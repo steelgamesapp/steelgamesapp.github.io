@@ -1,6 +1,7 @@
-# SteelGames project memory (newest at the bottom)
+# FROZEN SNAPSHOT of the full brain, 2026-12-06. Do NOT open by default.
+Source of truth now: memory/BRAIN_INDEX.md, memory/topics/, memory/DAILY_LOG.md. Do not re-save this file.
 
-Read first by every AI session. Public repo: no secrets, no account numbers, no earnings.
+Original text: Public repo: no secrets, no account numbers, no earnings.
 
 ## Standing facts
 - Owner is not technical and wants simple steps; wants an entrepreneur mindset: find ways to make money and use AI better.

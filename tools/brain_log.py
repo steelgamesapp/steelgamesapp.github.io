@@ -1,17 +1,27 @@
 #!/usr/bin/env python3
-"""Adds a dated entry to memory/BRAIN.md, the shared project memory any AI reads at the start of a session.
+"""Adds a short delta entry to memory/DAILY_LOG.md (newest first). Never rewrites the brain.
 
-Usage: python3 tools/brain_log.py "what happened and what is next"
+Usage: python3 tools/brain_log.py "Did: ..." "Changed: ..." "Decided: ..." "Open: ..."
+Each argument is one line; at most 9 lines. Today's entry is extended if it already exists.
 Never log secrets, passwords, tokens, account numbers or earnings: this repo is public.
 """
 import datetime
 import os
 import sys
 
-path = os.path.join(os.path.dirname(os.path.dirname(os.path.abspath(__file__))), "memory", "BRAIN.md")
-if len(sys.argv) < 2 or not sys.argv[1].strip():
+path = os.path.join(os.path.dirname(os.path.dirname(os.path.abspath(__file__))), "memory", "DAILY_LOG.md")
+lines = [a.strip() for a in sys.argv[1:] if a.strip()]
+if not lines or len(lines) > 9:
     sys.exit(__doc__)
+text = open(path, encoding="utf-8").read()
+head, _, rest = text.partition("\n## ")
 today = datetime.date.today().isoformat()
-with open(path, "a", encoding="utf-8") as f:
-    f.write(f"\n- **{today}**: {sys.argv[1].strip()}\n")
-print("logged to memory/BRAIN.md")
+new = "".join(f"- {l.lstrip('- ')}\n" for l in lines)
+if rest.startswith(today):
+    title, _, body = rest.partition("\n")
+    rest = f"{title}\n{new}{body}"
+    out = head + "\n## " + rest
+else:
+    out = head + f"\n## {today}\n{new}" + ("\n## " + rest if rest else "")
+open(path, "w", encoding="utf-8").write(out)
+print("logged to memory/DAILY_LOG.md")
