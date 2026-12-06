@@ -1,5 +1,5 @@
 {
-"updated": "2026-12-06T03:14:03Z",
+"updated": "2026-12-06T13:26:22Z",
 "source": "Amazon Best Sellers: PC Games & Accessories",
 "items": [
 {
@@ -112,21 +112,21 @@
 },
 {
 "rank": 16,
-"asin": "B086PKMZ21",
-"name": "Razer BlackShark V2 X Wired Gaming Headset with Mic for PC and PS5, Black | TriForce Titanium 50 mm Drivers, HyperClear Cardi",
-"short": "Razer BlackShark V2 X Wired Gaming Headset with Mic for PC",
-"img": "https://images-na.ssl-images-amazon.com/images/I/71-mnhc4Q8L._AC_SL400_.jpg",
-"url": "https://www.amazon.com/dp/B086PKMZ21?tag=steelgames-20",
-"kind": "headset"
-},
-{
-"rank": 17,
 "asin": "B0D739FJLG",
 "name": "8Bitdo Ultimate 2C Wireless Controller for Windows PC and Android, with 1000 Hz Polling Rate, Hall Effect Joysticks and Trigg",
 "short": "8Bitdo Ultimate 2C Wireless Controller for Windows PC and",
 "img": "https://images-na.ssl-images-amazon.com/images/I/51DTcaDKELL._AC_SL400_.jpg",
 "url": "https://www.amazon.com/dp/B0D739FJLG?tag=steelgames-20",
 "kind": "controller"
+},
+{
+"rank": 17,
+"asin": "B086PKMZ21",
+"name": "Razer BlackShark V2 X Wired Gaming Headset with Mic for PC and PS5, Black | TriForce Titanium 50 mm Drivers, HyperClear Cardi",
+"short": "Razer BlackShark V2 X Wired Gaming Headset with Mic for PC",
+"img": "https://images-na.ssl-images-amazon.com/images/I/71-mnhc4Q8L._AC_SL400_.jpg",
+"url": "https://www.amazon.com/dp/B086PKMZ21?tag=steelgames-20",
+"kind": "headset"
 },
 {
 "rank": 18,
@@ -139,15 +139,6 @@
 },
 {
 "rank": 19,
-"asin": "B09C13PZX7",
-"name": "Razer Basilisk V3 Customizable RGB Wired Ergonomic Gaming Mouse, Black | Fastest Gaming Mouse Switch, Chroma RGB Lighting, 26",
-"short": "Razer Basilisk V3 Customizable RGB Wired Ergonomic Gaming",
-"img": "https://images-na.ssl-images-amazon.com/images/I/61AcT0ZuO3L._AC_SL400_.jpg",
-"url": "https://www.amazon.com/dp/B09C13PZX7?tag=steelgames-20",
-"kind": "mouse"
-},
-{
-"rank": 20,
 "asin": "B0F6NZWPTC",
 "name": "HyperX Cloud III S Wireless Gaming Headset | Multi-Platform Compatibility | Wireless Headphones | 2.4GHz + Bluetooth | 120-Ho",
 "short": "HyperX Cloud III S Wireless Gaming Headset",
@@ -156,22 +147,31 @@
 "kind": "headset"
 },
 {
-"rank": 21,
-"asin": "B0C1GTXY5S",
-"name": "IMYB A36 Gaming Headset with Mic Stereo Headphones for Pc PS5, Xbox | RGB Wired Over-Ear Noise Cancelling for Xbox Series X/S",
-"short": "IMYB A36 Gaming Headset with Mic Stereo Headphones for Pc",
-"img": "https://images-na.ssl-images-amazon.com/images/I/61n3DWmBUTL._AC_SL400_.jpg",
-"url": "https://www.amazon.com/dp/B0C1GTXY5S?tag=steelgames-20",
-"kind": "headset"
+"rank": 20,
+"asin": "B09C13PZX7",
+"name": "Razer Basilisk V3 Customizable RGB Wired Ergonomic Gaming Mouse, Black | Fastest Gaming Mouse Switch, Chroma RGB Lighting, 26",
+"short": "Razer Basilisk V3 Customizable RGB Wired Ergonomic Gaming",
+"img": "https://images-na.ssl-images-amazon.com/images/I/61AcT0ZuO3L._AC_SL400_.jpg",
+"url": "https://www.amazon.com/dp/B09C13PZX7?tag=steelgames-20",
+"kind": "mouse"
 },
 {
-"rank": 22,
+"rank": 21,
 "asin": "B0DR8V899R",
 "name": "8Bitdo Ultimate 2 Wireless Controller for PC, Apple, Steam & Android, Black | TMR Joysticks, Hall/Tactile Triggers, 8Speed 2.",
 "short": "8Bitdo Ultimate 2 Wireless Controller for PC",
 "img": "https://images-na.ssl-images-amazon.com/images/I/718TLhNbG-L._AC_SL400_.jpg",
 "url": "https://www.amazon.com/dp/B0DR8V899R?tag=steelgames-20",
 "kind": "controller"
+},
+{
+"rank": 22,
+"asin": "B0C1GTXY5S",
+"name": "IMYB A36 Gaming Headset with Mic Stereo Headphones for Pc PS5, Xbox | RGB Wired Over-Ear Noise Cancelling for Xbox Series X/S",
+"short": "IMYB A36 Gaming Headset with Mic Stereo Headphones for Pc",
+"img": "https://images-na.ssl-images-amazon.com/images/I/61n3DWmBUTL._AC_SL400_.jpg",
+"url": "https://www.amazon.com/dp/B0C1GTXY5S?tag=steelgames-20",
+"kind": "headset"
 },
 {
 "rank": 23,
@@ -210,12 +210,12 @@
 "kind": "mouse"
 },
 {
-"rank": 27,
-"asin": "B0GY291P22",
-"name": "XBOX Wireless Gaming Controller | Elite Series 2 Core | Soft Melon | Adjustable Thumbsticks, Trigger Locks, XBOX Wireless, Bl",
+"rank": 28,
+"asin": "B0B789CGGQ",
+"name": "XBOX Wireless Gaming Controller | Elite Series 2 Core | White | Adjustable Thumbsticks, Trigger Locks, XBOX Wireless, Bluetoo",
 "short": "XBOX Wireless Gaming Controller Elite Series 2 Core",
-"img": "https://images-na.ssl-images-amazon.com/images/I/71yDbSBCd5L._AC_SL400_.jpg",
-"url": "https://www.amazon.com/dp/B0GY291P22?tag=steelgames-20",
+"img": "https://images-na.ssl-images-amazon.com/images/I/61tncw0i36L._AC_SL400_.jpg",
+"url": "https://www.amazon.com/dp/B0B789CGGQ?tag=steelgames-20",
 "kind": "controller"
 }
 ]
