@@ -412,7 +412,7 @@ img.noimg { visibility: hidden; }
 .gta-bn .gb-t small{display:block;font:400 13px/1.35 Inter,sans-serif;color:#DAD4F7;margin-top:2px}
 .gta-bn .gb-go{flex-shrink:0;font-weight:700;color:#FFB27A;white-space:nowrap}
 @media (max-width:600px){.gta-bn{flex-wrap:wrap}.gta-bn .gb-go{width:100%}}
-/* Home promos: veteran pill, Black Friday + gifts picture slider, side Chrome extension tab */
+/* Home promos: veteran pill, Christmas gift guide picture slider, side Chrome extension tab */
 .promo-top { padding-block: 14px 0; }
 .vet-pill { display: inline-flex; align-items: center; gap: 8px; max-width: 100%; padding: 7px 14px; border-radius: 999px; background: linear-gradient(90deg, #2E2078 0%, #1A1342 100%); border: 1px solid var(--line-strong); color: #fff; text-decoration: none; font-size: 14px; white-space: nowrap; }
 .vet-pill:hover { border-color: #B9AEFF; color: #fff; }
@@ -506,7 +506,7 @@ img.noimg { visibility: hidden; }
     <a class="gta-bn" id="gtaBanner" href="/gta-6/" data-until="2026-12-15"><span class="gb-tag">OUT NOW</span><span class="gb-t">GTA 6 is here: storage, controller and gift card deals<small>Everything for GTA 6 on PS5 and Xbox, plus what to play on PC while you wait.</small></span><span class="gb-go">Open the GTA 6 Shop &rarr;</span></a>
     <script>(function(){var b=document.getElementById('gtaBanner');if(b&&new Date()>new Date(b.dataset.until+'T23:59:59'))b.remove()})();</script>
     <section class="pr" aria-labelledby="pr-h">
-      <div class="st-h"><h2 id="pr-h">Black Friday deals &amp; holiday gifts</h2><span class="pr-links"><a href="/black-friday/">All Black Friday deals (live)</a><a href="/gifts/">Shop gifts</a></span></div>
+      <div class="st-h"><h2 id="pr-h">Christmas gift guide &amp; holiday picks</h2><span class="pr-links"><a href="/guides/christmas-gaming-gift-guide-2026/">Christmas 2026 Gift Guide</a><a href="/gifts/">Shop all gifts</a></span></div>
       <div class="pr-wrap">
         <button type="button" class="st-arrow pr-prev" aria-label="Scroll deals and gifts left"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m15 5-7 7 7 7"/></svg></button>
         <div class="pr-slider" id="prSlider"><div class="st-sk"></div><div class="st-sk"></div><div class="st-sk"></div><div class="st-sk"></div><div class="st-sk"></div></div>
@@ -684,7 +684,7 @@ img.noimg { visibility: hidden; }
       <span>© 2026 Lonestar PPS, LLC</span>
     </div>
     <p class="disclosure">As an Amazon Associate, SteelGames earns from qualifying purchases. We earn a commission from links on this site, at no extra cost to you.</p>
-    <p>SteelGames is a product of Lonestar PPS, LLC, a veteran-owned company. SteelGames is not affiliated with Valve, Epic Games, Microsoft, Sony or Nintendo. Product and platform names belong to their owners.</p>
+    <p>SteelGames is a product of Lonestar PPS, LLC, a veteran-owned company. SteelGames is not affiliated with Valve, Epic Games, Microsoft, Sony, Nintendo or Rockstar Games. Product and platform names belong to their owners.</p>
   </div>
 </footer>
 <script>
@@ -879,14 +879,14 @@ img.noimg { visibility: hidden; }
   else if (['help','get-app','features','about','community','guides','start'].includes(h)) location.replace('/get-app/#' + h); })();
 </script>
 <script>
-/* Black Friday deals + holiday gifts picture slider (data from /data/home_promos.json, built by tools/home_promos.py). Auto-scrolls, pauses on hover/touch. */
+/* Christmas gift guide picture slider (data from /data/home_promos.json, built by tools/home_promos.py). Auto-scrolls, pauses on hover/touch. */
 (() => {
   const el = document.getElementById('prSlider');
   if (!el) return;
   const esc = s => String(s || '').replace(/[&<>"]/g, c => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;' }[c]));
   const card = s => `<a class="pr-card" data-kind="${esc(s.kind)}" href="${esc(s.href)}" target="_blank" rel="sponsored nofollow noopener">
     <span class="pr-img"><img src="${esc(s.img)}" alt="" loading="lazy" decoding="async"><span class="pr-tag">${esc(s.tag)}</span></span>
-    <span class="pr-body"><span class="pr-title">${esc(s.title)}</span><span class="pr-meta">${s.price ? `<b>${esc(s.price)}</b>` : s.note ? esc(s.note) : s.kind === 'deal' ? 'Black Friday sale' : 'See price'}</span></span></a>`;
+    <span class="pr-body"><span class="pr-title">${esc(s.title)}</span><span class="pr-meta">${s.price ? `<b>${esc(s.price)}</b>` : s.note ? esc(s.note) : s.kind === 'deal' ? 'Christmas pick' : 'See price'}</span></span></a>`;
   fetch('/data/home_promos.json', { cache: 'no-cache' }).then(r => r.json()).then(d => {
     const slides = (d && d.slides) || [];
     if (!slides.length) { el.closest('.pr').hidden = true; return; }

@@ -1,39 +1,75 @@
 {
  "slides": [
   {
-   "title": "Redragon Black Friday sale",
+   "title": "Logitech G305 Lightspeed Wireless Mouse",
+   "img": "https://m.media-amazon.com/images/I/51sg9BLSMTL._AC_SL400_.jpg",
+   "href": "https://www.amazon.com/dp/B07CMS5Q6P?tag=steelgames-20",
+   "price": "",
+   "note": "Christmas gift pick",
+   "tag": "Christmas pick",
+   "kind": "deal"
+  },
+  {
+   "title": "HyperX Cloud III Gaming Headset",
+   "img": "https://m.media-amazon.com/images/I/71pz2njkNRL._AC_SL400_.jpg",
+   "href": "https://www.amazon.com/dp/B0C3BV19Q3?tag=steelgames-20",
+   "price": "",
+   "note": "Christmas gift pick",
+   "tag": "Christmas pick",
+   "kind": "deal"
+  },
+  {
+   "title": "Logitech G502 Hero Wired Mouse",
+   "img": "https://m.media-amazon.com/images/I/61mpMH5TzkL._AC_SL400_.jpg",
+   "href": "https://www.amazon.com/dp/B07GBZ4Q68?tag=steelgames-20",
+   "price": "",
+   "note": "Christmas gift pick",
+   "tag": "Christmas pick",
+   "kind": "deal"
+  },
+  {
+   "title": "Logitech G733 Lightspeed Wireless Headset",
+   "img": "https://m.media-amazon.com/images/I/71xNjrzG69L._AC_SL400_.jpg",
+   "href": "https://www.amazon.com/dp/B081415GCS?tag=steelgames-20",
+   "price": "",
+   "note": "Christmas gift pick",
+   "tag": "Christmas pick",
+   "kind": "deal"
+  },
+  {
+   "title": "Logitech G Pro X Superlight 2",
+   "img": "https://m.media-amazon.com/images/I/51Cps60NQpL._AC_SL400_.jpg",
+   "href": "https://www.amazon.com/dp/B09NBWL8J5?tag=steelgames-20",
+   "price": "",
+   "note": "Big Christmas gift",
+   "tag": "Christmas pick",
+   "kind": "deal"
+  },
+  {
+   "title": "Razer Huntsman V3 Pro TKL",
+   "img": "https://m.media-amazon.com/images/I/81y14ID9oHL._AC_SL400_.jpg",
+   "href": "https://www.amazon.com/dp/B0CG7BWG7J?tag=steelgames-20",
+   "price": "",
+   "note": "Big Christmas gift",
+   "tag": "Christmas pick",
+   "kind": "deal"
+  },
+  {
+   "title": "GTPLAYER Gaming Chair with Footrest",
+   "img": "https://m.media-amazon.com/images/I/61phC8Ix9bL._AC_SL400_.jpg",
+   "href": "https://www.amazon.com/dp/B08B12P6CS?tag=steelgames-20",
+   "price": "",
+   "note": "Christmas gift pick",
+   "tag": "Christmas pick",
+   "kind": "deal"
+  },
+  {
+   "title": "Redragon direct store",
    "img": "https://cdn.shopify.com/s/files/1/0012/4957/4961/products/minikeyboard.png?width=520",
-   "href": "https://redragonshop.com/pages/black-friday-cyber-monday?aff=7360",
-   "price": "",
-   "note": "10% off through this link",
-   "tag": "Black Friday",
-   "kind": "deal"
-  },
-  {
-   "title": "AutoFull gaming chairs: Black Friday Early Access",
-   "img": "https://cdn.shopify.com/s/files/1/0303/9805/4531/files/gaming_chair_1_c5f546de-af69-4926-b5e4-a859ea893772.jpg?width=520",
-   "href": "https://go.sjv.io/k4EE4M",
+   "href": "https://redragonshop.com/?aff=7360",
    "price": "",
    "note": "",
-   "tag": "Black Friday",
-   "kind": "deal"
-  },
-  {
-   "title": "UPERFECT portable monitor sale",
-   "img": "https://cdn.shopify.com/s/files/1/0039/6387/9494/files/01_c9b0c587-8b4b-4a66-97cf-142a4a108b2d.png?width=520",
-   "href": "https://uperfect.sjv.io/1GBBGg",
-   "price": "",
-   "note": "",
-   "tag": "Black Friday",
-   "kind": "deal"
-  },
-  {
-   "title": "GMKtec mini PC Black Friday Early Access",
-   "img": "https://cdn.shopify.com/s/files/1/0715/1314/5498/files/K17_8070872b-6c05-4410-90c1-abb7d5e8f6f9.jpg?width=520",
-   "href": "https://www.awin1.com/cread.php?awinmid=45751&awinaffid=3137720",
-   "price": "",
-   "note": "",
-   "tag": "Black Friday",
+   "tag": "Christmas pick",
    "kind": "deal"
   },
   {
