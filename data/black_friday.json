@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-06T17:58:05Z",
+ "updated": "2026-12-07T00:21:54Z",
  "gear": [
   {
    "brand": "Satechi",
@@ -27,15 +27,6 @@
    "off": 47,
    "url": "https://go.sjv.io/c/8059330/2860735/32662?prodsku=8877584843001&u=https%3A%2F%2Fwww.autofull.com%2Fproducts%2F%25F0%259F%2594%25A5hot-sale%25F0%259F%2594%25A5-autofull-m6-ultra-gaming-chair&intsrc=APIG_22782",
    "img": "https://cdn.shopify.com/s/files/1/0303/9805/4531/files/20251008-151910.jpg?v=1759908899"
-  },
-  {
-   "brand": "AutoFull",
-   "name": "AutoFull G7 RGB Ergonomic Gaming Chair",
-   "price": 471.99,
-   "was": 799.99,
-   "off": 41,
-   "url": "https://go.sjv.io/c/8059330/2860735/32662?prodsku=48259707633913&u=https%3A%2F%2Fwww.autofull.com%2Fproducts%2Fautofull-g7-rgb-ergonomic-gaming-chair&intsrc=APIG_22782",
-   "img": "https://cdn.shopify.com/s/files/1/0303/9805/4531/files/G7_RGB_MainImage_03_41abd7e1-be56-4dba-b398-b5283ab185b3.png?v=1778730828"
   },
   {
    "brand": "SOLAKAKA",
@@ -72,6 +63,15 @@
    "off": 34,
    "url": "https://solakaka.sjv.io/c/8059330/4088125/59170?prodsku=16242011930927&u=https%3A%2F%2Fsolakaka.com%2Fproducts%2Fsolakaka-z2-tri-mode-mouse&intsrc=APIG_37975",
    "img": "https://cdn.shopify.com/s/files/1/0910/3661/4959/files/z2_1.png?v=1793943256"
+  },
+  {
+   "brand": "AutoFull",
+   "name": "AutoFull G7 RGB Ergonomic Gaming Chair",
+   "price": 471.99,
+   "was": 719.99,
+   "off": 34,
+   "url": "https://go.sjv.io/c/8059330/2860735/32662?prodsku=49026088337657&u=https%3A%2F%2Fwww.autofull.com%2Fproducts%2Fautofull-g7-rgb-ergonomic-gaming-chair-1&intsrc=APIG_22782",
+   "img": "https://cdn.shopify.com/s/files/1/0303/9805/4531/files/G7_RGB_MainImage_03_41abd7e1-be56-4dba-b398-b5283ab185b3.png?v=1778730828"
   },
   {
    "brand": "AutoFull",
@@ -129,21 +129,21 @@
   },
   {
    "brand": "SOLAKAKA",
-   "name": "SOLAKAKA A99 Pro Mechanical Keyboard",
-   "price": 69.99,
-   "was": 99.99,
-   "off": 30,
-   "url": "https://solakaka.sjv.io/c/8059330/4088125/59170?prodsku=10921453912367&u=https%3A%2F%2Fsolakaka.com%2Fproducts%2Fsolakaka-a99-pro-mechanical-keyboard&intsrc=APIG_37975",
-   "img": "https://cdn.shopify.com/s/files/1/0910/3661/4959/files/a99-pro-zhutu-brown.jpg?v=1792651068"
-  },
-  {
-   "brand": "SOLAKAKA",
    "name": "SOLAKAKA Ki75 Wireless Mechanical Keyboard",
    "price": 69.99,
    "was": 100.0,
    "off": 30,
    "url": "https://solakaka.sjv.io/c/8059330/4088125/59170?prodsku=10464499859759&u=https%3A%2F%2Fsolakaka.com%2Fproducts%2Fsolakaka-ki75-gaming-keyboard&intsrc=APIG_37975",
    "img": "https://cdn.shopify.com/s/files/1/0910/3661/4959/files/Ki75WirelessKeyboard.png?v=1792119354"
+  },
+  {
+   "brand": "SOLAKAKA",
+   "name": "SOLAKAKA A99 Pro Mechanical Keyboard",
+   "price": 69.99,
+   "was": 99.99,
+   "off": 30,
+   "url": "https://solakaka.sjv.io/c/8059330/4088125/59170?prodsku=10921453912367&u=https%3A%2F%2Fsolakaka.com%2Fproducts%2Fsolakaka-a99-pro-mechanical-keyboard&intsrc=APIG_37975",
+   "img": "https://cdn.shopify.com/s/files/1/0910/3661/4959/files/a99-pro-zhutu-brown.jpg?v=1792651068"
   },
   {
    "brand": "SOLAKAKA",
@@ -243,6 +243,14 @@
    "img": "https://cdn.loaded.com/500x706/media/catalog/product/b/a/battlefield_6_pc_cdkeys_1.png"
   },
   {
+   "name": "Black Myth: Wukong Digital Deluxe Edition PC",
+   "price": 43.89,
+   "was": 69.99,
+   "off": 37,
+   "url": "https://go.loaded.com/c/8059330/1625317/18216?prodsku=BCKMWGDEPC&u=https%3A%2F%2Fwww.loaded.com%2Fblack-myth-wukong-digital-deluxe-edition-pc-steam%3F__currency%3Dusd&intsrc=APIG_12134",
+   "img": "https://cdn.loaded.com/500x706/media/catalog/product/b/l/black_myth_wukong_de.jpg"
+  },
+  {
    "name": "Hogwarts Legacy PC",
    "price": 5.19,
    "was": 65.49,
@@ -323,6 +331,14 @@
    "img": "https://cdn.loaded.com/500x706/media/catalog/product/s/i/sims4cl.jpg"
   },
   {
+   "name": "The Sims 4 - Get Together PC",
+   "price": 11.09,
+   "was": 39.99,
+   "off": 72,
+   "url": "https://go.loaded.com/c/8059330/1625317/18216?prodsku=5035224112753&u=https%3A%2F%2Fwww.loaded.com%2Fthe-sims-4-get-together-pc-cd-key-origin%3F__currency%3Dusd&intsrc=APIG_12134",
+   "img": "https://cdn.loaded.com/500x706/media/catalog/product/s/i/sims4gte.jpg"
+  },
+  {
    "name": "HELLDIVERS 2 PC",
    "price": 24.19,
    "was": 39.99,
@@ -355,14 +371,6 @@
    "img": "https://cdn.loaded.com/500x706/media/catalog/product/a/s/assassin_s_creed_brotherhood_pc.png"
   },
   {
-   "name": "Assassin's Creed Revelations PC",
-   "price": 4.69,
-   "was": 16.39,
-   "off": 71,
-   "url": "https://go.loaded.com/c/8059330/1625317/18216?prodsku=3307215588277&u=https%3A%2F%2Fwww.loaded.com%2Fassassin-s-creed-revelations-pc%3F__currency%3Dusd&intsrc=APIG_12134",
-   "img": "https://cdn.loaded.com/500x706/media/catalog/product/a/s/assassin_s_creed_revelations_pc.png"
-  },
-  {
    "name": "Final Fantasy III PC",
    "price": 5.59,
    "was": 14.39,
@@ -371,28 +379,12 @@
    "img": "https://cdn.loaded.com/500x706/media/catalog/product/f/f/ffcover_1_.jpg"
   },
   {
-   "name": "Final Fantasy XIII PC",
-   "price": 5.59,
-   "was": 14.39,
-   "off": 61,
-   "url": "https://go.loaded.com/c/8059330/1625317/18216?prodsku=FINALFANT13PC&u=https%3A%2F%2Fwww.loaded.com%2Ffinal-fantasy-xiii-pc-steam%3F__currency%3Dusd&intsrc=APIG_12134",
-   "img": "https://cdn.loaded.com/500x706/media/catalog/product/f/i/final_fantasy_xiii_pc.jpg"
-  },
-  {
    "name": "Assassin's Creed 2 PC",
    "price": 3.29,
    "was": 13.09,
    "off": 75,
    "url": "https://go.loaded.com/c/8059330/1625317/18216?prodsku=ASSNSCR2PC&u=https%3A%2F%2Fwww.loaded.com%2Fassassins-creed-2-uplay-pc%3F__currency%3Dusd&intsrc=APIG_12134",
    "img": "https://cdn.loaded.com/500x706/media/catalog/product/a/s/assassins-creed-2-pc-cover-cdkeys.jpg"
-  },
-  {
-   "name": "FINAL FANTASY VIII PC",
-   "price": 5.59,
-   "was": 11.79,
-   "off": 53,
-   "url": "https://go.loaded.com/c/8059330/1625317/18216?prodsku=FINALFANT8PC&u=https%3A%2F%2Fwww.loaded.com%2Ffinal-fantasy-viii-pc-steam%3F__currency%3Dusd&intsrc=APIG_12134",
-   "img": "https://cdn.loaded.com/500x706/media/catalog/product/f/i/final-fantasy-viii-pc-steam.jpg"
   }
  ],
  "cards": [
@@ -400,10 +392,19 @@
    "card": "Nintendo eShop",
    "face": 10,
    "store": "Kinguin",
-   "usd": 8.43,
+   "usd": 8.2,
    "approx": true,
-   "off": 16,
+   "off": 18,
    "url": "https://kinguin.sjv.io/c/8059330/3856237/50048?prodsku=3926&u=https%3A%2F%2Fwww.kinguin.net%2Fen%2Fcategory%2F3926%2Fnintendo-eshop-prepaid-card-usd-10-us-key%3Fnosalesbooster%3D1%26currency%3DUSD&intsrc=APIG_32658&subId1=site-bf-card-nintendo10-kinguin"
+  },
+  {
+   "card": "Xbox",
+   "face": 10,
+   "store": "Kinguin",
+   "usd": 8.87,
+   "approx": true,
+   "off": 11,
+   "url": "https://kinguin.sjv.io/c/8059330/3856237/50048?prodsku=11097&u=https%3A%2F%2Fwww.kinguin.net%2Fen%2Fcategory%2F11097%2Fxbox-live-us-10-usd-prepaid%3Fnosalesbooster%3D1%26currency%3DUSD&intsrc=APIG_32658&subId1=site-bf-card-xbox10-kinguin"
   },
   {
    "card": "Roblox",
@@ -418,10 +419,19 @@
    "card": "PlayStation Store",
    "face": 10,
    "store": "Kinguin",
-   "usd": 9.44,
+   "usd": 9.37,
    "approx": true,
    "off": 6,
    "url": "https://kinguin.sjv.io/c/8059330/3856237/50048?prodsku=3292&u=https%3A%2F%2Fwww.kinguin.net%2Fen%2Fcategory%2F3292%2Fplaystation-network-card-usd-10-gift-card-us%3Fnosalesbooster%3D1%26currency%3DUSD&intsrc=APIG_32658&subId1=site-bf-card-psn10-kinguin"
+  },
+  {
+   "card": "PlayStation Store",
+   "face": 25,
+   "store": "Kinguin",
+   "usd": 23.62,
+   "approx": true,
+   "off": 6,
+   "url": "https://kinguin.sjv.io/c/8059330/3856237/50048?prodsku=51810&u=https%3A%2F%2Fwww.kinguin.net%2Fen%2Fcategory%2F51810%2Fplaystation-network-card-usd-25-gift-card-us%3Fnosalesbooster%3D1%26currency%3DUSD&intsrc=APIG_32658&subId1=site-bf-card-psn25-kinguin"
   },
   {
    "card": "Xbox",
@@ -449,24 +459,6 @@
    "approx": false,
    "off": 6,
    "url": "https://go.loaded.com/c/8059330/1625317/18216?prodsku=NESC50USD&u=https%3A%2F%2Fwww.loaded.com%2Fnintendo-eshop-card-50-usd%3F__currency%3Dusd&intsrc=APIG_12134&subId1=site-bf-card-nintendo50-loaded"
-  },
-  {
-   "card": "Nintendo eShop",
-   "face": 70,
-   "store": "Kinguin",
-   "usd": 65.94,
-   "approx": true,
-   "off": 6,
-   "url": "https://kinguin.sjv.io/c/8059330/3856237/50048?prodsku=58185&u=https%3A%2F%2Fwww.kinguin.net%2Fen%2Fcategory%2F58185%2Fnintendo-eshop-prepaid-card-usd-70-key-us%3Fnosalesbooster%3D1%26currency%3DUSD&intsrc=APIG_32658&subId1=site-bf-card-nintendo70-kinguin"
-  },
-  {
-   "card": "PlayStation Store",
-   "face": 25,
-   "store": "Kinguin",
-   "usd": 23.64,
-   "approx": true,
-   "off": 5,
-   "url": "https://kinguin.sjv.io/c/8059330/3856237/50048?prodsku=51810&u=https%3A%2F%2Fwww.kinguin.net%2Fen%2Fcategory%2F51810%2Fplaystation-network-card-usd-25-gift-card-us%3Fnosalesbooster%3D1%26currency%3DUSD&intsrc=APIG_32658&subId1=site-bf-card-psn25-kinguin"
   }
  ]
 }
