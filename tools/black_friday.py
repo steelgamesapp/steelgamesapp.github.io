@@ -51,13 +51,13 @@ CAT = [("keyboard", "Keyboards"), ("mouse", "Mice"), ("chair|desk", "Chairs and 
        ("speaker|headset|headphone|earbud|audio", "Audio"), ("light|lamp|strip|bar", "Lights"), ("", "Accessories")]
 
 STORE_SALES = [
-    {"name": "Amazon Black Friday", "what": "Amazon's full Black Friday and Cyber Monday deals page.",
-     "url": "https://www.amazon.com/blackfriday?tag=steelgames-20", "btn": "See deals on Amazon"},
-    {"name": "Redragon BFCM sale", "what": "Redragon's Black Friday and Cyber Monday page: keyboards, mice, headsets.",
-     "url": "https://redragonshop.com/pages/black-friday-cyber-monday?aff=7360", "btn": "Shop Redragon"},
-    {"name": "GMKtec mini PCs", "what": "GMKtec's Black Friday mini PC sale (their store says 30-day price protection).",
+    {"name": "Amazon Gaming Holiday Deals", "what": "Amazon's live deals across gaming gear, PC parts, monitors and Christmas gifts.",
+     "url": "https://www.amazon.com/s?k=pc+gaming+deals&tag=steelgames-20", "btn": "See deals on Amazon"},
+    {"name": "Redragon direct store", "what": "Budget gaming keyboards, mice and headsets direct from Redragon.",
+     "url": "https://redragonshop.com/?aff=7360", "btn": "Shop Redragon"},
+    {"name": "GMKtec mini PCs", "what": "Compact mini PCs for a small desk or living-room setup.",
      "url": "https://www.awin1.com/cread.php?awinmid=45751&awinaffid=3137720", "btn": "Shop GMKtec"},
-    {"name": "UPERFECT portable monitors", "what": "UPERFECT's Black Friday sale on portable and gaming monitors.",
+    {"name": "UPERFECT portable monitors", "what": "Portable OLED and high-refresh monitors for laptops, handhelds and consoles.",
      "url": "https://uperfect.sjv.io/1GBBGg", "btn": "Shop UPERFECT"},
     {"name": "Loaded game keys", "what": "PC game keys and gift cards (Loaded is the store formerly called CDKeys).",
      "url": "https://go.loaded.com/4a7vz9", "btn": "Shop Loaded"},
@@ -239,9 +239,9 @@ def shorts_picks():
 def page(d):
     today = date.today()
     bf_on = today <= date(2026, 12, 1)
-    end = "2026-11-30" if today <= date(2026, 11, 30) else "2026-12-01" if bf_on else "2026-12-24"
-    title = "Black Friday and Cyber Monday gaming deals 2026" if bf_on else "Holiday gaming deals 2026"
-    count_label = ("Cyber Monday ends in" if today <= date(2026, 11, 30) else "Last sales end in") if bf_on else "Christmas Eve in"
+    title = "Christmas & Holiday Gaming Deals 2026"
+    count_label = "Christmas Eve in"
+    end = "2026-12-24"
     gear = d.get("gear", [])
     for g in gear:
         g["cat"] = cat_of(g["name"])
@@ -262,8 +262,8 @@ def page(d):
     shorts_html = "".join(f'<div class="bf-st"><b>#{v["n"]} {e(v["pick"]["name"])}</b><span class="fine">{e(v["pick"]["why"])}</span>'
                           f'<a href="https://www.amazon.com/dp/{e(v["pick"]["amazon"])}?tag=steelgames-20" target="_blank" rel="sponsored nofollow noopener" data-bf="short">Check today&#x27;s price on Amazon &#8599;</a></div>'
                           for v in sp)
-    shorts_sec = (f'<section class="bf-sec" id="shorts"><h2>Deals from our Cyber Monday Shorts</h2>'
-                  f'<p>The gear from our latest Shorts. <a href="/s/">See the gear from every video</a>.</p>'
+    shorts_sec = (f'<section class="bf-sec" id="shorts"><h2>Holiday gear picks from our Shorts</h2>'
+                  f'<p>The gear from our latest Shorts. <a href="/s/">See the gear from every video</a> or read our <a href="/guides/christmas-gaming-gift-guide-2026/">Christmas 2026 Gaming Gift Guide</a>.</p>'
                   f'<div class="bf-store">{shorts_html}</div></section>\n') if sp else ""
     upd = d.get("updated", "")
     body = f"""<main id="main"><div class="wrap">
@@ -272,7 +272,7 @@ def page(d):
 <h1>{e(title)}</h1>
 <p class="lede">Real sale prices on gaming gear, PC games and gift cards, pulled live from each store's own product feed and checked every few hours. Every deal shows the store's own list price next to the sale price.</p>
 <span class="bf-count">{e(count_label)} <b id="bfLeft"></b></span>
-<nav class="bf-jump" aria-label="Jump to">{'<a href="#shorts">From our Shorts</a>' if sp else ''}<a href="#gear">Gear deals ({len(gear)})</a><a href="#games">PC game deals ({len(d.get("games", []))})</a><a href="#cards">Gift cards</a><a href="#stores">Store-wide sales</a><a href="/s/">Gear from our videos</a></nav>
+<nav class="bf-jump" aria-label="Jump to"><a href="/guides/christmas-gaming-gift-guide-2026/">Christmas 2026 Gift Guide</a>{'<a href="#shorts">From our Shorts</a>' if sp else ''}<a href="#gear">Gear deals ({len(gear)})</a><a href="#games">PC game deals ({len(d.get("games", []))})</a><a href="#cards">Gift cards</a><a href="#stores">Partner stores</a><a href="/s/">Gear from our videos</a></nav>
 </section>
 {shorts_sec}<section class="bf-sec" id="gear"><h2>Gaming gear on sale</h2>
 <p>Keyboards, mice, chairs, monitors, audio and lights from brands we work with, sorted by the biggest discount.</p>
@@ -288,7 +288,7 @@ def page(d):
 <p class="fine">Prices last checked {e(upd[:16].replace('T', ' '))} UTC and can change at any time; the store's checkout shows the final price. Amazon links show Amazon's live prices on Amazon. We earn a commission when you buy through these links, at no extra cost to you.</p>
 </div></main>
 """
-    desc = "Live Black Friday and Cyber Monday 2026 deals on gaming keyboards, mice, chairs, monitors, PC game keys and gift cards."
+    desc = "Live Christmas 2026 holiday deals on gaming keyboards, mice, chairs, monitors, PC game keys and gift cards."
     return (layout.head(f"{title} | SteelGames", desc, layout.SITE + "/black-friday/", CSS) + layout.header("gifts") + body
             + JS.replace("%END%", end) + layout.footer())
 

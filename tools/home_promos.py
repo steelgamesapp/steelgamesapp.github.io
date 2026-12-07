@@ -1,4 +1,4 @@
-"""Builds data/home_promos.json: the picture slider of Black Friday deals and holiday gifts on the home page.
+"""Builds data/home_promos.json: the picture slider of Christmas gift picks and holiday gifts on the home page.
 Reads the finished gifts page (/gifts/index.html), so it always matches what the gift shop shows.
 Run after tools/gifts_page.py:  python3 tools/home_promos.py"""
 import datetime
@@ -13,7 +13,7 @@ OUT = ROOT / 'data' / 'home_promos.json'
 
 # (section id on the gifts page, label shown on the slide, how many to take)
 SECTIONS = [
-    ('deals', 'Black Friday', 8),
+    ('deals', 'Christmas pick', 8),
     ('under-25', 'Gift under $25', 3),
     ('under-50', 'Gift under $50', 3),
     ('under-100', 'Gift under $100', 3),

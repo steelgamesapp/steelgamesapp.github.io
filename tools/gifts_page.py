@@ -17,7 +17,7 @@ ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 GEAR = os.path.join(ROOT, "gear.html")
 OUT_DIR = os.path.join(ROOT, "gifts")
 URL = "https://steelgamesapp.com/gifts/"
-BLACK_FRIDAY = "Black Friday is Friday, Nov 27 and Cyber Monday is Monday, Nov 30, 2026"
+CHRISTMAS_NOTE = "Christmas is Friday, Dec 25, 2026"
 
 BUDGETS = [("under-25", "Stocking stuffers under $25", 0, 25),
            ("under-50", "Gifts from $25 to $50", 25, 50),
@@ -50,12 +50,12 @@ GAME_LINKS = [("/gift-cards/", "PlayStation and Xbox gift cards"), ("/deals/free
               ("/guides/best-co-op-pc-games-under-10-dollars/", "Best co-op PC games under $10"),
               ("/guides/best-pc-games-under-10-dollars-worth-buying/", "Best PC games under $10 worth buying"),
               ("/games.html", "Every game we track, with the lowest price")]
-GUIDE_LINKS = [("/guides/best-gifts-for-pc-gamers-under-100/", "Best gifts for PC gamers under $100"),
+GUIDE_LINKS = [("/guides/christmas-gaming-gift-guide-2026/", "Christmas 2026 gaming gift guide"),
+               ("/guides/best-gifts-for-pc-gamers-under-100/", "Best gifts for PC gamers under $100"),
                ("/guides/best-gaming-gifts-under-50/", "Best gaming gifts under $50"),
                ("/guides/best-gaming-headset-under-100/", "Best gaming headset under $100"),
                ("/guides/best-budget-gaming-desk-setup/", "Build a budget PC gaming desk setup"),
-               ("/guides/best-usb-microphone-for-streaming-under-100/", "Best USB microphone for streaming"),
-               ("/guides/black-friday-2026-pc-game-deals-guide/", "Black Friday 2026 PC game deals guide")]
+               ("/guides/best-usb-microphone-for-streaming-under-100/", "Best USB microphone for streaming")]
 
 
 # Offers marked data-until="YYYY-MM-DD" (copied from gear.html) hide themselves after that day, US Central time.
@@ -119,10 +119,10 @@ def main():
     asof = asof.group(1) if asof else "the date shown on our Gear page"
 
     # ---- head: new title, description, canonical, social tags
-    title = "Gaming gifts for Black Friday and Christmas 2026 | SteelGames"
+    title = "Christmas 2026 Gaming Gift Guide & Holiday Shop | SteelGames"
     count_all = len([c for c in cards])
-    desc = (f"{count_all} gaming gift ideas for PC and console gamers, sorted by budget and by the kind of gamer: "
-            "stocking stuffers under $25, gifts under $50 and $100, big gifts, Black Friday deals and games to gift.")
+    desc = (f"{count_all} Christmas 2026 gaming gift ideas for PC and console gamers, sorted by budget and by the kind of gamer: "
+            "stocking stuffers under $25, gifts under $50 and $100, big gifts, gift cards and games to gift.")
     head = re.sub(r"<title>.*?</title>", f"<title>{esc(title)}</title>", head, count=1, flags=re.S)
     head = re.sub(r'(<meta name="description" content=")[^"]*(")', lambda m: m.group(1) + esc(desc) + m.group(2), head, count=1)
     head = re.sub(r'(<link rel="canonical" href=")[^"]*(")', lambda m: m.group(1) + URL + m.group(2), head, count=1)
@@ -153,10 +153,10 @@ def main():
     out_sections, jump, total = [], [], 0
     deals = [c for c in cards if c["group"] == "deals"]
     if deals:
-        out_sections.append(section("deals", "Black Friday deals now",
-                                    esc(BLACK_FRIDAY) + ". These sales are run by the stores, can change at any time and some end sooner, so check the final price at checkout.",
+        out_sections.append(section("deals", "Top Christmas gift picks & holiday offers",
+                                    esc(CHRISTMAS_NOTE) + '. Want a quick shortlist by budget? Read our <a href="/guides/christmas-gaming-gift-guide-2026/">Christmas 2026 Gaming Gift Guide</a>. Check each store for live pricing and shipping cutoffs.',
                                     '<div class="cat">' + grid(deals) + "</div>"))
-        jump.append(("deals", "Black Friday deals"))
+        jump.append(("deals", "Christmas picks"))
         total += len(deals)
 
     priced = sorted([c for c in cards if c["price"] is not None and c["group"] != "deals"], key=lambda c: (c["price"], c["name"]))
@@ -209,9 +209,9 @@ def main():
   <section class="intro">
     <div class="wrap">
       {star}
-      <h1>Gaming gifts for Black Friday and Christmas 2026</h1>
-      <p class="lede">{total} gift ideas for PC and console gamers, sorted by budget and by the kind of gamer you are shopping for. Brand-store prices were checked on {esc(asof)}; Amazon buttons show today's price and reviews.</p>
-      <div class="gift-dates"><span><b>Black Friday:</b> Fri, Nov 27</span><span><b>Cyber Monday:</b> Mon, Nov 30</span><span><b>Christmas:</b> Fri, Dec 25. Check each store's holiday shipping dates before you order.</span></div>
+      <h1>Christmas 2026 gaming gift guide &amp; shop</h1>
+      <p class="lede">{total} Christmas gift ideas for PC and console gamers, sorted by budget and by the kind of gamer you are shopping for. Brand-store prices were checked on {esc(asof)}; Amazon buttons show today's price and reviews.</p>
+      <div class="gift-dates"><span><b>Christmas:</b> Fri, Dec 25, 2026</span><span><b>Shortlist:</b> <a href="/guides/christmas-gaming-gift-guide-2026/" style="color:#FFB020">Read our Christmas 2026 Gift Guide &rarr;</a></span><span><b>Last-minute:</b> <a href="/gift-cards/" style="color:#FFB020">Instant PlayStation, Xbox &amp; Steam gift cards</a></span></div>
       <p class="notice"><strong>How we make money:</strong> As an Amazon Associate and a partner of the brands featured here, SteelGames earns from qualifying purchases. Every product button on this page is an affiliate link, and it costs you nothing extra. These are picks we chose, and we have not tested them ourselves.</p>
       <div class="gift-search"><input type="search" id="gift-q" placeholder="Search gifts, like keyboard, chair or controller" aria-label="Search gifts"><p id="gift-count" aria-live="polite"></p></div>
     </div>
