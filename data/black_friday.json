@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-07T12:12:18Z",
+ "updated": "2026-12-07T13:37:48Z",
  "gear": [
   {
    "brand": "Satechi",
@@ -106,7 +106,7 @@
    "price": 1079.99,
    "was": 1599.99,
    "off": 33,
-   "url": "https://go.sjv.io/c/8059330/2860735/32662?prodsku=46843968717049&u=https%3A%2F%2Fwww.autofull.com%2Fproducts%2Fg7-gaming-chair-and-a4-pro-desk-chair-combo-%25F0%259F%2592%25A5combo-off%3Fvariant%3D46843968717049&intsrc=APIG_22782",
+   "url": "https://go.sjv.io/c/8059330/2860735/32662?prodsku=8947849101561&u=https%3A%2F%2Fwww.autofull.com%2Fproducts%2Fg7-gaming-chair-and-a4-pro-desk-chair-combo-%25F0%259F%2592%25A5combo-off&intsrc=APIG_22782",
    "img": "https://cdn.shopify.com/s/files/1/0303/9805/4531/files/20251109-151002.jpg?v=1762672486"
   },
   {
@@ -308,14 +308,6 @@
    "img": "https://cdn.loaded.com/500x706/media/catalog/product/s/i/sims4swe.jpg"
   },
   {
-   "name": "The Sims 4 - Eco Lifestyle PC",
-   "price": 11.79,
-   "was": 45.79,
-   "off": 74,
-   "url": "https://go.loaded.com/c/8059330/1625317/18216?prodsku=TS4ECOLSTPC&u=https%3A%2F%2Fwww.loaded.com%2Fthe-sims-4-eco-lifestyle-origin-pc%3F__currency%3Dusd&intsrc=APIG_12134",
-   "img": "https://cdn.loaded.com/500x706/media/catalog/product/s/i/sims4els.jpg"
-  },
-  {
    "name": "The Sims 4 - Cottage Living PC",
    "price": 12.39,
    "was": 45.79,
@@ -424,15 +416,6 @@
    "url": "https://kinguin.sjv.io/c/8059330/3856237/50048?prodsku=11097&u=https%3A%2F%2Fwww.kinguin.net%2Fen%2Fcategory%2F11097%2Fxbox-live-us-10-usd-prepaid%3Fnosalesbooster%3D1%26currency%3DUSD&intsrc=APIG_32658&subId1=site-bf-card-xbox10-kinguin"
   },
   {
-   "card": "PlayStation Store",
-   "face": 75,
-   "store": "Kinguin",
-   "usd": 69.64,
-   "approx": true,
-   "off": 7,
-   "url": "https://kinguin.sjv.io/c/8059330/3856237/50048?prodsku=41259&u=https%3A%2F%2Fwww.kinguin.net%2Fen%2Fcategory%2F41259%2Fplaystation-network-card-usd-75-gift-card-us%3Fnosalesbooster%3D1%26currency%3DUSD&intsrc=APIG_32658&subId1=site-bf-card-psn75-kinguin"
-  },
-  {
    "card": "Roblox",
    "face": 50,
    "store": "Gameseal",
@@ -460,15 +443,6 @@
    "url": "https://kinguin.sjv.io/c/8059330/3856237/50048?prodsku=51810&u=https%3A%2F%2Fwww.kinguin.net%2Fen%2Fcategory%2F51810%2Fplaystation-network-card-usd-25-gift-card-us%3Fnosalesbooster%3D1%26currency%3DUSD&intsrc=APIG_32658&subId1=site-bf-card-psn25-kinguin"
   },
   {
-   "card": "PlayStation Store",
-   "face": 50,
-   "store": "Kinguin",
-   "usd": 47.17,
-   "approx": true,
-   "off": 6,
-   "url": "https://kinguin.sjv.io/c/8059330/3856237/50048?prodsku=1970&u=https%3A%2F%2Fwww.kinguin.net%2Fen%2Fcategory%2F1970%2Fplaystation-network-card-usd-50-gift-card-us%3Fnosalesbooster%3D1%26currency%3DUSD&intsrc=APIG_32658&subId1=site-bf-card-psn50-kinguin"
-  },
-  {
    "card": "Xbox",
    "face": 50,
    "store": "Kinguin",
@@ -476,6 +450,24 @@
    "approx": true,
    "off": 6,
    "url": "https://kinguin.sjv.io/c/8059330/3856237/50048?prodsku=7234&u=https%3A%2F%2Fwww.kinguin.net%2Fen%2Fcategory%2F7234%2Fxbox-live-usd-50-prepaid-card-us%3Fnosalesbooster%3D1%26currency%3DUSD&intsrc=APIG_32658&subId1=site-bf-card-xbox50-kinguin"
+  },
+  {
+   "card": "Nintendo eShop",
+   "face": 20,
+   "store": "Loaded",
+   "usd": 18.79,
+   "approx": false,
+   "off": 6,
+   "url": "https://go.loaded.com/c/8059330/1625317/18216?prodsku=NES20USD&u=https%3A%2F%2Fwww.loaded.com%2Fnintendo-eshop-card-20-usd%3F__currency%3Dusd&intsrc=APIG_12134&subId1=site-bf-card-nintendo20-loaded"
+  },
+  {
+   "card": "Nintendo eShop",
+   "face": 50,
+   "store": "Loaded",
+   "usd": 46.99,
+   "approx": false,
+   "off": 6,
+   "url": "https://go.loaded.com/c/8059330/1625317/18216?prodsku=NESC50USD&u=https%3A%2F%2Fwww.loaded.com%2Fnintendo-eshop-card-50-usd%3F__currency%3Dusd&intsrc=APIG_12134&subId1=site-bf-card-nintendo50-loaded"
   }
  ]
 }
