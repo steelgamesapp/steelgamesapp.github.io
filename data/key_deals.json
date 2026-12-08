@@ -2,7 +2,7 @@
  "days": [
   {
    "date": "2026-12-08",
-   "updated": "2026-12-08 00:48 UTC",
+   "updated": "2026-12-08 05:56 UTC",
    "picks": [
     {
      "gameID": "154826",
@@ -16,7 +16,7 @@
      "reviews": 588,
      "steam": "390720",
      "thumb": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/390720/capsule_231x87.jpg?t=1781884646",
-     "score": 9.5,
+     "score": 9.4,
      "low": 1.13
     },
     {
@@ -31,7 +31,7 @@
      "reviews": 158,
      "steam": "1318970",
      "thumb": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1318970/capsule_231x87.jpg?t=1678762520",
-     "score": 9.5,
+     "score": 9.3,
      "low": 0.99
     },
     {
@@ -46,7 +46,7 @@
      "reviews": 1974,
      "steam": "400170",
      "thumb": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/400170/capsule_231x87.jpg?t=1618303802",
-     "score": 9.4,
+     "score": 9.2,
      "low": 2.71
     },
     {
@@ -58,10 +58,10 @@
      "normal": 59.99,
      "off": 82,
      "rating": 89,
-     "reviews": 60807,
+     "reviews": 60809,
      "steam": "812140",
      "thumb": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/812140/capsule_231x87.jpg?t=1793886405",
-     "score": 9.0,
+     "score": 8.8,
      "low": 5.99
     },
     {
@@ -76,7 +76,7 @@
      "reviews": 1884,
      "steam": "334940",
      "thumb": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/334940/capsule_231x87.jpg?t=1763040310",
-     "score": 9.0,
+     "score": 8.9,
      "low": 1.99
     },
     {
@@ -88,10 +88,10 @@
      "normal": 39.99,
      "off": 81,
      "rating": 87,
-     "reviews": 35424,
+     "reviews": 35429,
      "steam": "1446780",
      "thumb": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1446780/capsule_231x87.jpg?t=1792548454",
-     "score": 9.0,
+     "score": 8.8,
      "low": 3.4
     },
     {
@@ -106,7 +106,7 @@
      "reviews": 568,
      "steam": "1267540",
      "thumb": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1267540/capsule_231x87.jpg?t=1725354407",
-     "score": 8.7,
+     "score": 8.5,
      "low": 2.34
     },
     {
@@ -118,10 +118,10 @@
      "normal": 19.99,
      "off": 90,
      "rating": 81,
-     "reviews": 7277,
+     "reviews": 7278,
      "steam": "960910",
      "thumb": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/960910/capsule_231x87.jpg?t=1675271942",
-     "score": 8.6,
+     "score": 8.4,
      "low": 0.99
     },
     {
@@ -132,11 +132,11 @@
      "sale": 2.99,
      "normal": 29.99,
      "off": 90,
-     "rating": 77,
-     "reviews": 1793,
+     "rating": 76,
+     "reviews": 1794,
      "steam": "1975440",
      "thumb": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1975440/fb77a40f8d73f2df0ab7b8902ab0fa910e861ea0/capsule_231x87.jpg?t=1725963350",
-     "score": 8.5,
+     "score": 8.4,
      "low": 1.19
     },
     {
@@ -151,7 +151,7 @@
      "reviews": 842,
      "steam": "1385100",
      "thumb": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1385100/capsule_231x87.jpg?t=1793983298",
-     "score": 8.2,
+     "score": 8.0,
      "low": 1.85
     },
     {
@@ -166,7 +166,7 @@
      "reviews": 1016,
      "steam": "91200",
      "thumb": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/91200/capsule_231x87.jpg?t=1634818526",
-     "score": 8.1,
+     "score": 7.9,
      "low": 0.74
     },
     {
@@ -181,7 +181,7 @@
      "reviews": 9561,
      "steam": "682990",
      "thumb": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/682990/57f111ef33aaa1ecf27cea61960c5043b6cc8b0b/capsule_231x87.jpg?t=1775748556",
-     "score": 8.0,
+     "score": 7.8,
      "low": 1.39
     }
    ]
