@@ -2,7 +2,7 @@
  "days": [
   {
    "date": "2026-12-08",
-   "updated": "2026-12-08 05:56 UTC",
+   "updated": "2026-12-08 13:45 UTC",
    "picks": [
     {
      "gameID": "154826",
@@ -58,7 +58,7 @@
      "normal": 59.99,
      "off": 82,
      "rating": 89,
-     "reviews": 60809,
+     "reviews": 60811,
      "steam": "812140",
      "thumb": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/812140/capsule_231x87.jpg?t=1793886405",
      "score": 8.8,
@@ -88,7 +88,7 @@
      "normal": 39.99,
      "off": 81,
      "rating": 87,
-     "reviews": 35429,
+     "reviews": 35433,
      "steam": "1446780",
      "thumb": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1446780/capsule_231x87.jpg?t=1792548454",
      "score": 8.8,
@@ -118,7 +118,7 @@
      "normal": 19.99,
      "off": 90,
      "rating": 81,
-     "reviews": 7278,
+     "reviews": 7280,
      "steam": "960910",
      "thumb": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/960910/capsule_231x87.jpg?t=1675271942",
      "score": 8.4,
