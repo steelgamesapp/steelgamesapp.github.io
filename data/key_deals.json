@@ -2,22 +2,22 @@
  "days": [
   {
    "date": "2026-12-09",
-   "updated": "2026-12-09 13:46 UTC",
+   "updated": "2026-12-09 19:30 UTC",
    "picks": [
     {
      "gameID": "291975",
-     "dealID": "R8HMZp4cBuAht96%2BmDNh3j4d6D1v6OXm2z1y33qBJnk%3D",
+     "dealID": "fJzCyq4JD33CuwruFajDUfWmfEYAltMxacHydZ5nSwA%3D",
      "title": "Dying Light 2: Stay Human Digital Extras Edition",
-     "store": "IndieGala",
-     "sale": 6.99,
+     "store": "Gamesplanet",
+     "sale": 6.59,
      "normal": 69.99,
-     "off": 90,
+     "off": 91,
      "rating": 79,
      "reviews": 167885,
      "steam": "1150220",
      "thumb": "https://shared.fastly.steamstatic.com/store_item_assets/steam/subs/1150220/a0ced8851916c07adebcaff392330545e078fe1d/capsule_231x87.jpg?t=1738590604",
      "score": 10.0,
-     "low": 6.99
+     "low": 6.59
     },
     {
      "gameID": "227942",
