@@ -2,7 +2,7 @@
  "days": [
   {
    "date": "2026-12-10",
-   "updated": "2026-12-10 07:13 UTC",
+   "updated": "2026-12-10 13:47 UTC",
    "picks": [
     {
      "gameID": "186",
@@ -69,11 +69,11 @@
      "dealID": "jLgjGKYcfRav%2Bpm0%2F%2Bg9yMjmEEq5E86iQ7mZXVfvUhI%3D",
      "title": "The Quarry",
      "store": "GameBillet",
-     "sale": 5.35,
+     "sale": 5.18,
      "normal": 59.99,
      "off": 91,
      "rating": 83,
-     "reviews": 8577,
+     "reviews": 8578,
      "steam": "1577120",
      "thumb": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1577120/capsule_231x87.jpg?t=1730303267",
      "score": 9.4,
@@ -111,17 +111,17 @@
     },
     {
      "gameID": "234770",
-     "dealID": "7qKRovOBZnfsQUIMk6jUEyP4WpXaHh9axN2tmkC9irU%3D",
+     "dealID": "NP%2F7t5p%2FqZ5epnEjtpTBKbD0y4X2end8GMs56zQInH0%3D",
      "title": "Tails of Iron",
-     "store": "WinGameStore",
-     "sale": 3.39,
+     "store": "Fanatical",
+     "sale": 2.37,
      "normal": 24.99,
-     "off": 86,
+     "off": 91,
      "rating": 88,
      "reviews": 4228,
      "steam": "1283410",
      "thumb": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1283410/capsule_231x87.jpg?t=1737877432",
-     "score": 9.1,
+     "score": 8.6,
      "low": 1.62
     },
     {
@@ -148,7 +148,7 @@
      "normal": 29.99,
      "off": 85,
      "rating": 83,
-     "reviews": 64696,
+     "reviews": 64697,
      "steam": "379430",
      "thumb": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/379430/fa82785b12a0eecc4c37668f746feead770b9379/capsule_231x87.jpg?t=1770998376",
      "score": 8.7,
