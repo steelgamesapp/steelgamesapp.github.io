@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-10T09:45:12Z",
+ "updated": "2026-12-11T05:56:41Z",
  "gear": [
   {
    "brand": "Satechi",
@@ -18,33 +18,6 @@
    "off": 50,
    "url": "https://solakaka.sjv.io/c/8059330/4088125/59170?prodsku=14207077744943&u=https%3A%2F%2Fsolakaka.com%2Fproducts%2Fsolakaka-sm900-gaming-mouse&intsrc=APIG_37975",
    "img": "https://cdn.shopify.com/s/files/1/0910/3661/4959/files/SOLAKAKASM900_9.jpg?v=1776335014"
-  },
-  {
-   "brand": "AutoFull",
-   "name": "AutoFull M6 Ultra 2.0 Ergonomic Gaming Chair",
-   "price": 479.99,
-   "was": 899.99,
-   "off": 47,
-   "url": "https://go.sjv.io/c/8059330/2860735/32662?prodsku=8877584843001&u=https%3A%2F%2Fwww.autofull.com%2Fproducts%2F%25F0%259F%2594%25A5hot-sale%25F0%259F%2594%25A5-autofull-m6-ultra-gaming-chair&intsrc=APIG_22782",
-   "img": "https://cdn.shopify.com/s/files/1/0303/9805/4531/files/20251008-151910.jpg?v=1759908899"
-  },
-  {
-   "brand": "AutoFull",
-   "name": "AutoFull G7 Black Ergonomic Gaming Chair",
-   "price": 455.99,
-   "was": 799.99,
-   "off": 43,
-   "url": "https://go.sjv.io/c/8059330/2860735/32662?prodsku=49026118844665&u=https%3A%2F%2Fwww.autofull.com%2Fproducts%2Fautofull-g7-ergonomic-gaming-chair-black&intsrc=APIG_22782",
-   "img": "https://cdn.shopify.com/s/files/1/0303/9805/4531/files/gaming_chair_1_c5f546de-af69-4926-b5e4-a859ea893772.jpg?v=1777458714"
-  },
-  {
-   "brand": "AutoFull",
-   "name": "AutoFull G7 RGB Ergonomic Gaming Chair",
-   "price": 471.99,
-   "was": 799.99,
-   "off": 41,
-   "url": "https://go.sjv.io/c/8059330/2860735/32662?prodsku=48259707633913&u=https%3A%2F%2Fwww.autofull.com%2Fproducts%2Fautofull-g7-rgb-ergonomic-gaming-chair&intsrc=APIG_22782",
-   "img": "https://cdn.shopify.com/s/files/1/0303/9805/4531/files/G7_RGB_MainImage_03_41abd7e1-be56-4dba-b398-b5283ab185b3.png?v=1778730828"
   },
   {
    "brand": "SOLAKAKA",
@@ -66,15 +39,6 @@
   },
   {
    "brand": "AutoFull",
-   "name": "AutoFull G7 Ergonomic Gaming Chair",
-   "price": 455.99,
-   "was": 699.99,
-   "off": 35,
-   "url": "https://go.sjv.io/c/8059330/2860735/32662?prodsku=8752318054649&u=https%3A%2F%2Fwww.autofull.com%2Fproducts%2Fautofull-g7&intsrc=APIG_22782",
-   "img": "https://cdn.shopify.com/s/files/1/0303/9805/4531/files/G7_RGB_Main_Image_03_Product_image_Back_webp_37ab08d6-1767-4bdc-b50c-371024947795.webp?v=1778408723"
-  },
-  {
-   "brand": "AutoFull",
    "name": "AutoFull G7 Pink Ergonomic Gaming Chair",
    "price": 455.99,
    "was": 699.99,
@@ -93,12 +57,12 @@
   },
   {
    "brand": "AutoFull",
-   "name": "AutoFull M6 Ultra 2.0 Ergonomic Gaming Chair & A4 Pro Gaming Desk Bundle",
-   "price": 1079.99,
-   "was": 1599.99,
-   "off": 33,
-   "url": "https://go.sjv.io/c/8059330/2860735/32662?prodsku=48330251993337&u=https%3A%2F%2Fwww.autofull.com%2Fproducts%2Fautofull-m6-ultra-2-0-ergonomic-gaming-chair-a4-pro-gaming-desk-bundle&intsrc=APIG_22782",
-   "img": "https://cdn.shopify.com/s/files/1/0303/9805/4531/files/20260317-154756_1.jpg?v=1777372340"
+   "name": "AutoFull G7 RGB Ergonomic Gaming Chair",
+   "price": 471.99,
+   "was": 719.99,
+   "off": 34,
+   "url": "https://go.sjv.io/c/8059330/2860735/32662?prodsku=49026088337657&u=https%3A%2F%2Fwww.autofull.com%2Fproducts%2Fautofull-g7-rgb-ergonomic-gaming-chair-1&intsrc=APIG_22782",
+   "img": "https://cdn.shopify.com/s/files/1/0303/9805/4531/files/G7_RGB_MainImage_03_41abd7e1-be56-4dba-b398-b5283ab185b3.png?v=1778730828"
   },
   {
    "brand": "AutoFull",
@@ -111,6 +75,24 @@
   },
   {
    "brand": "AutoFull",
+   "name": "AutoFull M6 Ultra 2.0 Ergonomic Gaming Chair & A4 Pro Gaming Desk Bundle",
+   "price": 1079.99,
+   "was": 1599.99,
+   "off": 33,
+   "url": "https://go.sjv.io/c/8059330/2860735/32662?prodsku=48330251993337&u=https%3A%2F%2Fwww.autofull.com%2Fproducts%2Fautofull-m6-ultra-2-0-ergonomic-gaming-chair-a4-pro-gaming-desk-bundle&intsrc=APIG_22782",
+   "img": "https://cdn.shopify.com/s/files/1/0303/9805/4531/files/20260317-154756_1.jpg?v=1777372340"
+  },
+  {
+   "brand": "AutoFull",
+   "name": "AutoFull G7 Ergonomic Gaming Chair",
+   "price": 455.99,
+   "was": 669.99,
+   "off": 32,
+   "url": "https://go.sjv.io/c/8059330/2860735/32662?prodsku=10254852358393&u=https%3A%2F%2Fwww.autofull.com%2Fproducts%2Fautofull-g7-ergonomic-gaming-chair-1&intsrc=APIG_22782",
+   "img": "https://cdn.shopify.com/s/files/1/0303/9805/4531/files/G7_RGB_Main_Image_03_Product_image_Back_webp_37ab08d6-1767-4bdc-b50c-371024947795.webp?v=1778408723"
+  },
+  {
+   "brand": "AutoFull",
    "name": "AutoFull G7 White Ergonomic Gaming Chair",
    "price": 455.99,
    "was": 669.99,
@@ -120,12 +102,30 @@
   },
   {
    "brand": "AutoFull",
+   "name": "AutoFull G7 Black Ergonomic Gaming Chair",
+   "price": 455.99,
+   "was": 669.99,
+   "off": 32,
+   "url": "https://go.sjv.io/c/8059330/2860735/32662?prodsku=47085555450105&u=https%3A%2F%2Fwww.autofull.com%2Fproducts%2Fautofull-g7-black-ergonomic-gaming-chair&intsrc=APIG_22782",
+   "img": "https://cdn.shopify.com/s/files/1/0303/9805/4531/files/gaming_chair_1_c5f546de-af69-4926-b5e4-a859ea893772.jpg?v=1777458714"
+  },
+  {
+   "brand": "AutoFull",
    "name": "AutoFull M6 Ultra+ 2.0 Shiatsu Massage Gaming Chair & A4 Pro Gaming Desk Bundle",
    "price": 1319.98,
    "was": 1899.99,
    "off": 31,
    "url": "https://go.sjv.io/c/8059330/2860735/32662?prodsku=67853731037433&u=https%3A%2F%2Fwww.autofull.com%2Fproducts%2Fautofull-m6-ultra-2-0-shiatsu-massage-gaming-chair-gaming-desk-bundle&intsrc=APIG_22782",
    "img": "https://cdn.shopify.com/s/files/1/0303/9805/4531/files/20260602-141934.jpg?v=1786096470"
+  },
+  {
+   "brand": "AutoFull",
+   "name": "AutoFull M6 Ultra 2.0 Ergonomic Gaming Chair",
+   "price": 479.99,
+   "was": 699.99,
+   "off": 31,
+   "url": "https://go.sjv.io/c/8059330/2860735/32662?prodsku=9313644282105&u=https%3A%2F%2Fwww.autofull.com%2Fproducts%2Fautofull-m6-ultra-2-ergonomic-gaming-chair&intsrc=APIG_22782",
+   "img": "https://cdn.shopify.com/s/files/1/0303/9805/4531/files/M602_Main_Image_01_Product_image_front_a23d8a92-2184-4bab-9ee6-7288dcac2373.png?v=1787040981"
   },
   {
    "brand": "SOLAKAKA",
@@ -173,24 +173,6 @@
    "img": "https://cdn.shopify.com/s/files/1/0910/3661/4959/files/E9-white.png?v=1776916094"
   },
   {
-   "brand": "Satechi",
-   "name": "Type-C Aluminum Monitor Stand Hub for iMac",
-   "price": 62.99,
-   "was": 89.99,
-   "off": 30,
-   "url": "https://satechi.pxf.io/c/8059330/3856653/50830?prodsku=1564891086936&u=https%3A%2F%2Fsatechi.com%2Fproducts%2Faluminum-imac-stand&intsrc=APIG_32670",
-   "img": "https://cdn.shopify.com/s/files/1/1520/4366/products/type-c-aluminum-monitor-stand-hub-for-imac-usb-c-satechi-silver-790438.jpg?v=1762439998"
-  },
-  {
-   "brand": "Satechi",
-   "name": "USB-C NVMe and SATA SSD Enclosure",
-   "price": 34.99,
-   "was": 49.99,
-   "off": 30,
-   "url": "https://satechi.pxf.io/c/8059330/3856653/50830?prodsku=40001937539160&u=https%3A%2F%2Fsatechi.com%2Fproducts%2Fusb-c-aluminum-tool-free-enclosure-for-m-2-pcie-nvme-and-sata-ssds&intsrc=APIG_32670",
-   "img": "https://cdn.shopify.com/s/files/1/1520/4366/products/usb-c-aluminum-tool-free-enclosure-for-m2-pcie-nvme-and-sata-ssd-satechi-450176.jpg?v=1762441240"
-  },
-  {
    "brand": "SOLAKAKA",
    "name": "SOLAKAKA KI99 Pro and SM600 Wireless Keyboard and Mouse Combo",
    "price": 79.99,
@@ -210,14 +192,6 @@
   }
  ],
  "games": [
-  {
-   "name": "Red Dead Redemption 2 PC - Rockstar Games Launcher",
-   "price": 13.69,
-   "was": 78.59,
-   "off": 83,
-   "url": "https://go.loaded.com/c/8059330/1625317/18216?prodsku=RDDDR2PC_2&u=https%3A%2F%2Fwww.loaded.com%2Fred-dead-redemption-2-pc-rockstar-cd-key%3F__currency%3Dusd&intsrc=APIG_12134",
-   "img": "https://cdn.loaded.com/500x706/media/catalog/product/f/i/fifa-22-pc-game-origin-cover_4_.jpg"
-  },
   {
    "name": "SILENT HILL 2 PC",
    "price": 18.99,
@@ -299,6 +273,14 @@
    "img": "https://cdn.loaded.com/500x706/media/catalog/product/n/e/new_project_-_2023-01-31t162306.683_1_1.jpg"
   },
   {
+   "name": "The Sims 4 - Snowy Escape PC",
+   "price": 11.09,
+   "was": 45.79,
+   "off": 76,
+   "url": "https://go.loaded.com/c/8059330/1625317/18216?prodsku=TS4SNWEPC&u=https%3A%2F%2Fwww.loaded.com%2Fthe-sims-4-snowy-escape-pc-origin%3F__currency%3Dusd&intsrc=APIG_12134",
+   "img": "https://cdn.loaded.com/500x706/media/catalog/product/s/i/sims4swe.jpg"
+  },
+  {
    "name": "The Sims 4 - Eco Lifestyle PC",
    "price": 11.79,
    "was": 45.79,
@@ -331,6 +313,14 @@
    "img": "https://cdn.loaded.com/500x706/media/catalog/product/h/e/helldivers_2.png"
   },
   {
+   "name": "ELDEN RING NIGHTREIGN PC (North America)",
+   "price": 27.49,
+   "was": 39.99,
+   "off": 31,
+   "url": "https://go.loaded.com/c/8059330/1625317/18216?prodsku=ELDRNRNPC_USROW&u=https%3A%2F%2Fwww.loaded.com%2Felden-ring-nightreign-pc-us-mexico-steam%3F__currency%3Dusd&intsrc=APIG_12134",
+   "img": "https://cdn.loaded.com/500x706/media/catalog/product/e/l/elden_ring_nightreign_pc_1.png"
+  },
+  {
    "name": "Silent Hill Homecoming PC",
    "price": 6.49,
    "was": 23.59,
@@ -355,12 +345,20 @@
    "img": "https://cdn.loaded.com/500x706/media/catalog/product/a/s/assassin_s_creed_brotherhood_pc.png"
   },
   {
-   "name": "Final Fantasy III PC",
+   "name": "Assassin's Creed Revelations PC",
+   "price": 4.69,
+   "was": 16.39,
+   "off": 71,
+   "url": "https://go.loaded.com/c/8059330/1625317/18216?prodsku=3307215588277&u=https%3A%2F%2Fwww.loaded.com%2Fassassin-s-creed-revelations-pc%3F__currency%3Dusd&intsrc=APIG_12134",
+   "img": "https://cdn.loaded.com/500x706/media/catalog/product/a/s/assassin_s_creed_revelations_pc.png"
+  },
+  {
+   "name": "Final Fantasy XIII PC",
    "price": 5.59,
    "was": 14.39,
    "off": 61,
-   "url": "https://go.loaded.com/c/8059330/1625317/18216?prodsku=FINALFANT3PC&u=https%3A%2F%2Fwww.loaded.com%2Ffinal-fantasy-3-pc-steam%3F__currency%3Dusd&intsrc=APIG_12134",
-   "img": "https://cdn.loaded.com/500x706/media/catalog/product/f/f/ffcover_1_.jpg"
+   "url": "https://go.loaded.com/c/8059330/1625317/18216?prodsku=FINALFANT13PC&u=https%3A%2F%2Fwww.loaded.com%2Ffinal-fantasy-xiii-pc-steam%3F__currency%3Dusd&intsrc=APIG_12134",
+   "img": "https://cdn.loaded.com/500x706/media/catalog/product/f/i/final_fantasy_xiii_pc.jpg"
   },
   {
    "name": "Assassin's Creed 2 PC",
@@ -392,73 +390,73 @@
    "card": "Nintendo eShop",
    "face": 10,
    "store": "Kinguin",
-   "usd": 8.49,
+   "usd": 8.46,
    "approx": true,
    "off": 15,
    "url": "https://kinguin.sjv.io/c/8059330/3856237/50048?prodsku=3926&u=https%3A%2F%2Fwww.kinguin.net%2Fen%2Fcategory%2F3926%2Fnintendo-eshop-prepaid-card-usd-10-us-key%3Fnosalesbooster%3D1%26currency%3DUSD&intsrc=APIG_32658&subId1=site-bf-card-nintendo10-kinguin"
   },
   {
-   "card": "Nintendo eShop",
-   "face": 70,
-   "store": "Kinguin",
-   "usd": 62.03,
-   "approx": true,
-   "off": 11,
-   "url": "https://kinguin.sjv.io/c/8059330/3856237/50048?prodsku=58185&u=https%3A%2F%2Fwww.kinguin.net%2Fen%2Fcategory%2F58185%2Fnintendo-eshop-prepaid-card-usd-70-key-us%3Fnosalesbooster%3D1%26currency%3DUSD&intsrc=APIG_32658&subId1=site-bf-card-nintendo70-kinguin"
-  },
-  {
    "card": "Xbox",
    "face": 10,
    "store": "Kinguin",
-   "usd": 9.05,
+   "usd": 8.56,
+   "approx": true,
+   "off": 14,
+   "url": "https://kinguin.sjv.io/c/8059330/3856237/50048?prodsku=11097&u=https%3A%2F%2Fwww.kinguin.net%2Fen%2Fcategory%2F11097%2Fxbox-live-us-10-usd-prepaid%3Fnosalesbooster%3D1%26currency%3DUSD&intsrc=APIG_32658&subId1=site-bf-card-xbox10-kinguin"
+  },
+  {
+   "card": "Xbox",
+   "face": 15,
+   "store": "Kinguin",
+   "usd": 13.56,
+   "approx": true,
+   "off": 10,
+   "url": "https://kinguin.sjv.io/c/8059330/3856237/50048?prodsku=6319&u=https%3A%2F%2Fwww.kinguin.net%2Fen%2Fcategory%2F6319%2Fxbox-live-usd-15-prepaid-card-us%3Fnosalesbooster%3D1%26currency%3DUSD&intsrc=APIG_32658&subId1=site-bf-card-xbox15-kinguin"
+  },
+  {
+   "card": "Nintendo eShop",
+   "face": 70,
+   "store": "Gameseal",
+   "usd": 63.35,
    "approx": true,
    "off": 9,
-   "url": "https://kinguin.sjv.io/c/8059330/3856237/50048?prodsku=11097&u=https%3A%2F%2Fwww.kinguin.net%2Fen%2Fcategory%2F11097%2Fxbox-live-us-10-usd-prepaid%3Fnosalesbooster%3D1%26currency%3DUSD&intsrc=APIG_32658&subId1=site-bf-card-xbox10-kinguin"
+   "url": "https://impact.gameseal.com/c/8059330/3722709/25825?prodsku=31772&u=https%3A%2F%2Fgameseal.com%2Fnintendo-eshop-card-70-usd-key-united-states%3Fcurrency%3DUSD&intsrc=APIG_29769&subId1=site-bf-card-nintendo70-gameseal"
   },
   {
    "card": "PlayStation Store",
    "face": 10,
    "store": "Kinguin",
-   "usd": 9.26,
+   "usd": 9.16,
+   "approx": true,
+   "off": 8,
+   "url": "https://kinguin.sjv.io/c/8059330/3856237/50048?prodsku=3292&u=https%3A%2F%2Fwww.kinguin.net%2Fen%2Fcategory%2F3292%2Fplaystation-network-card-usd-10-gift-card-us%3Fnosalesbooster%3D1%26currency%3DUSD&intsrc=APIG_32658&subId1=site-bf-card-psn10-kinguin"
+  },
+  {
+   "card": "Xbox",
+   "face": 25,
+   "store": "Kinguin",
+   "usd": 23.36,
    "approx": true,
    "off": 7,
-   "url": "https://kinguin.sjv.io/c/8059330/3856237/50048?prodsku=3292&u=https%3A%2F%2Fwww.kinguin.net%2Fen%2Fcategory%2F3292%2Fplaystation-network-card-usd-10-gift-card-us%3Fnosalesbooster%3D1%26currency%3DUSD&intsrc=APIG_32658&subId1=site-bf-card-psn10-kinguin"
+   "url": "https://kinguin.sjv.io/c/8059330/3856237/50048?prodsku=6320&u=https%3A%2F%2Fwww.kinguin.net%2Fen%2Fcategory%2F6320%2Fxbox-live-usd-25-prepaid-card-us%3Fnosalesbooster%3D1%26currency%3DUSD&intsrc=APIG_32658&subId1=site-bf-card-xbox25-kinguin"
   },
   {
    "card": "Roblox",
    "face": 50,
    "store": "Gameseal",
-   "usd": 46.62,
-   "approx": true,
+   "usd": 46.5,
+   "approx": false,
    "off": 7,
-   "url": "https://impact.gameseal.com/c/8059330/3722709/25825?prodsku=48597&u=https%3A%2F%2Fgameseal.com%2Froblox-card-50-usd-key-united-states%3Fcurrency%3DUSD&intsrc=APIG_29769&subId1=site-bf-card-roblox50-gameseal"
+   "url": "https://impact.gameseal.com/c/8059330/3035464/25825?prodsku=48597&u=https%3A%2F%2Fgameseal.com%2Froblox-card-50-usd-key-united-states%3Fcurrency%3DUSD&intsrc=APIG_24509&subId1=site-bf-card-roblox50-gameseal"
   },
   {
    "card": "PlayStation Store",
    "face": 25,
    "store": "Kinguin",
-   "usd": 23.54,
+   "usd": 23.4,
    "approx": true,
    "off": 6,
    "url": "https://kinguin.sjv.io/c/8059330/3856237/50048?prodsku=51810&u=https%3A%2F%2Fwww.kinguin.net%2Fen%2Fcategory%2F51810%2Fplaystation-network-card-usd-25-gift-card-us%3Fnosalesbooster%3D1%26currency%3DUSD&intsrc=APIG_32658&subId1=site-bf-card-psn25-kinguin"
-  },
-  {
-   "card": "Xbox",
-   "face": 25,
-   "store": "Kinguin",
-   "usd": 23.45,
-   "approx": true,
-   "off": 6,
-   "url": "https://kinguin.sjv.io/c/8059330/3856237/50048?prodsku=6320&u=https%3A%2F%2Fwww.kinguin.net%2Fen%2Fcategory%2F6320%2Fxbox-live-usd-25-prepaid-card-us%3Fnosalesbooster%3D1%26currency%3DUSD&intsrc=APIG_32658&subId1=site-bf-card-xbox25-kinguin"
-  },
-  {
-   "card": "Nintendo eShop",
-   "face": 20,
-   "store": "Loaded",
-   "usd": 18.79,
-   "approx": false,
-   "off": 6,
-   "url": "https://go.loaded.com/c/8059330/1625317/18216?prodsku=NES20USD&u=https%3A%2F%2Fwww.loaded.com%2Fnintendo-eshop-card-20-usd%3F__currency%3Dusd&intsrc=APIG_12134&subId1=site-bf-card-nintendo20-loaded"
   }
  ]
 }
