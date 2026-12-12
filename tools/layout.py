@@ -36,6 +36,7 @@ def head(title, desc, canonical, extra=""):
 <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-3613204296597380" crossorigin="anonymous"></script>
 <script data-goatcounter="https://steelgames.goatcounter.com/count" async src="//gc.zgo.at/count.js"></script>
 <script src="/assets/shop.js" defer></script>
+<script src="/assets/signup.js" defer></script>
 {extra}<link rel="stylesheet" href="/assets/mobile.css"></head>
 <body><a class="skip" href="#main" onclick="var m=document.querySelector('main');if(m){{m.setAttribute('tabindex','-1');m.focus();m.scrollIntoView();}}return false;">Skip to content</a>
 """
