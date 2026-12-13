@@ -1,6 +1,8 @@
 # Daily delta log (newest first, under 10 lines per entry, no secrets: repo is public)
 
 ## 2026-12-13
+- Decided: owner moved the PR #3 go-live to a separate task; this session does not merge it or ask about it.
+- Open: GoatCounter numbers from owner; Buttondown account; owner pins comments.
 - Did: first nightly run with vidIQ and Impact. YouTube about 42k views in 28 days (up about 4%), 7 subscribers gained (flat). Impact clicks about 220 since Dec 1, only 13 new since Dec 6, still 0 sales.
 - Changed: metrics-baseline and open-items updated; nightly task now runs in the main session.
 - Improved: YouTube views slightly up. Not improved: affiliate clicks stalled after the early-December spike, no sales, no new subscribers.
