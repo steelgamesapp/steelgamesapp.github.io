@@ -1,5 +1,12 @@
 # Daily delta log (newest first, under 10 lines per entry, no secrets: repo is public)
 
+## 2026-12-13
+- Did: first nightly run with vidIQ and Impact. YouTube about 42k views in 28 days (up about 4%), 7 subscribers gained (flat). Impact clicks about 220 since Dec 1, only 13 new since Dec 6, still 0 sales.
+- Changed: metrics-baseline and open-items updated; nightly task now runs in the main session.
+- Improved: YouTube views slightly up. Not improved: affiliate clicks stalled after the early-December spike, no sales, no new subscribers.
+- Next action: merge PR #3 so the Christmas gifts page and signup box go live (18 days to Christmas).
+- Open: GoatCounter numbers from owner; Buttondown account; owner pins comments; PR #3 merge decision.
+
 ## 2026-12-11
 - Did: created the nightly review scheduled task (11:23 PM Central).
 - Open: add vidIQ and Impact connectors to it; merge PR #3.

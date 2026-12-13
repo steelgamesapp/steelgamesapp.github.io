@@ -5,4 +5,5 @@
 - Owner: pin the comment by hand on each updated video (copy in content/youtube-copy.md); the tools cannot pin.
 - Videos #11, #12, #14, #15, #16, #17 are not matched to a YouTube video yet (need owner or a title check).
 - PR #3 (draft) awaiting merge: Christmas page, signup box, link copy, memory setup.
-- Nightly review task created (runs 11:23 PM Central). It has NO connectors yet, so it cannot pull vidIQ or Impact numbers until the owner adds them in the routine's settings on claude.ai (Code > Routines). Also needs PR #3 merged so the brain is on the main branch.
+- Nightly review now runs at 11:41 PM Central inside the main chat session (it has vidIQ and Impact). A separate no-connector task (trig_014...) is paused. Owner could not reach the routine edit page (it showed plans), so connectors could not be attached there. PR #3 still needs merging so the Christmas page goes live and the brain lands on main.
+- Owner is opening GoatCounter to enable the visitor counter or paste numbers (asked Dec 13).
