@@ -1,6 +1,8 @@
 # Daily delta log (newest first, under 10 lines per entry, no secrets: repo is public)
 
 ## 2026-12-14
+- Did: wrote memory/ANTIGRAVITY_TASKS.md (browser tasks for Antigravity, no passwords).
+- Decided: owner logs in; passwords never go in repo or chat.
 - Did: fixed 2nd review round (initial gift count, atomic log write, search decode errors).
 - Decided: /s/#N links are intended (page uses number anchors); CRLF finding skipped, files are LF.
 - Did: fixed gifts search count for expired items; added lock to brain_log.
