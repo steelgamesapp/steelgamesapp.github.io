@@ -108,6 +108,8 @@ def build():
     page = (layout.head("Gear from our videos | SteelGames", "Find the gaming gear from any SteelGames Short or TikTok by its number.",
                         layout.SITE + "/s/", CSS) + layout.header("gear") + body + JS + layout.footer())
     os.makedirs(os.path.dirname(OUT), exist_ok=True)
+    if "ram-ticker.js" not in page:  # keep the site-wide RAM ticker another job adds
+        page = page.replace('<link rel="stylesheet" href="/assets/mobile.css">', '<link rel="stylesheet" href="/assets/mobile.css"><script src="/assets/ram-ticker.js" defer></script>', 1)
     open(OUT, "w").write(page)
     print(f"wrote {OUT}: {len(vids)} videos")
 

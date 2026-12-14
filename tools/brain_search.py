@@ -13,6 +13,7 @@ if not words:
     sys.exit(__doc__)
 files = sorted(glob.glob(os.path.join(root, "topics", "*.md"))) + [os.path.join(root, "DAILY_LOG.md"), os.path.join(root, "BRAIN_INDEX.md")]
 hits = 0
+read_ok = 0
 for f in files:
     try:
         text = open(f, encoding="utf-8").read().split("\n")
@@ -22,8 +23,11 @@ for f in files:
     except UnicodeDecodeError:
         print(f"WARNING: could not read {os.path.relpath(f, root)} (not UTF-8); it was skipped")
         continue
+    read_ok += 1
     for i, line in enumerate(text, 1):
         if any(w in line.lower() for w in words):
-            print(f"{os.path.relpath(f, root)}:{i}: {line.strip()[:200]}")
+            print(f"{os.path.relpath(f, root)}:{i}: {line.strip()[:200] + (' ...[cut]' if len(line.strip()) > 200 else '')}")
             hits += 1
+if not read_ok:
+    sys.exit("ERROR: no memory file could be read. Check the memory/ folder.")
 print(f"{hits} matching lines" if hits else "No match. Tell the owner which section is missing from the index; do not read everything.")

@@ -24,7 +24,7 @@
     var sub = user ? (c.sub || '') : 'Real game deals and gear picks, posted as they happen.';
     var html = '<h2 style="margin:0 0 6px;font-size:20px">' + esc(head) + '</h2><p style="margin:0 0 12px;color:#CFC8F0;font-size:15px">' + esc(sub) + '</p>';
     if (user) {
-      html += '<form id="sg-signup-form" action="https://buttondown.com/api/emails/embed-subscribe/' + user + '" method="post" target="popupwindow" ' +
+      html += '<form id="sg-signup-form" action="https://buttondown.com/api/emails/embed-subscribe/' + user + '" method="post" target="sgsignup" ' +
         'style="display:flex;gap:8px;flex-wrap:wrap"><input type="email" name="email" required placeholder="you@example.com" aria-label="Email address" ' +
         'style="flex:1 1 240px;min-height:46px;padding:0 14px;border-radius:12px;border:1px solid #3A2C7A;background:#140D33;color:#fff;font:inherit;font-size:16px">' +
         '<input type="hidden" value="1" name="embed"><button type="submit" style="min-height:46px;padding:0 18px;border-radius:12px;border:0;background:#FF7A1A;color:#140D33;font:700 16px Inter,system-ui,sans-serif;cursor:pointer">Send me deals</button></form>' +
@@ -38,7 +38,7 @@
     var form = document.getElementById('sg-signup-form');
     if (form) form.addEventListener('submit', function () {
       count('signup/submit');
-      window.open('https://buttondown.com/' + user, 'popupwindow', 'scrollbars=yes,width=800,height=600');
+      window.open('about:blank', 'sgsignup', 'scrollbars=yes,width=800,height=600');
     });
   }).catch(function () {});
 })();

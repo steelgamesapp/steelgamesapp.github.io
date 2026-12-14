@@ -1,6 +1,8 @@
 # Daily delta log (newest first, under 10 lines per entry, no secrets: repo is public)
 
 ## 2026-12-14
+- Did: merged main, restored RAM ticker on /s/ (and made videos_page keep it), review round 5 fixes (multi-word gift search, signup popup target, search/yt_copy polish).
+- Decided: countdown stays on Central time (US shop); no change.
 - Did: review round 4 fixes (minus signs kept, unreadable-file warning, data-k keyword search, strict Buttondown username check).
 - Did: review round 3 fixes (dup guide link, signup double-run guard, empty search term, decode warning, missing pick).
 - Decided: /s/#N kept again (page uses anchors).
