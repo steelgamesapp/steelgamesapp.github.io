@@ -4268,7 +4268,7 @@ function run(){items=items.filter(function(i){return document.body.contains(i)})
 groups.forEach(function(g){var any=g.querySelector('.item:not([hidden])');g.classList.toggle('is-empty',!any);});
 [].slice.call(document.querySelectorAll('main .cat')).forEach(function(ct){ct.hidden=!ct.querySelector('.item:not([hidden])')&&!!ct.querySelector('.item');});
 c.textContent=v?(n+(n===1?' gift matches':' gifts match')):(items.length+' gift ideas');em.hidden=n>0;}
-q.addEventListener('input',run);run();})();
+q.addEventListener('input',run);window.__giftRun=run;run();})();
 </script>
 <footer class="site-footer">
   <div class="wrap">
@@ -4295,6 +4295,6 @@ q.addEventListener('input',run);run();})();
     <p>SteelGames is not affiliated with Valve, Epic Games, Microsoft, Sony, Nintendo or Amazon. Product and platform names belong to their owners.</p>
   </div>
 </footer>
-<script>document.querySelectorAll("[data-until]").forEach(function(e){if(Date.now()>Date.parse(e.dataset.until+"T23:59:59-06:00"))e.remove()});document.querySelectorAll("main section.group:not(.info)").forEach(function(g){if(!g.querySelector(".item"))g.remove()});document.querySelectorAll("nav.jump a").forEach(function(a){if(!document.querySelector(a.getAttribute("href")))a.remove()});</script>
+<script>document.querySelectorAll("[data-until]").forEach(function(e){if(Date.now()>Date.parse(e.dataset.until+"T23:59:59-06:00"))e.remove()});document.querySelectorAll("main section.group:not(.info)").forEach(function(g){if(!g.querySelector(".item"))g.remove()});document.querySelectorAll("nav.jump a").forEach(function(a){if(!document.querySelector(a.getAttribute("href")))a.remove()});if(window.__giftRun)window.__giftRun();</script>
 </body>
 </html>

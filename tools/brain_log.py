@@ -15,21 +15,27 @@ except ImportError:  # Windows: no lock, single writer assumed
     fcntl = None
 
 path = os.path.join(os.path.dirname(os.path.dirname(os.path.abspath(__file__))), "memory", "DAILY_LOG.md")
-lines = [a.strip() for a in sys.argv[1:] if a.strip()]
+lines = [a.strip().lstrip("- ").strip() for a in sys.argv[1:]]
+lines = [l for l in lines if l]
 if not lines or len(lines) > 9:
     sys.exit(__doc__)
 lock = open(path + ".lock", "w")
 if fcntl:
     fcntl.flock(lock, fcntl.LOCK_EX)
 text = open(path, encoding="utf-8").read()
+if text.startswith("## "):
+    text = "\n" + text  # heading at very start of file
 head, _, rest = text.partition("\n## ")
 today = datetime.date.today().isoformat()
-new = "".join(f"- {l.lstrip('- ')}\n" for l in lines)
+new = "".join(f"- {l}\n" for l in lines)
 if rest.startswith(today):
     title, _, body = rest.partition("\n")
     rest = f"{title}\n{new}{body}"
     out = head + "\n## " + rest
 else:
     out = head + f"\n## {today}\n{new}" + ("\n## " + rest if rest else "")
-open(path, "w", encoding="utf-8").write(out)
+tmp = path + ".tmp"
+with open(tmp, "w", encoding="utf-8") as fh:
+    fh.write(out)
+os.replace(tmp, path)
 print("logged to memory/DAILY_LOG.md")

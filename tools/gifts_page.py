@@ -61,7 +61,7 @@ GUIDE_LINKS = [("/guides/christmas-gaming-gift-guide-2026/", "Christmas 2026 gam
 
 
 # Offers marked data-until="YYYY-MM-DD" (copied from gear.html) hide themselves after that day, US Central time.
-HIDE_ENDED = '<script>document.querySelectorAll("[data-until]").forEach(function(e){if(Date.now()>Date.parse(e.dataset.until+"T23:59:59-06:00"))e.remove()});document.querySelectorAll("main section.group:not(.info)").forEach(function(g){if(!g.querySelector(".item"))g.remove()});document.querySelectorAll("nav.jump a").forEach(function(a){if(!document.querySelector(a.getAttribute("href")))a.remove()});</script>'
+HIDE_ENDED = '<script>document.querySelectorAll("[data-until]").forEach(function(e){if(Date.now()>Date.parse(e.dataset.until+"T23:59:59-06:00"))e.remove()});document.querySelectorAll("main section.group:not(.info)").forEach(function(g){if(!g.querySelector(".item"))g.remove()});document.querySelectorAll("nav.jump a").forEach(function(a){if(!document.querySelector(a.getAttribute("href")))a.remove()});if(window.__giftRun)window.__giftRun();</script>'
 
 
 def esc(t):
@@ -252,7 +252,7 @@ function run(){{items=items.filter(function(i){{return document.body.contains(i)
 groups.forEach(function(g){{var any=g.querySelector('.item:not([hidden])');g.classList.toggle('is-empty',!any);}});
 [].slice.call(document.querySelectorAll('main .cat')).forEach(function(ct){{ct.hidden=!ct.querySelector('.item:not([hidden])')&&!!ct.querySelector('.item');}});
 c.textContent=v?(n+(n===1?' gift matches':' gifts match')):(items.length+' gift ideas');em.hidden=n>0;}}
-q.addEventListener('input',run);run();}})();
+q.addEventListener('input',run);window.__giftRun=run;run();}})();
 </script>
 """
     page = head + body + footer

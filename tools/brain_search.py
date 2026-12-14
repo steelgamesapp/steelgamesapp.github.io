@@ -15,8 +15,8 @@ files = sorted(glob.glob(os.path.join(root, "topics", "*.md"))) + [os.path.join(
 hits = 0
 for f in files:
     try:
-        text = open(f, encoding="utf-8").read().splitlines()
-    except OSError:
+        text = open(f, encoding="utf-8").read().split("\n")
+    except (OSError, UnicodeDecodeError):
         continue
     for i, line in enumerate(text, 1):
         if any(w in line.lower() for w in words):
