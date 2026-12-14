@@ -9,7 +9,8 @@ import json
 import os
 
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
-vids = json.load(open(os.path.join(ROOT, "data", "videos.json"), encoding="utf-8"))["videos"]
+with open(os.path.join(ROOT, "data", "videos.json"), encoding="utf-8") as fh:
+    vids = json.load(fh)["videos"]
 lines = ["# YouTube and TikTok link copy (generated, do not edit by hand)\n",
          "Disclosure line to keep under every description: *Some links on our site are affiliate links. We may earn a commission at no extra cost to you.*\n"]
 for v in sorted(vids, key=lambda x: x["n"]):

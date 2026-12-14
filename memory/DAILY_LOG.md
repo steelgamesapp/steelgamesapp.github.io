@@ -1,6 +1,7 @@
 # Daily delta log (newest first, under 10 lines per entry, no secrets: repo is public)
 
 ## 2026-12-14
+- Did: review round 4 fixes (minus signs kept, unreadable-file warning, data-k keyword search, strict Buttondown username check).
 - Did: review round 3 fixes (dup guide link, signup double-run guard, empty search term, decode warning, missing pick).
 - Decided: /s/#N kept again (page uses anchors).
 - Did: wrote memory/ANTIGRAVITY_TASKS.md (browser tasks for Antigravity, no passwords).

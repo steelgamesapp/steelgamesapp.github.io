@@ -15,7 +15,8 @@ except ImportError:  # Windows: no lock, single writer assumed
     fcntl = None
 
 path = os.path.join(os.path.dirname(os.path.dirname(os.path.abspath(__file__))), "memory", "DAILY_LOG.md")
-lines = [a.strip().lstrip("- ").strip() for a in sys.argv[1:]]
+lines = [a.strip() for a in sys.argv[1:]]
+lines = [l[2:].strip() if l.startswith("- ") else l for l in lines]
 lines = [l for l in lines if l]
 if not lines or len(lines) > 9:
     sys.exit(__doc__)

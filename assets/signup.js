@@ -13,7 +13,8 @@
   function esc(s) { return String(s).replace(/[&<>"']/g, function (c) { return { '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[c]; }); }
   fetch('/data/signup.json', { cache: 'no-cache' }).then(function (r) { return r.ok ? r.json() : null; }).then(function (c) {
     if (!c) return;
-    var user = (c.buttondown_username || '').replace(/[^A-Za-z0-9_-]/g, '');
+    var user = String(c.buttondown_username || '').trim();
+    if (user && !/^[A-Za-z0-9_-]+$/.test(user)) user = ''; // invalid name: never post to a different account
     if (!user && !c.discord) return;
     var box = document.createElement('section');
     box.id = 'sg-signup';
