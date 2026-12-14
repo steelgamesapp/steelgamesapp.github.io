@@ -24,8 +24,10 @@ lock = open(path + ".lock", "w")
 if fcntl:
     fcntl.flock(lock, fcntl.LOCK_EX)
 text = open(path, encoding="utf-8").read()
+lead = ""
 if text.startswith("## "):
     text = "\n" + text  # heading at very start of file
+    lead = "strip"
 head, _, rest = text.partition("\n## ")
 today = datetime.date.today().isoformat()
 new = "".join(f"- {l}\n" for l in lines)
@@ -35,6 +37,8 @@ if rest.startswith(today):
     out = head + "\n## " + rest
 else:
     out = head + f"\n## {today}\n{new}" + ("\n## " + rest if rest else "")
+if lead:
+    out = out.lstrip("\n")
 tmp = path + ".tmp"
 with open(tmp, "w", encoding="utf-8") as fh:
     fh.write(out)

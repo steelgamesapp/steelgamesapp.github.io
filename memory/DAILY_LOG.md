@@ -1,6 +1,7 @@
 # Daily delta log (newest first, under 10 lines per entry, no secrets: repo is public)
 
 ## 2026-12-14
+- Did: review round 6 polish (yt_copy paragraph spacing, no-pick wording, log leading blank).
 - Did: merged main, restored RAM ticker on /s/ (and made videos_page keep it), review round 5 fixes (multi-word gift search, signup popup target, search/yt_copy polish).
 - Decided: countdown stays on Central time (US shop); no change.
 - Did: review round 4 fixes (minus signs kept, unreadable-file warning, data-k keyword search, strict Buttondown username check).
