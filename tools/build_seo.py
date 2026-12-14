@@ -505,13 +505,9 @@ def build_games(stores, today, seeds, fetch_game):
     json.dump(keep, open(GAME_IDS_FILE, "w"))
     os.makedirs(base, exist_ok=True)
     json.dump({gid: slug for gid, slug in tracked_slugs.items() if gid in keep}, open(os.path.join(base, "tracked.json"), "w"), separators=(",", ":"))
-    # Remove pages for games that are no longer tracked.
-    live = {x[0] for x in entries}
-    if os.path.isdir(base):
-        for name in os.listdir(base):
-            if name not in live and os.path.isdir(os.path.join(base, name)):
-                import shutil
-                shutil.rmtree(os.path.join(base, name))
+    # Keep pages for games that are no longer tracked, so links Google and
+    # visitors already know never turn into "Not found" (404) pages. They drop
+    # out of the sitemap and the game list, but the page itself stays up.
     cards = "".join(
         md if im is None else  # reused card from yesterday (fetch failed today)
         f'<a class="gcard" href="/game/{s}/"><span class="pic"><img src="{html.escape(im)}" alt="{html.escape(t)} cover art" loading="lazy" width="460" height="215"></span>'
