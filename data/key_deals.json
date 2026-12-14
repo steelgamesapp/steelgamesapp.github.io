@@ -2,7 +2,7 @@
  "days": [
   {
    "date": "2026-12-14",
-   "updated": "2026-12-14 07:17 UTC",
+   "updated": "2026-12-14 23:36 UTC",
    "picks": [
     {
      "gameID": "128",
@@ -58,7 +58,7 @@
      "normal": 39.99,
      "off": 92,
      "rating": 86,
-     "reviews": 15772,
+     "reviews": 15778,
      "steam": "1681430",
      "thumb": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1681430/capsule_231x87.jpg?t=1778174302",
      "score": 9.4,
@@ -76,21 +76,6 @@
      "reviews": 3259,
      "steam": "694280",
      "thumb": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/694280/capsule_231x87.jpg?t=1786965015",
-     "score": 9.3,
-     "low": 1.83
-    },
-    {
-     "gameID": "259706",
-     "dealID": "peJvnRd26WWrK2lH%2FZ%2F3Syh88et8lgTs4S93lSk51rM%3D",
-     "title": "Afterimage",
-     "store": "Green Man Gaming",
-     "sale": 1.83,
-     "normal": 24.99,
-     "off": 93,
-     "rating": 85,
-     "reviews": 1513,
-     "steam": "1701520",
-     "thumb": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1701520/capsule_231x87.jpg?t=1787333685",
      "score": 9.3,
      "low": 1.83
     },
@@ -118,7 +103,7 @@
      "normal": 29.99,
      "off": 90,
      "rating": 87,
-     "reviews": 35363,
+     "reviews": 35370,
      "steam": "412020",
      "thumb": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/412020/capsule_231x87.jpg?t=1796835825",
      "score": 8.9,
@@ -133,7 +118,7 @@
      "normal": 13.99,
      "off": 94,
      "rating": 81,
-     "reviews": 3163,
+     "reviews": 3164,
      "steam": "475550",
      "thumb": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/475550/capsule_231x87.jpg?t=1794572346",
      "score": 8.9,
@@ -148,7 +133,7 @@
      "normal": 17.99,
      "off": 90,
      "rating": 81,
-     "reviews": 1075,
+     "reviews": 1076,
      "steam": "761620",
      "thumb": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/761620/capsule_231x87.jpg?t=1796546002",
      "score": 8.8,
@@ -178,11 +163,26 @@
      "normal": 9.99,
      "off": 83,
      "rating": 82,
-     "reviews": 1776,
+     "reviews": 1779,
      "steam": "21980",
      "thumb": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/21980/capsule_231x87.jpg?t=1685519805",
      "score": 8.2,
      "low": 0.99
+    },
+    {
+     "gameID": "204421",
+     "dealID": "wRj94TzdcbMcU0yGIROKKgaxKuiChM4gyQrc0IQMQLs%3D",
+     "title": "Trine 4: The Nightmare Prince",
+     "store": "Green Man Gaming",
+     "sale": 2.46,
+     "normal": 29.99,
+     "off": 92,
+     "rating": 93,
+     "reviews": 2929,
+     "steam": "690640",
+     "thumb": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/690640/2f8046e5409963a84cec48d9c116f7ec287b9f76/capsule_231x87.jpg?t=1793616299",
+     "score": 9.7,
+     "low": 2.46
     }
    ]
   },
