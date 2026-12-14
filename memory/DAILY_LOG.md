@@ -1,6 +1,7 @@
 # Daily delta log (newest first, under 10 lines per entry, no secrets: repo is public)
 
 ## 2026-12-14
+- Did: fixed gifts search count for expired items; added lock to brain_log.
 - Did: fixed 4 review findings on PR #3 (signup path match, no-link signup box, pinned-comment link, search file errors).
 - Open: gifts search count includes expired items (not changed); brain_log concurrent-run race (low risk, one writer).
 

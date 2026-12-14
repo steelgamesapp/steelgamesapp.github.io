@@ -248,7 +248,7 @@ def main():
 (function(){{var el=document.getElementById('xmas-days');if(el){{var d=Math.ceil((Date.parse('2026-12-25T00:00:00-06:00')-Date.now())/864e5);el.textContent=d>1?d+' days until Christmas':(d===1?'Christmas is tomorrow':(d===0?'Merry Christmas!':'Shop early for next year'));}}}})();
 (function(){{var q=document.getElementById('gift-q'),c=document.getElementById('gift-count'),em=document.getElementById('gift-empty');
 var items=[].slice.call(document.querySelectorAll('main .item'));var groups=[].slice.call(document.querySelectorAll('main section.group:not(.info)'));
-function run(){{var v=(q.value||'').trim().toLowerCase(),n=0;items.forEach(function(i){{var ok=!v||i.textContent.toLowerCase().indexOf(v)>-1;i.hidden=!ok;if(ok)n++;}});
+function run(){{items=items.filter(function(i){{return document.body.contains(i)}});var v=(q.value||'').trim().toLowerCase(),n=0;items.forEach(function(i){{var ok=!v||i.textContent.toLowerCase().indexOf(v)>-1;i.hidden=!ok;if(ok)n++;}});
 groups.forEach(function(g){{var any=g.querySelector('.item:not([hidden])');g.classList.toggle('is-empty',!any);}});
 [].slice.call(document.querySelectorAll('main .cat')).forEach(function(ct){{ct.hidden=!ct.querySelector('.item:not([hidden])')&&!!ct.querySelector('.item');}});
 c.textContent=v?(n+(n===1?' gift matches':' gifts match')):(items.length+' gift ideas');em.hidden=n>0;}}

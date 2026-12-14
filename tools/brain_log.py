@@ -9,10 +9,18 @@ import datetime
 import os
 import sys
 
+try:
+    import fcntl
+except ImportError:  # Windows: no lock, single writer assumed
+    fcntl = None
+
 path = os.path.join(os.path.dirname(os.path.dirname(os.path.abspath(__file__))), "memory", "DAILY_LOG.md")
 lines = [a.strip() for a in sys.argv[1:] if a.strip()]
 if not lines or len(lines) > 9:
     sys.exit(__doc__)
+lock = open(path + ".lock", "w")
+if fcntl:
+    fcntl.flock(lock, fcntl.LOCK_EX)
 text = open(path, encoding="utf-8").read()
 head, _, rest = text.partition("\n## ")
 today = datetime.date.today().isoformat()
