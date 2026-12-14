@@ -9,14 +9,15 @@ import json
 import os
 
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
-vids = json.load(open(os.path.join(ROOT, "data", "videos.json")))["videos"]
+vids = json.load(open(os.path.join(ROOT, "data", "videos.json"), encoding="utf-8"))["videos"]
 lines = ["# YouTube and TikTok link copy (generated, do not edit by hand)\n",
          "Disclosure line to keep under every description: *Some links on our site are affiliate links. We may earn a commission at no extra cost to you.*\n"]
 for v in sorted(vids, key=lambda x: x["n"]):
     pick = v["pick"]["name"]
     lines.append(f"## #{v['n']} {v['title']}\n")
     lines.append(f"**Description, first line:** Gear from this video (#{v['n']}): https://steelgamesapp.com/s/#{v['n']}\n")
-    lines.append(f"**Pinned comment:** Gear from this video: steelgamesapp.com/s #{v['n']} (our pick: {pick}). Gift ideas for Christmas: steelgamesapp.com/gifts\n")
+    lines.append(f"**Pinned comment:** Gear from this video: https://steelgamesapp.com/s/#{v['n']} (our pick: {pick}). Gift ideas for Christmas: steelgamesapp.com/gifts\n")
     lines.append(f"**Say out loud near the end:** \"Gear from this video is number {v['n']} on steelgamesapp dot com slash s.\"\n")
-open(os.path.join(ROOT, "content", "youtube-copy.md"), "w").write("\n".join(lines))
+with open(os.path.join(ROOT, "content", "youtube-copy.md"), "w", encoding="utf-8") as fh:
+    fh.write("\n".join(lines))
 print(f"wrote content/youtube-copy.md for {len(vids)} videos")

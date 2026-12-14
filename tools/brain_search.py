@@ -14,7 +14,11 @@ if not words:
 files = sorted(glob.glob(os.path.join(root, "topics", "*.md"))) + [os.path.join(root, "DAILY_LOG.md"), os.path.join(root, "BRAIN_INDEX.md")]
 hits = 0
 for f in files:
-    for i, line in enumerate(open(f, encoding="utf-8"), 1):
+    try:
+        text = open(f, encoding="utf-8").read().splitlines()
+    except OSError:
+        continue
+    for i, line in enumerate(text, 1):
         if any(w in line.lower() for w in words):
             print(f"{os.path.relpath(f, root)}:{i}: {line.strip()[:200]}")
             hits += 1

@@ -1,5 +1,9 @@
 # Daily delta log (newest first, under 10 lines per entry, no secrets: repo is public)
 
+## 2026-12-14
+- Did: fixed 4 review findings on PR #3 (signup path match, no-link signup box, pinned-comment link, search file errors).
+- Open: gifts search count includes expired items (not changed); brain_log concurrent-run race (low risk, one writer).
+
 ## 2026-12-13
 - Decided: owner moved the PR #3 go-live to a separate task; this session does not merge it or ask about it.
 - Open: GoatCounter numbers from owner; Buttondown account; owner pins comments.

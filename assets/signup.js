@@ -5,7 +5,7 @@
 (function () {
   if (document.getElementById('sg-signup') || !document.querySelector('footer.site-footer')) return;
   var p = location.pathname;
-  if (/^\/(app|cart|wishlist|sync|privacy|terms|embed)/.test(p)) return;
+  if (/^\/(app|cart|wishlist|sync|privacy|terms|embed)(\/|\.html|$)/.test(p)) return;
   function count(path) {
     try { if (window.goatcounter && window.goatcounter.count) window.goatcounter.count({ path: path, title: p, event: true }); } catch (e) {}
   }
@@ -13,6 +13,7 @@
   fetch('/data/signup.json', { cache: 'no-cache' }).then(function (r) { return r.ok ? r.json() : null; }).then(function (c) {
     if (!c) return;
     var user = (c.buttondown_username || '').replace(/[^A-Za-z0-9_-]/g, '');
+    if (!user && !c.discord) return;
     var box = document.createElement('section');
     box.id = 'sg-signup';
     box.setAttribute('aria-label', 'Deal alerts');
