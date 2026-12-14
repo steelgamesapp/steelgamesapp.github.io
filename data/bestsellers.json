@@ -1,5 +1,5 @@
 {
-"updated": "2026-12-07T03:27:38Z",
+"updated": "2026-12-13T23:45:05Z",
 "source": "Amazon Best Sellers: PC Games & Accessories",
 "items": [
 {
@@ -21,7 +21,7 @@
 "kind": "mouse"
 },
 {
-"rank": 6,
+"rank": 5,
 "asin": "B081415GCS",
 "name": "Logitech G733 Lightspeed Wireless Gaming Headset - Black | Suspension Headband, Blue VO!CE Mic, PRO-G Audio, PC, PS5, PS4, Sw",
 "short": "Logitech G733 Lightspeed Wireless Gaming Headset",
@@ -31,12 +31,12 @@
 },
 {
 "rank": 7,
-"asin": "B07GBZ4Q68",
-"name": "Logitech G502 HERO Wired Gaming Mouse, HERO 25K Sensor for PC/Mac | High performance, 25,600 DPI, RGB, adjustable weights, 11",
-"short": "Logitech G502 HERO Wired Gaming Mouse",
-"img": "https://images-na.ssl-images-amazon.com/images/I/61ZCKIYRU6L._AC_SL400_.jpg",
-"url": "https://www.amazon.com/dp/B07GBZ4Q68?tag=steelgames-20",
-"kind": "mouse"
+"asin": "B00YXO5UKY",
+"name": "Turtle Beach Recon 50 Wired Multiplatform Gaming Headset for PS5,  Xbox, PC | PlayStation, PS4, Xbox Series X|S, Xbox One, Mo",
+"short": "Turtle Beach Recon 50 Wired Multiplatform Gaming Headset",
+"img": "https://images-na.ssl-images-amazon.com/images/I/71Exf0FTTjL._AC_SL400_.jpg",
+"url": "https://www.amazon.com/dp/B00YXO5UKY?tag=steelgames-20",
+"kind": "headset"
 },
 {
 "rank": 8,
@@ -49,24 +49,15 @@
 },
 {
 "rank": 9,
-"asin": "B00YXO5U40",
-"name": "Turtle Beach Recon 50 Wired  Multiplatform Gaming Headset for Xbox, PS5, PC | Xbox Series X|S, Xbox One, PlayStation, PS4, Mo",
-"short": "Turtle Beach Recon 50 Wired  Multiplatform Gaming Headset",
-"img": "https://images-na.ssl-images-amazon.com/images/I/617IVT65RxL._AC_SL400_.jpg",
-"url": "https://www.amazon.com/dp/B00YXO5U40?tag=steelgames-20",
-"kind": "headset"
-},
-{
-"rank": 10,
-"asin": "B07CMS5Q6N",
-"name": "Logitech G305 LIGHTSPEED Wireless Gaming Mouse, Hero 12K Sensor - White | 12,000 DPI, lightweight, 6 programmable buttons, 25",
-"short": "Logitech G305 LIGHTSPEED Wireless Gaming Mouse",
-"img": "https://images-na.ssl-images-amazon.com/images/I/51XH51COHTL._AC_SL400_.jpg",
-"url": "https://www.amazon.com/dp/B07CMS5Q6N?tag=steelgames-20",
+"asin": "B07GBZ4Q68",
+"name": "Logitech G502 Hero Wired Gaming Mouse, Hero 25K Sensor for PC/Mac | High Performance, 25,600 DPI, RGB, Adjustable Weights, 11",
+"short": "Logitech G502 Hero Wired Gaming Mouse",
+"img": "https://images-na.ssl-images-amazon.com/images/I/61A2SEGdV2L._AC_SL400_.jpg",
+"url": "https://www.amazon.com/dp/B07GBZ4Q68?tag=steelgames-20",
 "kind": "mouse"
 },
 {
-"rank": 11,
+"rank": 10,
 "asin": "B0CSY8PD63",
 "name": "BOBOVR S3 Pro Battery Strap Accessories,Head Air Cooling System and 10000mah Hot-swappable Battery Pack,Compatible with Meta",
 "short": "BOBOVR S3 Pro Battery Strap Accessories,Head Air Cooling",
@@ -75,22 +66,31 @@
 "kind": "gear"
 },
 {
-"rank": 12,
-"asin": "B0HGR4SDYC",
-"name": "AOC 2.4GHz Wireless Gaming Headset for PS5, PS4, PC, Switch, 45Hr, White | Bluetooth 6.0 Gaming Headphones with Noise Canceli",
-"short": "AOC 2.4GHz Wireless Gaming Headset for PS5",
-"img": "https://images-na.ssl-images-amazon.com/images/I/71HEIZFbBEL._AC_SL400_.jpg",
-"url": "https://www.amazon.com/dp/B0HGR4SDYC?tag=steelgames-20",
-"kind": "headset"
-},
-{
-"rank": 13,
+"rank": 11,
 "asin": "B0D14N2QZF",
 "name": "AULA F75 Pro Wireless Mechanical Keyboard,75% Hot Swappable Custom Keyboard with Knob,RGB Backlit,Pre-lubed Reaper Switches,S",
 "short": "AULA F75 Pro Wireless Mechanical Keyboard,75% Hot Swappable",
 "img": "https://images-na.ssl-images-amazon.com/images/I/61MC8BK0w0L._AC_SL400_.jpg",
 "url": "https://www.amazon.com/dp/B0D14N2QZF?tag=steelgames-20",
 "kind": "keyboard"
+},
+{
+"rank": 12,
+"asin": "B0C1GTXY5S",
+"name": "IMYB A36 Gaming Headset with Mic Stereo Headphones for Pc PS5, Xbox | RGB Wired Over-Ear Noise Cancelling for Xbox Series X/S",
+"short": "IMYB A36 Gaming Headset with Mic Stereo Headphones for Pc",
+"img": "https://images-na.ssl-images-amazon.com/images/I/61n3DWmBUTL._AC_SL400_.jpg",
+"url": "https://www.amazon.com/dp/B0C1GTXY5S?tag=steelgames-20",
+"kind": "headset"
+},
+{
+"rank": 13,
+"asin": "B0HHLTJQCS",
+"name": "AOC 2.4GHz Wireless Gaming Headset for PS5, PS4, PC, Switch, 45Hr, Black | Bluetooth 6.0 Gaming Headphones with Noise Canceli",
+"short": "AOC 2.4GHz Wireless Gaming Headset for PS5",
+"img": "https://images-na.ssl-images-amazon.com/images/I/71-y9dbLpTL._AC_SL400_.jpg",
+"url": "https://www.amazon.com/dp/B0HHLTJQCS?tag=steelgames-20",
+"kind": "headset"
 },
 {
 "rank": 14,
@@ -103,105 +103,6 @@
 },
 {
 "rank": 15,
-"asin": "B0943J7HJG",
-"name": "Logitech G502 X Wired Gaming Mouse - White | LIGHTFORCE Hybrid Optical-Mechanical Switches, 13 Buttons, Infinite Scroll, PC/M",
-"short": "Logitech G502 X Wired Gaming Mouse",
-"img": "https://images-na.ssl-images-amazon.com/images/I/61aFExDgcuL._AC_SL400_.jpg",
-"url": "https://www.amazon.com/dp/B0943J7HJG?tag=steelgames-20",
-"kind": "mouse"
-},
-{
-"rank": 16,
-"asin": "B086PKMZ21",
-"name": "Razer BlackShark V2 X Wired Gaming Headset with Mic for PC and PS5, Black | TriForce Titanium 50 mm Drivers, HyperClear Cardi",
-"short": "Razer BlackShark V2 X Wired Gaming Headset with Mic for PC",
-"img": "https://images-na.ssl-images-amazon.com/images/I/71-mnhc4Q8L._AC_SL400_.jpg",
-"url": "https://www.amazon.com/dp/B086PKMZ21?tag=steelgames-20",
-"kind": "headset"
-},
-{
-"rank": 18,
-"asin": "B0DXTV9BGJ",
-"name": "Redragon S101M-KS Gaming Keyboard and Mouse Wireless with Tri-Mode, RGB Keyboard and 4800 DPI Gaming Mouse, 10 Independent Mu",
-"short": "Redragon S101M-KS Gaming Keyboard and Mouse Wireless with",
-"img": "https://images-na.ssl-images-amazon.com/images/I/7165L+SRfDL._AC_SL400_.jpg",
-"url": "https://www.amazon.com/dp/B0DXTV9BGJ?tag=steelgames-20",
-"kind": "mouse"
-},
-{
-"rank": 19,
-"asin": "B0C1GTXY5S",
-"name": "IMYB A36 Gaming Headset with Mic Stereo Headphones for Pc PS5, Xbox | RGB Wired Over-Ear Noise Cancelling for Xbox Series X/S",
-"short": "IMYB A36 Gaming Headset with Mic Stereo Headphones for Pc",
-"img": "https://images-na.ssl-images-amazon.com/images/I/61n3DWmBUTL._AC_SL400_.jpg",
-"url": "https://www.amazon.com/dp/B0C1GTXY5S?tag=steelgames-20",
-"kind": "headset"
-},
-{
-"rank": 20,
-"asin": "B0D739FJLG",
-"name": "8Bitdo Ultimate 2C Wireless Controller for Windows PC and Android, with 1000 Hz Polling Rate, Hall Effect Joysticks and Trigg",
-"short": "8Bitdo Ultimate 2C Wireless Controller for Windows PC and",
-"img": "https://images-na.ssl-images-amazon.com/images/I/51DTcaDKELL._AC_SL400_.jpg",
-"url": "https://www.amazon.com/dp/B0D739FJLG?tag=steelgames-20",
-"kind": "controller"
-},
-{
-"rank": 21,
-"asin": "B09C13PZX7",
-"name": "Razer Basilisk V3 Customizable RGB Wired Ergonomic Gaming Mouse, Black | Fastest Gaming Mouse Switch, Chroma RGB Lighting, 26",
-"short": "Razer Basilisk V3 Customizable RGB Wired Ergonomic Gaming",
-"img": "https://images-na.ssl-images-amazon.com/images/I/61AcT0ZuO3L._AC_SL400_.jpg",
-"url": "https://www.amazon.com/dp/B09C13PZX7?tag=steelgames-20",
-"kind": "mouse"
-},
-{
-"rank": 22,
-"asin": "B0F6NYQTJP",
-"name": "HyperX Cloud III S Wireless Gaming Headset | Wireless Headphones | 2.4GHz + Bluetooth | 120-Hour Battery | Detachable Mic",
-"short": "HyperX Cloud III S Wireless Gaming Headset",
-"img": "https://images-na.ssl-images-amazon.com/images/I/71OG0eQcj8L._AC_SL400_.jpg",
-"url": "https://www.amazon.com/dp/B0F6NYQTJP?tag=steelgames-20",
-"kind": "headset"
-},
-{
-"rank": 23,
-"asin": "B08SJ5Z8JL",
-"name": "Redragon M612 Wired RGB Optical Gaming Mouse 8000 DPI Remapping Keys | Stable Lag-Free Connection, Redefine Keybinding Macro,",
-"short": "Redragon M612 Wired RGB Optical Gaming Mouse 8000 DPI",
-"img": "https://images-na.ssl-images-amazon.com/images/I/61vF4LdktpL._AC_SL400_.jpg",
-"url": "https://www.amazon.com/dp/B08SJ5Z8JL?tag=steelgames-20",
-"kind": "mouse"
-},
-{
-"rank": 24,
-"asin": "B0DR8V899R",
-"name": "8Bitdo Ultimate 2 Wireless Controller for PC, Apple, Steam & Android, Black | TMR Joysticks, Hall/Tactile Triggers, 8Speed 2.",
-"short": "8Bitdo Ultimate 2 Wireless Controller for PC",
-"img": "https://images-na.ssl-images-amazon.com/images/I/718TLhNbG-L._AC_SL400_.jpg",
-"url": "https://www.amazon.com/dp/B0DR8V899R?tag=steelgames-20",
-"kind": "controller"
-},
-{
-"rank": 25,
-"asin": "B00SAYCXWG",
-"name": "HyperX Cloud II Wired Gaming Headset for PC, PS5, PS4, Xbox Series | Wired Connectivity | 7.1 Surround Sound | Detachable Mic",
-"short": "HyperX Cloud II Wired Gaming Headset for PC",
-"img": "https://images-na.ssl-images-amazon.com/images/I/71ltsViEA8L._AC_SL400_.jpg",
-"url": "https://www.amazon.com/dp/B00SAYCXWG?tag=steelgames-20",
-"kind": "headset"
-},
-{
-"rank": 26,
-"asin": "B0F4R7N9CQ",
-"name": "Battery Head Strap Compatible with Oculus Meta Quest 3S/3/2,10000mAh Battery VR Headset Strap Enhanced Support and Comfort, A",
-"short": "Battery Head Strap Compatible with Oculus Meta Quest",
-"img": "https://images-na.ssl-images-amazon.com/images/I/81PNtyG6aRL._AC_SL400_.jpg",
-"url": "https://www.amazon.com/dp/B0F4R7N9CQ?tag=steelgames-20",
-"kind": "headset"
-},
-{
-"rank": 27,
 "asin": "B0CJ2PWSWP",
 "name": "AMZDM Controller Grip for Meta Quest 3S Oculus Quest 3 VR Accessories Grips Cover for VR Touch Controllers Straps Silicone Co",
 "short": "AMZDM Controller Grip for Meta Quest 3S Oculus Quest 3 VR",
@@ -210,12 +111,111 @@
 "kind": "controller"
 },
 {
+"rank": 16,
+"asin": "B0FX3TJ5RX",
+"name": "8Bitdo Ultimate 2C Wireless Controller for Windows PC and Android, with 1000 Hz Polling Rate, Hall Effect Joysticks and Trigg",
+"short": "8Bitdo Ultimate 2C Wireless Controller for Windows PC and",
+"img": "https://images-na.ssl-images-amazon.com/images/I/61t8-7jBzGL._AC_SL400_.jpg",
+"url": "https://www.amazon.com/dp/B0FX3TJ5RX?tag=steelgames-20",
+"kind": "controller"
+},
+{
+"rank": 17,
+"asin": "B0G12HGHGM",
+"name": "Logitech G PRO X2 SUPERSTRIKE Wireless Gaming Mouse - Black/White | Customizable Rapid Trigger Magnetic Analog Switches, Adju",
+"short": "Logitech G PRO X2 SUPERSTRIKE Wireless Gaming Mouse",
+"img": "https://images-na.ssl-images-amazon.com/images/I/51+51Ur4jzL._AC_SL400_.jpg",
+"url": "https://www.amazon.com/dp/B0G12HGHGM?tag=steelgames-20",
+"kind": "mouse"
+},
+{
+"rank": 18,
+"asin": "B0F4R7N9CQ",
+"name": "HeadStrap Compatible with Oculus Meta Quest 3/Quest 3S/Quest 2,VR Headset Strap Quest 3S Replacement Enhanced Comfort",
+"short": "HeadStrap Compatible with Oculus Meta Quest 3/Quest",
+"img": "https://images-na.ssl-images-amazon.com/images/I/81PNtyG6aRL._AC_SL400_.jpg",
+"url": "https://www.amazon.com/dp/B0F4R7N9CQ?tag=steelgames-20",
+"kind": "headset"
+},
+{
+"rank": 19,
+"asin": "B08SJ5Z8JL",
+"name": "Redragon M612 Wired RGB Optical Gaming Mouse 8000 DPI Remapping Keys | Stable Lag-Free Connection, Redefine Keybinding Macro,",
+"short": "Redragon M612 Wired RGB Optical Gaming Mouse 8000 DPI",
+"img": "https://images-na.ssl-images-amazon.com/images/I/61vF4LdktpL._AC_SL400_.jpg",
+"url": "https://www.amazon.com/dp/B08SJ5Z8JL?tag=steelgames-20",
+"kind": "mouse"
+},
+{
+"rank": 20,
+"asin": "B0DR8V899R",
+"name": "8Bitdo Ultimate 2 Wireless Controller for PC, Apple, Steam & Android, Black | TMR Joysticks, Hall/Tactile Triggers, 8Speed 2.",
+"short": "8Bitdo Ultimate 2 Wireless Controller for PC",
+"img": "https://images-na.ssl-images-amazon.com/images/I/718TLhNbG-L._AC_SL400_.jpg",
+"url": "https://www.amazon.com/dp/B0DR8V899R?tag=steelgames-20",
+"kind": "controller"
+},
+{
+"rank": 21,
+"asin": "B086PKMZ21",
+"name": "Razer BlackShark V2 X Wired Gaming Headset with Mic for PC and PS5, Black | Triforce Titanium 50 mm Drivers, HyperClear Cardi",
+"short": "Razer BlackShark V2 X Wired Gaming Headset with Mic for PC",
+"img": "https://images-na.ssl-images-amazon.com/images/I/71-mnhc4Q8L._AC_SL400_.jpg",
+"url": "https://www.amazon.com/dp/B086PKMZ21?tag=steelgames-20",
+"kind": "headset"
+},
+{
+"rank": 22,
+"asin": "B0DCBX86VD",
+"name": "Face Cushion Pad for Meta Quest 2 VR Facial Interface Replacement PU Leather Foam for Oculus Quest 2 Vr Cover",
+"short": "Face Cushion Pad for Meta Quest 2 VR Facial Interface",
+"img": "https://images-na.ssl-images-amazon.com/images/I/71PlczXFc8L._AC_SL400_.jpg",
+"url": "https://www.amazon.com/dp/B0DCBX86VD?tag=steelgames-20",
+"kind": "gear"
+},
+{
+"rank": 23,
+"asin": "B09C13PZX7",
+"name": "Razer Basilisk V3 Customizable RGB Wired Ergonomic Gaming Mouse, Black | Fastest Gaming Mouse Switch, Chroma RGB Lighting, 26",
+"short": "Razer Basilisk V3 Customizable RGB Wired Ergonomic Gaming",
+"img": "https://images-na.ssl-images-amazon.com/images/I/61AcT0ZuO3L._AC_SL400_.jpg",
+"url": "https://www.amazon.com/dp/B09C13PZX7?tag=steelgames-20",
+"kind": "mouse"
+},
+{
+"rank": 24,
+"asin": "B07NSSPV9S",
+"name": "Logitech G703 LIGHTSPEED Wireless Gaming Mouse, Hero 25K Sensor - Black | Lightweight gaming mouse, PowerPlay compatible, Lig",
+"short": "Logitech G703 LIGHTSPEED Wireless Gaming Mouse",
+"img": "https://images-na.ssl-images-amazon.com/images/I/61-jAartdjL._AC_SL400_.jpg",
+"url": "https://www.amazon.com/dp/B07NSSPV9S?tag=steelgames-20",
+"kind": "mouse"
+},
+{
+"rank": 25,
+"asin": "B092CRH1RX",
+"name": "Logitech G502 X Lightspeed Wireless Gaming Mouse for PC/MacOS - Black | Wireless mouse with optical switches, 13 buttons, <14",
+"short": "Logitech G502 X Lightspeed Wireless Gaming Mouse for",
+"img": "https://images-na.ssl-images-amazon.com/images/I/61eq3HKPzzL._AC_SL400_.jpg",
+"url": "https://www.amazon.com/dp/B092CRH1RX?tag=steelgames-20",
+"kind": "mouse"
+},
+{
+"rank": 27,
+"asin": "B0F6NZWPTC",
+"name": "HyperX Cloud III S Wireless Gaming Headset | Multi-Platform Compatibility | Wireless Headphones | 2.4GHz + Bluetooth | 120-Ho",
+"short": "HyperX Cloud III S Wireless Gaming Headset",
+"img": "https://images-na.ssl-images-amazon.com/images/I/71mqaEv2KRL._AC_SL400_.jpg",
+"url": "https://www.amazon.com/dp/B0F6NZWPTC?tag=steelgames-20",
+"kind": "headset"
+},
+{
 "rank": 28,
-"asin": "B0BGJT87N2",
-"name": "Razer Naga V2 HyperSpeed Wireless MMO Gaming Mouse, 400 Hr Battery, Black | 19 Programmable Buttons, HyperScroll Technology,",
-"short": "Razer Naga V2 HyperSpeed Wireless MMO Gaming Mouse",
-"img": "https://images-na.ssl-images-amazon.com/images/I/61YULkQowXL._AC_SL400_.jpg",
-"url": "https://www.amazon.com/dp/B0BGJT87N2?tag=steelgames-20",
+"asin": "B07HC4NBQ8",
+"name": "Redragon M908 Wired MMO RGB Gaming Mouse 12400 DPI Remapping Keys | Stable Lag-Free Connection, Redefine Keybinding Macro, Vi",
+"short": "Redragon M908 Wired MMO RGB Gaming Mouse 12400 DPI",
+"img": "https://images-na.ssl-images-amazon.com/images/I/61kI0PIuXVL._AC_SL400_.jpg",
+"url": "https://www.amazon.com/dp/B07HC4NBQ8?tag=steelgames-20",
 "kind": "mouse"
 }
 ]

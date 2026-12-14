@@ -40,7 +40,7 @@ jobs:
         if: ${{ github.event.inputs.probe == '' }}
         run: |
           if [ -f data/giftcards.json ]; then (cd tools && python3 giftcards_page.py); fi
-      - name: Black Friday deals hub (live partner sale prices)
+      - name: Holiday deals hub (live partner sale prices)
         if: ${{ github.event.inputs.probe == '' }}
         env:
           IMPACT_ACCOUNT_SID: ${{ secrets.IMPACT_ACCOUNT_SID }}
@@ -53,7 +53,7 @@ jobs:
           git config user.email "steelgames.app@outlook.com"
           git add data/giftcards.json gift-cards data/black_friday.json black-friday
           git diff --cached --quiet && { echo "Nothing changed."; exit 0; }
-          git commit -m "Gift card prices and Black Friday deals: live refresh"
+          git commit -m "Gift card prices and holiday deals: live refresh"
           for i in 1 2 3; do
             git pull --rebase --autostash -X theirs origin main && git push && exit 0
             git rebase --abort 2>/dev/null || true
