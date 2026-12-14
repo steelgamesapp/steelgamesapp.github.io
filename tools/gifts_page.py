@@ -50,8 +50,7 @@ GAME_LINKS = [("/gift-cards/", "PlayStation and Xbox gift cards"), ("/deals/free
               ("/guides/best-co-op-pc-games-under-10-dollars/", "Best co-op PC games under $10"),
               ("/guides/best-pc-games-under-10-dollars-worth-buying/", "Best PC games under $10 worth buying"),
               ("/games.html", "Every game we track, with the lowest price")]
-GIFTCARD_LINKS = [("/gift-cards/", "PlayStation and Xbox gift cards: compare prices"), ("/keys.html", "Key and gift card stores, compared"),
-                  ("/guides/best-gaming-gifts-under-50/", "Best gaming gifts under $50")]
+GIFTCARD_LINKS = [("/gift-cards/", "PlayStation and Xbox gift cards: compare prices"), ("/keys.html", "Key and gift card stores, compared")]
 GUIDE_LINKS = [("/guides/christmas-gaming-gift-guide-2026/", "Christmas 2026 gaming gift guide"),
                ("/guides/best-gifts-for-pc-gamers-under-100/", "Best gifts for PC gamers under $100"),
                ("/guides/best-gaming-gifts-under-50/", "Best gaming gifts under $50"),

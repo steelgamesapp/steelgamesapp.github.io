@@ -8,7 +8,7 @@ import os
 import sys
 
 root = os.path.join(os.path.dirname(os.path.dirname(os.path.abspath(__file__))), "memory")
-words = [w.lower() for w in sys.argv[1:]]
+words = [w.lower() for w in sys.argv[1:] if w.strip()]
 if not words:
     sys.exit(__doc__)
 files = sorted(glob.glob(os.path.join(root, "topics", "*.md"))) + [os.path.join(root, "DAILY_LOG.md"), os.path.join(root, "BRAIN_INDEX.md")]
@@ -16,7 +16,10 @@ hits = 0
 for f in files:
     try:
         text = open(f, encoding="utf-8").read().split("\n")
-    except (OSError, UnicodeDecodeError):
+    except OSError:
+        continue
+    except UnicodeDecodeError:
+        print(f"WARNING: could not read {os.path.relpath(f, root)} (not UTF-8); it was skipped")
         continue
     for i, line in enumerate(text, 1):
         if any(w in line.lower() for w in words):

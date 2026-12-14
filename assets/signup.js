@@ -3,7 +3,8 @@
    plain HTML embed, no server of ours involved); with none set it shows the Discord link only.
    Counts views and signups in GoatCounter as events (no personal data). */
 (function () {
-  if (document.getElementById('sg-signup') || !document.querySelector('footer.site-footer')) return;
+  if (window.__sgSignup || document.getElementById('sg-signup') || !document.querySelector('footer.site-footer')) return;
+  window.__sgSignup = true;
   var p = location.pathname;
   if (/^\/(app|cart|wishlist|sync|privacy|terms|embed)(\/|\.html|$)/.test(p)) return;
   function count(path) {
