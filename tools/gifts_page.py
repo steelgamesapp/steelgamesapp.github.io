@@ -250,7 +250,7 @@ var items=[].slice.call(document.querySelectorAll('main .item'));var groups=[].s
 function run(){{items=items.filter(function(i){{return document.body.contains(i)}});var v=(q.value||'').trim().toLowerCase(),n=0;items.forEach(function(i){{var hay=(i.textContent+' '+(i.getAttribute('data-k')||'')).toLowerCase();var ok=!v||v.split(/\\s+/).every(function(w){{return hay.indexOf(w)>-1}});i.hidden=!ok;if(ok)n++;}});
 groups.forEach(function(g){{var any=g.querySelector('.item:not([hidden])');g.classList.toggle('is-empty',!any);}});
 [].slice.call(document.querySelectorAll('main .cat')).forEach(function(ct){{ct.hidden=!ct.querySelector('.item:not([hidden])')&&!!ct.querySelector('.item');}});
-c.textContent=v?(n+(n===1?' gift matches':' gifts match')):(items.length+' gift ideas');em.hidden=n>0;}}
+c.textContent=v?(n+(n===1?' gift matches':' gifts match')):(items.length+' gift ideas');em.hidden=!v||n>0;}}
 q.addEventListener('input',run);window.__giftRun=run;run();}})();
 </script>
 """

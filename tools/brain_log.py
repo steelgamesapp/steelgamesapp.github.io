@@ -31,7 +31,7 @@ if text.startswith("## "):
 head, _, rest = text.partition("\n## ")
 today = datetime.date.today().isoformat()
 new = "".join(f"- {l}\n" for l in lines)
-if rest.startswith(today):
+if rest.split("\n", 1)[0].strip() == today:
     title, _, body = rest.partition("\n")
     rest = f"{title}\n{new}{body}"
     out = head + "\n## " + rest

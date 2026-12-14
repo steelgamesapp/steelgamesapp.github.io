@@ -14,7 +14,7 @@
   fetch('/data/signup.json', { cache: 'no-cache' }).then(function (r) { return r.ok ? r.json() : null; }).then(function (c) {
     if (!c) return;
     var user = String(c.buttondown_username || '').trim();
-    if (user && !/^[A-Za-z0-9_-]+$/.test(user)) user = ''; // invalid name: never post to a different account
+    if (user && !/^[A-Za-z0-9_-]+$/.test(user)) { user = ''; try { console.warn('SteelGames signup: buttondown_username has unsupported characters; email form disabled.'); } catch (e) {} } // never post to a different account
     if (!user && !c.discord) return;
     var box = document.createElement('section');
     box.id = 'sg-signup';
