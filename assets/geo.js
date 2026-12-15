@@ -27,8 +27,8 @@
      clicks a normal amazon.com link, with our US tag, to their local store and credits us. For those countries we then leave
      the original link alone instead of rewriting it to a local-store search that earns nothing.
      Keep ONELINK_ON false until the countries are saved in Associates Central. List the same countries that were ticked there. */
-  const ONELINK_ON = false;
-  const ONELINK_REGIONS = ['CA', 'GB', 'ES', 'DE', 'FR', 'IT', 'NL', 'PL', 'SE', 'AU', 'SG', 'JP'];
+  const ONELINK_ON = true;
+  const ONELINK_REGIONS = ['CA', 'GB', 'ES', 'DE', 'FR', 'IT'];
 
   /* country code: [Amazon site, country name] */
   const SITES = {
