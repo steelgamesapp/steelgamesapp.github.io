@@ -1,6 +1,7 @@
 # Daily delta log (newest first, under 10 lines per entry, no secrets: repo is public)
 
 ## 2026-12-15
+- Did: Minecraft FPS Short description now has the Minecraft store link (Jon said Add the link)
 - Did: gift card page now has a Minecraft store link (Impact 48842) and blocks non-US Gameseal cards (Bahrain/Qatar PSN)
 - Changed: tools/giftcards.py regions, tools/giftcards_page.py Minecraft section, data/giftcards.json cleaned
 - Decided: Jon said Add both (Gameseal + Minecraft) on Dec 15
