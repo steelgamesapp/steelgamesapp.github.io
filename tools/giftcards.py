@@ -56,7 +56,13 @@ OTHER_REGIONS = {"CA", "CAN", "CANADA", "UK", "GB", "GBP", "EU", "EUR", "EUROPE"
                  "SGD", "GY", "MX", "MEXICO", "BR", "BRAZIL", "IN", "INDIA", "JP", "JAPAN", "KR", "TR", "TRY", "TURKEY", "UAE",
                  "AE", "SA", "KSA", "LEBANON", "PL", "PLN", "DE", "FR", "IT", "ES", "NL", "SE", "NO", "DK", "ZA", "ARG", "AR",
                  "CL", "CO", "PE", "PH", "MY", "TH", "ID", "VN", "TW", "KZ", "UA", "RU", "CZ", "HU", "RO", "CH", "AT", "BE",
-                 "PT", "IE", "IL", "QA", "KW", "OM", "BH", "EG", "NG"}
+                 "PT", "IE", "IL", "QA", "KW", "OM", "BH", "EG", "NG",
+                 # Country names as Gameseal spells them (e.g. "PlayStation Gift Card 10 USD - BAHRAIN" is not a US card)
+                 "BAH", "BAHRAIN", "QATAR", "KUWAIT", "OMAN", "SAUDI", "ARABIA", "EMIRATES", "DUBAI", "JORDAN", "IRAQ",
+                 "ISRAEL", "POLAND", "GERMANY", "FRANCE", "ITALY", "SPAIN", "NETHERLANDS", "SWEDEN", "NORWAY", "DENMARK",
+                 "AUSTRIA", "BELGIUM", "PORTUGAL", "IRELAND", "SWITZERLAND", "ARGENTINA", "CHILE", "COLOMBIA", "PERU",
+                 "PHILIPPINES", "MALAYSIA", "THAILAND", "INDONESIA", "VIETNAM", "TAIWAN", "KOREA", "KAZAKHSTAN", "UKRAINE",
+                 "NIGERIA", "EGYPT", "HONG", "KONG", "SINGAPORE", "ZEALAND", "CHINA", "MENA", "LATAM", "ASIA", "MIDDLE"}
 US_TOKENS = {"US", "USA", "UNITED STATES", "AMERICA"}
 
 

@@ -38,30 +38,9 @@
       "name": "PlayStation Store Gift Card - 10 USD (US)",
       "url": "https://go.loaded.com/c/8059330/1625317/18216?prodsku=CDK0727965236&u=https%3A%2F%2Fwww.loaded.com%2F10-playstation-store-gift-card-ps3-ps4-ps-vita-digital-code%3F__currency%3Dusd&intsrc=APIG_12134",
       "checked": "2026-12-15T12:03:15Z"
-     },
-     {
-      "store": "gameseal",
-      "usd": 10.31,
-      "approx": true,
-      "cur": "GBP",
-      "price": 8.01,
-      "name": "PlayStation Gift Card 10 USD - BAHRAIN",
-      "url": "https://impact.gameseal.com/c/8059330/3722709/25825?prodsku=50963&u=https%3A%2F%2Fgameseal.com%2Fplaystation-network-card-10-usd-bah-psn-key-bahrain%3Fcurrency%3DUSD&intsrc=APIG_29769",
-      "checked": "2026-12-15T12:03:15Z"
      }
     ],
-    "20": [
-     {
-      "store": "gameseal",
-      "usd": 21.05,
-      "approx": false,
-      "cur": "USD",
-      "price": 21.05,
-      "name": "PlayStation Gift Card 20 USD - BAHRAIN",
-      "url": "https://impact.gameseal.com/c/8059330/3035464/25825?prodsku=50972&u=https%3A%2F%2Fgameseal.com%2Fplaystation-network-card-20-usd-bah-psn-key-bahrain%3Fcurrency%3DUSD&intsrc=APIG_24509",
-      "checked": "2026-12-15T12:03:15Z"
-     }
-    ],
+    "20": [],
     "25": [
      {
       "store": "kinguin",
@@ -103,16 +82,6 @@
       "price": 48.49,
       "name": "PLAYSTATION STORE GIFT CARD - 50 USD (US)",
       "url": "https://go.loaded.com/c/8059330/1625317/18216?prodsku=CDK0728352011&u=https%3A%2F%2Fwww.loaded.com%2F50-playstation-store-gift-card-ps3-ps4-ps-vita-digital-code%3F__currency%3Dusd&intsrc=APIG_12134",
-      "checked": "2026-12-15T12:03:15Z"
-     },
-     {
-      "store": "gameseal",
-      "usd": 54.31,
-      "approx": true,
-      "cur": "GBP",
-      "price": 42.19,
-      "name": "PlayStation Gift Card 50 USD - QATAR",
-      "url": "https://impact.gameseal.com/c/8059330/3035393/25825?prodsku=51003&u=https%3A%2F%2Fgameseal.com%2Fplaystation-network-card-50-usd-qat-psn-key-qatar%3Fcurrency%3DUSD&intsrc=APIG_24506",
       "checked": "2026-12-15T12:03:15Z"
      }
     ],
@@ -157,16 +126,6 @@
       "price": 97.49,
       "name": "PLAYSTATION STORE GIFT CARD - 100 USD (US)",
       "url": "https://go.loaded.com/c/8059330/1625317/18216?prodsku=PSN100USD_US&u=https%3A%2F%2Fwww.loaded.com%2Fplaystation-network-psn-card-100-usd-usa%3F__currency%3Dusd&intsrc=APIG_12134",
-      "checked": "2026-12-15T12:03:15Z"
-     },
-     {
-      "store": "gameseal",
-      "usd": 106.7,
-      "approx": false,
-      "cur": "USD",
-      "price": 106.7,
-      "name": "PlayStation Gift Card 100 USD - QATAR",
-      "url": "https://impact.gameseal.com/c/8059330/3035464/25825?prodsku=78084&u=https%3A%2F%2Fgameseal.com%2Fplaystation-network-card-100-usd-qat-psn-key-qatar%3Fcurrency%3DUSD&intsrc=APIG_24509",
       "checked": "2026-12-15T12:03:15Z"
      }
     ]

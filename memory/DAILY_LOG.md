@@ -1,5 +1,11 @@
 # Daily delta log (newest first, under 10 lines per entry, no secrets: repo is public)
 
+## 2026-12-15
+- Did: gift card page now has a Minecraft store link (Impact 48842) and blocks non-US Gameseal cards (Bahrain/Qatar PSN)
+- Changed: tools/giftcards.py regions, tools/giftcards_page.py Minecraft section, data/giftcards.json cleaned
+- Decided: Jon said Add both (Gameseal + Minecraft) on Dec 15
+- Open: offer Minecraft link in the Minecraft FPS Short description (needs Jon's yes)
+
 ## 2026-12-14
 - Did: review round 7 (privacy IP note, empty-state only on search, exact date heading, skipped-file note). Multi-word gift search verified working; bot finding was a misread.
 - Did: review round 6 polish (yt_copy paragraph spacing, no-pick wording, log leading blank).

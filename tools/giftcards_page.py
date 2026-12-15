@@ -31,6 +31,18 @@ BLURB = {
     "steam": "Adds money to a US Steam wallet for games, DLC and in-game items.",
     "roblox": "Robux and Roblox Premium. Check that the card works in your country before you buy.",
 }
+# Minecraft's own store (Impact program 48842, approved Dec 2026). Pays only on sales in the US, UK, DE, JP, CA, FR and AU.
+MINECRAFT_URL = ("https://buy.minecraft.net/c/8059330/3794150/48842?subId1=site-giftcards-minecraft-pc"
+                 "&u=https%3A%2F%2Fwww.minecraft.net%2Fen-us%2Fstore%2Fminecraft-java-bedrock-edition-pc&partnerpropertyid=9076396")
+MINECRAFT = f"""<section class="block" id="minecraft">
+<h2>Minecraft for PC, from the official store</h2>
+<p class="fine">Minecraft: Java &amp; Bedrock Edition for PC comes in Standard, Deluxe and Ultimate editions. Deluxe and Ultimate add Minecoins and add-ons for Bedrock Edition. It's sold by Minecraft itself, and you can buy it as a gift on the same page.</p>
+<div class="gk-card"><div class="gk-row gk-official"><div class="gk-store"><b>Minecraft: Java &amp; Bedrock for PC</b><small>Official Minecraft store</small>
+<span class="gk-pn">Java Edition runs on Windows, Mac and Linux. Bedrock Edition runs on Windows.</span></div><div class="gk-price"></div>
+<a class="gk-buy" href="{html.escape(MINECRAFT_URL)}" target="_blank" rel="sponsored nofollow noopener" data-gk="minecraft-pc">See editions &#8599;</a></div></div>
+</section>
+"""
+
 PROMOS = [
     {"store": "all", "until": "2026-12-25", "html": '<b>Christmas 2026 gifts:</b> instant digital gift cards under face value, plus our <a href="/guides/christmas-gaming-gift-guide-2026/">Christmas 2026 Gaming Gift Guide</a> and <a href="/gifts/">full gift shop</a>.'},
 ]
@@ -148,6 +160,7 @@ def build():
 </section>
 <div class="gk-tabs" role="tablist" aria-label="Gift card brand">{tabs}</div>
 {panels}
+{MINECRAFT}
 <section class="block" id="tips">
 <h2>Before you buy a gift card code</h2>
 <ul class="gc-tips fine">
@@ -156,7 +169,7 @@ def build():
 <li>Kinguin is a marketplace: pick a seller with lots of good ratings, and redeem the code as soon as it arrives.</li>
 <li>Skip the add-ons at checkout unless you want them. They raise the price.</li>
 </ul>
-<p class="fine">We earn a commission when you buy through these links, at no extra cost to you. SteelGames isn't affiliated with Sony, Microsoft, Nintendo, Valve or Roblox.</p>
+<p class="fine">We earn a commission when you buy through these links, at no extra cost to you. SteelGames isn't affiliated with Sony, Microsoft, Mojang, Nintendo, Valve or Roblox.</p>
 </section>
 </div></main>
 """
