@@ -1,5 +1,5 @@
 {
-"updated": "2026-12-13T23:45:05Z",
+"updated": "2026-12-15T11:24:58Z",
 "source": "Amazon Best Sellers: PC Games & Accessories",
 "items": [
 {
@@ -14,8 +14,8 @@
 {
 "rank": 4,
 "asin": "B07CMS5Q6P",
-"name": "Logitech G305 LIGHTSPEED Wireless Gaming Mouse, Hero 12K Sensor - Black | 12,000 DPI, lightweight, 6 programmable buttons, 25",
-"short": "Logitech G305 LIGHTSPEED Wireless Gaming Mouse",
+"name": "Logitech G305 Lightspeed Wireless Gaming Mouse, Hero 12K Sensor - Black | 12,000 DPI, Lightweight, 6 programmable Buttons, 25",
+"short": "Logitech G305 Lightspeed Wireless Gaming Mouse",
 "img": "https://images-na.ssl-images-amazon.com/images/I/51sg9BLSMTL._AC_SL400_.jpg",
 "url": "https://www.amazon.com/dp/B07CMS5Q6P?tag=steelgames-20",
 "kind": "mouse"
@@ -121,21 +121,21 @@
 },
 {
 "rank": 17,
-"asin": "B0G12HGHGM",
-"name": "Logitech G PRO X2 SUPERSTRIKE Wireless Gaming Mouse - Black/White | Customizable Rapid Trigger Magnetic Analog Switches, Adju",
-"short": "Logitech G PRO X2 SUPERSTRIKE Wireless Gaming Mouse",
-"img": "https://images-na.ssl-images-amazon.com/images/I/51+51Ur4jzL._AC_SL400_.jpg",
-"url": "https://www.amazon.com/dp/B0G12HGHGM?tag=steelgames-20",
-"kind": "mouse"
-},
-{
-"rank": 18,
 "asin": "B0F4R7N9CQ",
 "name": "HeadStrap Compatible with Oculus Meta Quest 3/Quest 3S/Quest 2,VR Headset Strap Quest 3S Replacement Enhanced Comfort",
 "short": "HeadStrap Compatible with Oculus Meta Quest 3/Quest",
 "img": "https://images-na.ssl-images-amazon.com/images/I/81PNtyG6aRL._AC_SL400_.jpg",
 "url": "https://www.amazon.com/dp/B0F4R7N9CQ?tag=steelgames-20",
 "kind": "headset"
+},
+{
+"rank": 18,
+"asin": "B0G12HGHGM",
+"name": "Logitech G PRO X2 SUPERSTRIKE Wireless Gaming Mouse - Black/White | Customizable Rapid Trigger Magnetic Analog Switches, Adju",
+"short": "Logitech G PRO X2 SUPERSTRIKE Wireless Gaming Mouse",
+"img": "https://images-na.ssl-images-amazon.com/images/I/51+51Ur4jzL._AC_SL400_.jpg",
+"url": "https://www.amazon.com/dp/B0G12HGHGM?tag=steelgames-20",
+"kind": "mouse"
 },
 {
 "rank": 19,
@@ -148,24 +148,6 @@
 },
 {
 "rank": 20,
-"asin": "B0DR8V899R",
-"name": "8Bitdo Ultimate 2 Wireless Controller for PC, Apple, Steam & Android, Black | TMR Joysticks, Hall/Tactile Triggers, 8Speed 2.",
-"short": "8Bitdo Ultimate 2 Wireless Controller for PC",
-"img": "https://images-na.ssl-images-amazon.com/images/I/718TLhNbG-L._AC_SL400_.jpg",
-"url": "https://www.amazon.com/dp/B0DR8V899R?tag=steelgames-20",
-"kind": "controller"
-},
-{
-"rank": 21,
-"asin": "B086PKMZ21",
-"name": "Razer BlackShark V2 X Wired Gaming Headset with Mic for PC and PS5, Black | Triforce Titanium 50 mm Drivers, HyperClear Cardi",
-"short": "Razer BlackShark V2 X Wired Gaming Headset with Mic for PC",
-"img": "https://images-na.ssl-images-amazon.com/images/I/71-mnhc4Q8L._AC_SL400_.jpg",
-"url": "https://www.amazon.com/dp/B086PKMZ21?tag=steelgames-20",
-"kind": "headset"
-},
-{
-"rank": 22,
 "asin": "B0DCBX86VD",
 "name": "Face Cushion Pad for Meta Quest 2 VR Facial Interface Replacement PU Leather Foam for Oculus Quest 2 Vr Cover",
 "short": "Face Cushion Pad for Meta Quest 2 VR Facial Interface",
@@ -174,7 +156,16 @@
 "kind": "gear"
 },
 {
-"rank": 23,
+"rank": 21,
+"asin": "B0DR8V899R",
+"name": "8Bitdo Ultimate 2 Wireless Controller for PC, Apple, Steam & Android, Black | TMR Joysticks, Hall/Tactile Triggers, 8Speed 2.",
+"short": "8Bitdo Ultimate 2 Wireless Controller for PC",
+"img": "https://images-na.ssl-images-amazon.com/images/I/718TLhNbG-L._AC_SL400_.jpg",
+"url": "https://www.amazon.com/dp/B0DR8V899R?tag=steelgames-20",
+"kind": "controller"
+},
+{
+"rank": 22,
 "asin": "B09C13PZX7",
 "name": "Razer Basilisk V3 Customizable RGB Wired Ergonomic Gaming Mouse, Black | Fastest Gaming Mouse Switch, Chroma RGB Lighting, 26",
 "short": "Razer Basilisk V3 Customizable RGB Wired Ergonomic Gaming",
@@ -183,16 +174,16 @@
 "kind": "mouse"
 },
 {
-"rank": 24,
-"asin": "B07NSSPV9S",
-"name": "Logitech G703 LIGHTSPEED Wireless Gaming Mouse, Hero 25K Sensor - Black | Lightweight gaming mouse, PowerPlay compatible, Lig",
-"short": "Logitech G703 LIGHTSPEED Wireless Gaming Mouse",
-"img": "https://images-na.ssl-images-amazon.com/images/I/61-jAartdjL._AC_SL400_.jpg",
-"url": "https://www.amazon.com/dp/B07NSSPV9S?tag=steelgames-20",
-"kind": "mouse"
+"rank": 23,
+"asin": "B086PKMZ21",
+"name": "Razer BlackShark V2 X Wired Gaming Headset with Mic for PC and PS5, Black | Triforce Titanium 50 mm Drivers, HyperClear Cardi",
+"short": "Razer BlackShark V2 X Wired Gaming Headset with Mic for PC",
+"img": "https://images-na.ssl-images-amazon.com/images/I/71-mnhc4Q8L._AC_SL400_.jpg",
+"url": "https://www.amazon.com/dp/B086PKMZ21?tag=steelgames-20",
+"kind": "headset"
 },
 {
-"rank": 25,
+"rank": 24,
 "asin": "B092CRH1RX",
 "name": "Logitech G502 X Lightspeed Wireless Gaming Mouse for PC/MacOS - Black | Wireless mouse with optical switches, 13 buttons, <14",
 "short": "Logitech G502 X Lightspeed Wireless Gaming Mouse for",
@@ -201,7 +192,16 @@
 "kind": "mouse"
 },
 {
-"rank": 27,
+"rank": 25,
+"asin": "B07NSSPV9S",
+"name": "Logitech G703 LIGHTSPEED Wireless Gaming Mouse, Hero 25K Sensor - Black | Lightweight gaming mouse, PowerPlay compatible, Lig",
+"short": "Logitech G703 LIGHTSPEED Wireless Gaming Mouse",
+"img": "https://images-na.ssl-images-amazon.com/images/I/61-jAartdjL._AC_SL400_.jpg",
+"url": "https://www.amazon.com/dp/B07NSSPV9S?tag=steelgames-20",
+"kind": "mouse"
+},
+{
+"rank": 26,
 "asin": "B0F6NZWPTC",
 "name": "HyperX Cloud III S Wireless Gaming Headset | Multi-Platform Compatibility | Wireless Headphones | 2.4GHz + Bluetooth | 120-Ho",
 "short": "HyperX Cloud III S Wireless Gaming Headset",
@@ -211,12 +211,12 @@
 },
 {
 "rank": 28,
-"asin": "B07HC4NBQ8",
-"name": "Redragon M908 Wired MMO RGB Gaming Mouse 12400 DPI Remapping Keys | Stable Lag-Free Connection, Redefine Keybinding Macro, Vi",
-"short": "Redragon M908 Wired MMO RGB Gaming Mouse 12400 DPI",
-"img": "https://images-na.ssl-images-amazon.com/images/I/61kI0PIuXVL._AC_SL400_.jpg",
-"url": "https://www.amazon.com/dp/B07HC4NBQ8?tag=steelgames-20",
-"kind": "mouse"
+"asin": "B09738CV2G",
+"name": "Elgato Stream Deck MK.2 Studio Controller, 15 Macro Keys | Trigger actions in OBS, Twitch, YouTube and more, Visual feedback,",
+"short": "Elgato Stream Deck MK.2 Studio Controller",
+"img": "https://images-na.ssl-images-amazon.com/images/I/61gtdFnK+UL._AC_SL400_.jpg",
+"url": "https://www.amazon.com/dp/B09738CV2G?tag=steelgames-20",
+"kind": "controller"
 }
 ]
 }
