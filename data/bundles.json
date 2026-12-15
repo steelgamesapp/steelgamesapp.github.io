@@ -1,0 +1,30 @@
+{
+  "_help": "Bundles page data. Edit by hand (or by a weekly run), then: python3 tools/bundles_page.py. A bundle whose 'ends' date has passed is hidden. 'affiliate' holds each store's tracked-link template with {url} where the bundle address goes; leave it empty until the store approves SteelGames, and the page links straight to the store. Prices are the store's own USD prices on 'checked'.",
+  "checked": "2026-12-15",
+  "affiliate": {
+    "humble": "",
+    "fanatical": ""
+  },
+  "stores": {
+    "humble": {"name": "Humble Bundle", "about": "Pay what you want across a few tiers, and part of every purchase goes to charity. Games come as Steam (or other store) keys."},
+    "fanatical": {"name": "Fanatical", "about": "An officially licensed key store. Its build-your-own bundles let you pick the games, and the price per game drops the more you take."}
+  },
+  "bundles": [
+    {"store": "humble", "name": "Humble Choice: December 2026", "kind": "Monthly membership",
+     "price": "$14.99 a month", "tiers": ["9 PC games to keep, plus member discounts"],
+     "games": ["DOOM: The Dark Ages (Battle.net key)", "Neva", "Star Trucker", "Echo Point Nova", "Cuisineer", "Turnip Boy Robs a Bank"],
+     "ends": "2027-01-05", "url": "https://www.humblebundle.com/membership"},
+    {"store": "humble", "name": "Award Nomination Bundle 2026", "kind": "Tiered bundle",
+     "price": "from $5", "tiers": ["$5: 2 games", "$10: 5 games", "$15: all 7 games"],
+     "games": ["Disco Elysium: The Final Cut", "Citizen Sleeper", "Humankind Definitive Edition", "Tchia", "Scorn"],
+     "ends": "2026-12-26", "url": "https://www.humblebundle.com/games"},
+    {"store": "fanatical", "name": "Build your own Killer Bundle (BundleFestive 2026)", "kind": "Pick your games",
+     "price": "from $5.99", "tiers": ["5 games: $5.99", "10 games: $9.99", "20 games: $18.99"],
+     "games": ["Green Hell", "Graveyard Keeper", "Smalland: Survive the Wilds"],
+     "ends": "2027-01-09", "url": "https://www.fanatical.com/en/pick-and-mix/build-your-own-killer-bundle"},
+    {"store": "fanatical", "name": "Prestige Collection XL: build your own bundle", "kind": "Pick your games",
+     "price": "from $7 a game", "tiers": ["2 games: $7.50 each", "3 to 4 games: $7.25 each", "5 or more: $7.00 each"],
+     "games": ["Fallout 76: Gleaming Depths Deluxe Edition", "Static Dread: The Submarine", "KARMA: The Dark World"],
+     "ends": "", "url": "https://www.fanatical.com/en/pick-and-mix/prestige-collection-build-your-own-bundle"}
+  ]
+}
