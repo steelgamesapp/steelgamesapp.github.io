@@ -1,0 +1,44 @@
+# Daily delta log (newest first, under 10 lines per entry, no secrets: repo is public)
+
+## 2026-12-14
+- Did: review round 7 (privacy IP note, empty-state only on search, exact date heading, skipped-file note). Multi-word gift search verified working; bot finding was a misread.
+- Did: review round 6 polish (yt_copy paragraph spacing, no-pick wording, log leading blank).
+- Did: merged main, restored RAM ticker on /s/ (and made videos_page keep it), review round 5 fixes (multi-word gift search, signup popup target, search/yt_copy polish).
+- Decided: countdown stays on Central time (US shop); no change.
+- Did: review round 4 fixes (minus signs kept, unreadable-file warning, data-k keyword search, strict Buttondown username check).
+- Did: review round 3 fixes (dup guide link, signup double-run guard, empty search term, decode warning, missing pick).
+- Decided: /s/#N kept again (page uses anchors).
+- Did: wrote memory/ANTIGRAVITY_TASKS.md (browser tasks for Antigravity, no passwords).
+- Decided: owner logs in; passwords never go in repo or chat.
+- Did: fixed 2nd review round (initial gift count, atomic log write, search decode errors).
+- Decided: /s/#N links are intended (page uses number anchors); CRLF finding skipped, files are LF.
+- Did: fixed gifts search count for expired items; added lock to brain_log.
+- Did: fixed 4 review findings on PR #3 (signup path match, no-link signup box, pinned-comment link, search file errors).
+
+## 2026-12-13
+- Decided: owner moved the PR #3 go-live to a separate task; this session does not merge it or ask about it.
+- Open: GoatCounter numbers from owner; Buttondown account; owner pins comments.
+- Did: first nightly run with vidIQ and Impact. YouTube about 42k views in 28 days (up about 4%), 7 subscribers gained (flat). Impact clicks about 220 since Dec 1, only 13 new since Dec 6, still 0 sales.
+- Changed: metrics-baseline and open-items updated; nightly task now runs in the main session.
+- Improved: YouTube views slightly up. Not improved: affiliate clicks stalled after the early-December spike, no sales, no new subscribers.
+- Next action: merge PR #3 so the Christmas gifts page and signup box go live (18 days to Christmas).
+- Open: GoatCounter numbers from owner; Buttondown account; owner pins comments; PR #3 merge decision.
+
+## 2026-12-11
+- Did: created the nightly review scheduled task (11:23 PM Central).
+- Open: add vidIQ and Impact connectors to it; merge PR #3.
+- Did: updated descriptions of 11 live YouTube videos (#1-10, #13) with the /s/#N link and removed stale Black Friday text; saved video ids; drafted long video #1 script.
+- Changed: data/videos.json now has 'yt' ids for 11 videos; open-items refreshed.
+- Decided: skipped #11, #12, #14, #15-17 (no certain match); no price claims in video titles or speech.
+- Open: owner pins comments by hand; GoatCounter and Buttondown still needed; PR #3 not merged.
+
+## 2026-12-07
+- Did: fixed PR #3 merge conflict; main had its own Christmas gifts update (new Christmas guide), kept its wording and added countdown, gift-card section, signup box.
+- Changed: gifts page now has main's Christmas guide links plus our last-minute gift cards.
+- Open: see topics/open-items.md (PR #3 still draft, awaiting owner).
+
+## 2026-12-06
+- Did: first full audit (site, YouTube, TikTok, Instagram, Impact); built Christmas gifts page, email signup box, per-video link copy, long-form briefs, AGENTS.md and memory setup (PR #3, draft).
+- Changed: gifts page now Christmas-focused; brain split into index, topics and this log.
+- Decided: gear and gifts focus; keep game pages; ask before publishing or spending credits.
+- Open: see topics/open-items.md.

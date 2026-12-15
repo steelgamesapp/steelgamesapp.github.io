@@ -50,6 +50,7 @@ GAME_LINKS = [("/gift-cards/", "PlayStation and Xbox gift cards"), ("/deals/free
               ("/guides/best-co-op-pc-games-under-10-dollars/", "Best co-op PC games under $10"),
               ("/guides/best-pc-games-under-10-dollars-worth-buying/", "Best PC games under $10 worth buying"),
               ("/games.html", "Every game we track, with the lowest price")]
+GIFTCARD_LINKS = [("/gift-cards/", "PlayStation and Xbox gift cards: compare prices"), ("/keys.html", "Key and gift card stores, compared")]
 GUIDE_LINKS = [("/guides/christmas-gaming-gift-guide-2026/", "Christmas 2026 gaming gift guide"),
                ("/guides/best-gifts-for-pc-gamers-under-100/", "Best gifts for PC gamers under $100"),
                ("/guides/best-gaming-gifts-under-50/", "Best gaming gifts under $50"),
@@ -59,7 +60,7 @@ GUIDE_LINKS = [("/guides/christmas-gaming-gift-guide-2026/", "Christmas 2026 gam
 
 
 # Offers marked data-until="YYYY-MM-DD" (copied from gear.html) hide themselves after that day, US Central time.
-HIDE_ENDED = '<script>document.querySelectorAll("[data-until]").forEach(function(e){if(Date.now()>Date.parse(e.dataset.until+"T23:59:59-06:00"))e.remove()});</script>'
+HIDE_ENDED = '<script>document.querySelectorAll("[data-until]").forEach(function(e){if(Date.now()>Date.parse(e.dataset.until+"T23:59:59-06:00"))e.remove()});document.querySelectorAll("main section.group:not(.info)").forEach(function(g){if(!g.querySelector(".item"))g.remove()});document.querySelectorAll("nav.jump a").forEach(function(a){if(!document.querySelector(a.getAttribute("href")))a.remove()});if(window.__giftRun)window.__giftRun();</script>'
 
 
 def esc(t):
@@ -104,6 +105,10 @@ def section(sid, title, intro, inner, extra_class=""):
       {inner}
     </div>
   </section>"""
+
+
+def links(items):
+    return '<div class="link-list">' + "".join(f'<a href="{h}">{esc(t)}</a>' for h, t in items) + "</div>"
 
 
 def main():
@@ -151,6 +156,10 @@ def main():
 
     # ---- sections
     out_sections, jump, total = [], [], 0
+    out_sections.append(section("last-minute", "Last-minute gifts: gift cards",
+                                "Ordering late? A digital gift card arrives by email in minutes. We compare live prices from key stores, so you can see the lowest price for the same face value. Check each store's rules and region before you buy.",
+                                links(GIFTCARD_LINKS), " info"))
+    jump.append(("last-minute", "Gift cards"))
     deals = [c for c in cards if c["group"] == "deals"]
     if deals:
         out_sections.append(section("deals", "Top Christmas gift picks & holiday offers",
@@ -195,7 +204,6 @@ def main():
         jump.append(("more", "More ideas"))
         total += len(left)
 
-    links = lambda items: '<div class="link-list">' + "".join(f'<a href="{h}">{esc(t)}</a>' for h, t in items) + "</div>"
     out_sections.append(section("games", "Gift a game", "Our live deal lists show today's lowest prices on official stores and trusted sellers.", links(GAME_LINKS), " info"))
     out_sections.append(section("guides", "Gift guides", "Short buying guides with our top picks and why we chose them.", links(GUIDE_LINKS), " info"))
     jump += [("games", "Gift a game"), ("guides", "Gift guides")]
@@ -210,6 +218,7 @@ def main():
     <div class="wrap">
       {star}
       <h1>Christmas 2026 gaming gift guide &amp; shop</h1>
+      <p class="countdown" id="xmas-days" style="font:700 20px Inter,system-ui,sans-serif;color:#FF8A1A;margin:4px 0 10px"></p>
       <p class="lede">{total} Christmas gift ideas for PC and console gamers, sorted by budget and by the kind of gamer you are shopping for. Brand-store prices were checked on {esc(asof)}; Amazon buttons show today's price and reviews.</p>
       <div class="gift-dates"><span><b>Christmas:</b> Fri, Dec 25, 2026</span><span><b>Shortlist:</b> <a href="/guides/christmas-gaming-gift-guide-2026/" style="color:#FFB020">Read our Christmas 2026 Gift Guide &rarr;</a></span><span><b>Last-minute:</b> <a href="/gift-cards/" style="color:#FFB020">Instant PlayStation, Xbox &amp; Steam gift cards</a></span></div>
       <p class="notice"><strong>How we make money:</strong> As an Amazon Associate and a partner of the brands featured here, SteelGames earns from qualifying purchases. Every product button on this page is an affiliate link, and it costs you nothing extra. These are picks we chose, and we have not tested them ourselves.</p>
@@ -235,13 +244,14 @@ def main():
 </main>
 {helper}
 <script>
+(function(){{var el=document.getElementById('xmas-days');if(el){{var d=Math.ceil((Date.parse('2026-12-25T00:00:00-06:00')-Date.now())/864e5);el.textContent=d>1?d+' days until Christmas':(d===1?'Christmas is tomorrow':(d===0?'Merry Christmas!':'Shop early for next year'));}}}})();
 (function(){{var q=document.getElementById('gift-q'),c=document.getElementById('gift-count'),em=document.getElementById('gift-empty');
 var items=[].slice.call(document.querySelectorAll('main .item'));var groups=[].slice.call(document.querySelectorAll('main section.group:not(.info)'));
-function run(){{var v=(q.value||'').trim().toLowerCase(),n=0;items.forEach(function(i){{var ok=!v||i.textContent.toLowerCase().indexOf(v)>-1;i.hidden=!ok;if(ok)n++;}});
+function run(){{items=items.filter(function(i){{return document.body.contains(i)}});var v=(q.value||'').trim().toLowerCase(),n=0;items.forEach(function(i){{var hay=(i.textContent+' '+(i.getAttribute('data-k')||'')).toLowerCase();var ok=!v||v.split(/\\s+/).every(function(w){{return hay.indexOf(w)>-1}});i.hidden=!ok;if(ok)n++;}});
 groups.forEach(function(g){{var any=g.querySelector('.item:not([hidden])');g.classList.toggle('is-empty',!any);}});
 [].slice.call(document.querySelectorAll('main .cat')).forEach(function(ct){{ct.hidden=!ct.querySelector('.item:not([hidden])')&&!!ct.querySelector('.item');}});
-c.textContent=v?(n+(n===1?' gift matches':' gifts match')):(items.length+' gift ideas');em.hidden=n>0;}}
-q.addEventListener('input',run);run();}})();
+c.textContent=v?(n+(n===1?' gift matches':' gifts match')):(items.length+' gift ideas');em.hidden=!v||n>0;}}
+q.addEventListener('input',run);window.__giftRun=run;run();}})();
 </script>
 """
     page = head + body + footer
