@@ -107,7 +107,7 @@ def build():
 """
     page = (layout.head("Best PC game bundles this week: Humble Bundle and Fanatical | SteelGames",
                         "This week's best PC game bundles from Humble Bundle and Fanatical, with prices, tiers and end dates.",
-                        layout.SITE + "/bundles/", CSS) + layout.header("games") + body + JS + layout.footer())
+                        layout.SITE + "/bundles/", CSS) + layout.header("bundles") + body + JS + layout.footer())
     os.makedirs(os.path.dirname(OUT), exist_ok=True)
     open(OUT, "w").write(page)
     print(f"wrote {OUT}: {len(live)} bundles")

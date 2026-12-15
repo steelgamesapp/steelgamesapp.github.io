@@ -762,6 +762,12 @@ def main():
         urls.append(f"{SITE}/setups/ideas/")
     except Exception as ex:
         print("setups gallery failed", ex, file=sys.stderr)
+    try:  # Game bundles (/bundles/): Humble and Fanatical bundles live in data/bundles.json; ended bundles drop off
+        import bundles_page
+        bundles_page.build()
+        urls.append(f"{SITE}/bundles/")
+    except Exception as ex:
+        print("bundles page failed", ex, file=sys.stderr)
     os.makedirs(os.path.join(ROOT, "deals"), exist_ok=True)
     open(os.path.join(ROOT, "deals", "index.html"), "w").write(hub_html(today))
     try:
