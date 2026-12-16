@@ -33,7 +33,7 @@
 .sh-go{margin-top:auto;font-weight:700;color:var(--accent);font-size:14px}
 .sh-note{color:var(--muted);font-size:13px;margin-top:6px}
 </style>
-<link rel="stylesheet" href="/assets/mobile.css"><script src="/assets/ram-ticker.js" defer></script>
+<link rel="stylesheet" href="/assets/mobile.css"><script src="/assets/ram-ticker.js" defer></script><script src="/assets/geo.js" defer></script>
 </head>
 <body><a class="skip" href="#main">Skip to content</a>
 <header class="site-header"><div class="wrap">
@@ -42,9 +42,9 @@
 </div></header>
 <main id="main"><div class="wrap">
 <section class="sh-hero">
-<span class="sh-bf">VIDEO PICKS &middot; UPDATED DAILY</span>
+<span class="sh-bf">VIDEO PICKS &middot; BEST SELLERS REFRESHED EVERY 2 HOURS</span>
 <h1>The SteelGames Gear Shop</h1>
-<p class="lede">Matched to our Best Settings Shorts, plus Amazon's top-selling PC gaming gear, refreshed daily. <a href="/guides/christmas-gaming-gift-guide-2026/" style="color:#FFB020;font-weight:700">Christmas 2026 Gift Guide &rarr;</a></p>
+<p class="lede">Matched to our Best Settings Shorts, plus Amazon's top-selling PC gaming gear, refreshed every 2 hours. <a href="/guides/christmas-gaming-gift-guide-2026/" style="color:#FFB020;font-weight:700">Christmas 2026 Gift Guide &rarr;</a></p>
 <p class="sh-note" id="sh-updated"></p>
 </section>
 
@@ -76,6 +76,9 @@ var PICKS=[
  {t:'ally',asin:'B0D739FJLG',name:'8BitDo Ultimate 2C Wireless Controller',why:'Hall Effect sticks & 1000Hz polling',badge:'Controller Pick'},
  {t:'ally',asin:'B0C7GW9F88',name:'GameSir G7 SE Wired Controller',why:'Hall Effect sticks for Xbox & PC',badge:'Aim Pick'},
  {t:'ally',asin:'B0DR8V899R',name:'8BitDo Ultimate 2 Wireless Controller',why:'TMR joysticks & fast triggers',badge:'Pro Controller'},
+ {t:'obs',asin:'B0CPFWXMBL',name:'Elgato 4K X Capture Card (HDMI 2.1)',why:'4K144 passthrough & VRR for PS5/Xbox/PC capture',badge:'PS5 Capture Pick'},
+ {t:'obs',asin:'B0FFTFYGLV',name:'Elgato 4K S Capture Card (HDMI 2.0)',why:'4K60 / 1440p120 passthrough budget capture card',badge:'Value Capture'},
+ {t:'obs',asin:'B09738CV2G',name:'Elgato Stream Deck MK.2',why:'15 LCD macro keys for OBS scenes & audio',badge:'Best Seller',img:'https://images-na.ssl-images-amazon.com/images/I/61gtdFnK+UL._AC_SL400_.jpg'},
  {t:'obs',asin:'B0BMFQP2ZZ',name:'FIFINE AmpliGame AM8 USB/XLR Mic',why:'Budget voice upgrade for OBS & Discord',badge:'OBS Starter'},
  {t:'obs',asin:'B0D9MCK4R8',name:'HyperX QuadCast 2 USB Mic',why:'Plug-and-play streamer microphone',badge:'Streamer Pick'},
  {t:'obs',asin:'B097376LKF',name:'Elgato Wave Mic Arm LP',why:'Low-profile boom arm that stays out of frame',badge:'Desk Upgrade'},
@@ -85,13 +88,15 @@ var PICKS=[
  {t:'mouse',asin:'B07GBZ4Q68',name:'Logitech G502 HERO Gaming Mouse',why:'From our mouse settings Shorts',badge:'Our Pick'},
  {t:'mouse',asin:'B07CMS5Q6P',name:'Logitech G305 LIGHTSPEED Wireless',why:'Best value wireless gaming mouse',badge:'Budget Wireless'},
  {t:'mouse',asin:'B09NBWL8J5',name:'Logitech PRO X Superlight 2',why:'Ultra-light pro FPS mouse',badge:'Pro Pick'},
+ {t:'mouse',asin:'B09C13PZX7',name:'Razer Basilisk V3 Gaming Mouse',why:'Ergonomic RGB mouse with HyperScroll wheel',badge:'Best Seller',img:'https://images-na.ssl-images-amazon.com/images/I/61AcT0ZuO3L._AC_SL400_.jpg'},
  {t:'mouse',asin:'B0CG7BWG7J',name:'Razer Huntsman V3 Pro TKL',why:'Rapid Trigger competitive keyboard',badge:'FPS Keyboard'},
- {t:'mouse',asin:'B0D14N2QZF',name:'AULA F75 Pro Wireless Keyboard',why:'Compact mechanical value pick',badge:'Value Pick'},
+ {t:'mouse',asin:'B0D14N2QZF',name:'AULA F75 Pro Wireless Keyboard',why:'Compact mechanical value pick',badge:'Value Pick',img:'https://images-na.ssl-images-amazon.com/images/I/61MC8BK0w0L._AC_SL400_.jpg'},
+ {t:'gpu',asin:'B0F8PR9L3X',name:'ASUS Dual GeForce RTX 5060 8GB OC',why:'Modern NVIDIA GPU for DLSS & Reflex settings',badge:'NVIDIA Pick',img:'https://m.media-amazon.com/images/I/81i5KcFKysL._AC_SL400_.jpg'},
+ {t:'gpu',asin:'B0CHK3929K',name:'ASRock Radeon RX 7800 XT Challenger',why:'16GB VRAM AMD GPU for Adrenalin & AFMF 2',badge:'AMD Pick',img:'https://m.media-amazon.com/images/I/616u0NhF5iL._AC_SL400_.jpg'},
+ {t:'gpu',asin:'B0CWCWL81G',name:'SANSUI 27" 1440p 180Hz IPS Monitor',why:'High-refresh 1440p gaming monitor',badge:'180Hz Pick',img:'https://m.media-amazon.com/images/I/71CfZv5EvpL._AC_SL400_.jpg'},
+ {t:'gpu',asin:'B0BVWMSP1V',name:'LG 27GR75Q 27" 1440p 165Hz Monitor',why:'G-SYNC Compatible & FreeSync IPS display',badge:'G-SYNC Pick',img:'https://m.media-amazon.com/images/I/61oA23YaGlL._AC_SL400_.jpg'},
  {t:'gpu',asin:'B00A128S24',name:'TP-Link 5-Port Gigabit Ethernet Switch',why:'Wired low-ping fix for PC & consoles',badge:'Quick Fix'},
- {t:'gpu',asin:'B0B687J37D',name:'NOROCME 192-Piece Cable Management Kit',why:'Clean up GPU & desk cables fast',badge:'Under $30 Pick'},
  {t:'gpu',asin:'B07HC782D5',name:'ARCTIC P12 PWM PST Case Fans (5-Pack)',why:'Drop GPU & case temps for stable FPS',badge:'Cooling Pick'},
- {t:'gpu',asin:'B09LGY38L4',name:'Thermalright Peerless Assassin 120 SE',why:'Top-value CPU cooler for steady clocks',badge:'Cooling Pick'},
- {t:'gpu',asin:'B0CWCWL81G',name:'SANSUI 27" 1440p 180Hz IPS Monitor',why:'High-refresh 1440p gaming monitor',badge:'180Hz Pick'},
  {t:'gpu',asin:'B081415GCS',name:'Logitech G733 Wireless Headset',why:'Lightweight wireless PC & PS5 headset',badge:'Wireless Pick'},
  {t:'controller',asin:'B0D739FJLG',name:'8BitDo Ultimate 2C Wireless Controller',why:'Drift-resistant Hall Effect sticks for Fortnite & PC',badge:'Under $35 Pick'},
  {t:'controller',asin:'B0C7GW9F88',name:'GameSir G7 SE Wired Controller',why:'Low-latency Hall Effect sticks for Xbox & PC aim',badge:'Aim Pick'},
@@ -102,7 +107,8 @@ var PICKS=[
  {t:'fps',asin:'B07CMS5Q6P',name:'Logitech G305 LIGHTSPEED Wireless',why:'Affordable lag-free wireless mouse for FPS',badge:'Budget Wireless'},
  {t:'fps',asin:'B09NBWL8J5',name:'Logitech PRO X Superlight 2',why:'60g esports mouse for low-sens flicks',badge:'Pro FPS Mouse'},
  {t:'fps',asin:'B0CG7BWG7J',name:'Razer Huntsman V3 Pro TKL',why:'Rapid Trigger switches for faster counter-strafes',badge:'Rapid Trigger'},
- {t:'fps',asin:'B0CWCWL81G',name:'SANSUI 27" 1440p 180Hz IPS Monitor',why:'180Hz smoothness for competitive shooters',badge:'180Hz Monitor'},
+ {t:'fps',asin:'B0CWCWL81G',name:'SANSUI 27" 1440p 180Hz IPS Monitor',why:'180Hz smoothness for competitive shooters',badge:'180Hz Monitor',img:'https://m.media-amazon.com/images/I/71CfZv5EvpL._AC_SL400_.jpg'},
+ {t:'fps',asin:'B0BVWMSP1V',name:'LG 27GR75Q 27" 1440p 165Hz Monitor',why:'Crisp 1ms IPS clarity for FPS & PC settings',badge:'165Hz IPS',img:'https://m.media-amazon.com/images/I/61oA23YaGlL._AC_SL400_.jpg'},
  {t:'headset',asin:'B086PKMZ21',name:'Razer BlackShark V2 X Headset',why:'Light budget headset for clear footsteps & voice',badge:'Budget Pick'},
  {t:'headset',asin:'B0C3BV19Q3',name:'HyperX Cloud III Gaming Headset',why:'All-day comfort and directional footstep audio',badge:'Top Pick'},
  {t:'headset',asin:'B081415GCS',name:'Logitech G733 Wireless Headset',why:'Lightweight wireless audio for PC & PS5',badge:'Wireless Pick'},
@@ -114,13 +120,20 @@ function link(asin){return 'https://www.amazon.com/dp/'+asin+'?tag='+TAG}
 function img(asin){return 'https://m.media-amazon.com/images/P/'+asin+'.01._SCLZZZZZZZ_.jpg'}
 function esc(s){return String(s).replace(/[&<>"]/g,function(c){return {'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]})}
 function card(p){
- return '<a class="sh-card" href="'+esc(p.url||link(p.asin))+'" target="_blank" rel="sponsored nofollow noopener" data-kind="'+esc(p.kind||'other')+'">'+
+ var label=p.short||p.name||'';
+ return '<a class="sh-card" href="'+esc(p.url||link(p.asin))+'" target="_blank" rel="sponsored nofollow noopener" data-kind="'+esc(p.kind||'other')+'" data-sg-name="'+esc(label)+'" data-asin="'+esc(p.asin||'')+'">'+
  (p.badge?'<span class="sh-badge'+(p.badgeNew?' new':'')+'">'+esc(p.badge)+'</span>':'')+
- '<div class="sh-img"><img loading="lazy" alt="" src="'+esc(p.img||img(p.asin))+'"></div>'+
- '<div class="sh-info"><span class="sh-name">'+esc(p.short||p.name)+'</span>'+
+ '<div class="sh-img"><img loading="lazy" alt="'+esc(label)+'" src="'+esc(p.img||img(p.asin))+'"></div>'+
+ '<div class="sh-info"><span class="sh-name">'+esc(label)+'</span>'+
  (p.why?'<span class="sh-meta">'+esc(p.why)+'</span>':'')+
  '<span class="sh-go">See price on Amazon &rarr;</span></div></a>';
 }
+document.addEventListener('click',function(e){
+ var a=e.target.closest('a.sh-card[data-asin]');
+ if(a&&window.goatcounter&&window.goatcounter.count){
+  window.goatcounter.count({path:'amazon/shop/'+a.dataset.asin,title:a.dataset.sgName||a.dataset.asin,event:true});
+ }
+});
 (function(){
  var box=document.getElementById('sh-picks'),tb=document.getElementById('sh-topics');
  box.innerHTML=PICKS.map(function(p){p.kind=p.t;return card(p)}).join('');
