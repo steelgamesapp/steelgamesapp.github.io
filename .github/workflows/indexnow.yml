@@ -28,6 +28,7 @@ jobs:
         run: |
           git config user.name "SteelGames Bot"
           git config user.email "steelgames.app@outlook.com"
+          [ -f data/indexnow-sent.json ] || { echo "Nothing was accepted yet."; exit 0; }
           git add data/indexnow-sent.json
           git diff --cached --quiet && { echo "Nothing new."; exit 0; }
           git commit -m "IndexNow: record submitted pages"
