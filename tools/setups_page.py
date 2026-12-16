@@ -116,7 +116,7 @@ def post_html(p, by_slug):
         ai = f'<a class="aitag" href="https://www.pexels.com/photo/{e(str(p["photo"]))}/" target="_blank" rel="noopener">Photo: Pexels</a>'
     thumb = PXF.format(p["photo"], 640, 800) if p.get("photo") else f"/assets/setups/thumb/{p['slug']}.jpg"
     alt = ("AI-made picture: " if p.get("ai") else "") + p["title"]
-    count = f'<span class="cnt">{BAG}{k}</span>' if items else ""
+    count = f'<span class="cnt">{BAG}{len(items)}</span>' if items else ""
     return (f'<article class="post" id="{e(p["slug"])}" data-kind="{e(kind)}">'
             f'<a class="tile" href="#{e(p["slug"])}" data-open="{e(p["slug"])}" aria-label="Open {e(p["title"])}">'
             f'<img src="{e(thumb)}" width="640" height="800" loading="lazy" alt="{e(alt)}">'
@@ -409,7 +409,7 @@ def build():
 <div class="ig-top"><div class="ig-ava"><span>{layout.LOGO}</span></div>
 <div class="ig-meta"><h1>Shop the Setup</h1>
 <p class="ig-stats"><span><b>{len(posts) + n_ideas}</b> setups</span><span><b>{n_items + n_idea_items}</b> shoppable items</span>{f'<span><b>{n_dl}</b> free wallpapers</span>' if n_dl else ''}</p>
-<p class="lede" style="margin:8px 0 0">Dream gaming desks you can actually build. Tap a setup, then tap the dots to find each piece.</p></div></div>
+<p class="lede" style="margin:8px 0 0">Dream gaming desks you can actually build. Tap a setup to shop each piece.</p></div></div>
 {tabs}
 <div class="ig-grid">
 {"".join(post_html(p, by_slug) for p in posts)}
