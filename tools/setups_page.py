@@ -42,6 +42,8 @@ def thumbs(posts):
     tdir = os.path.join(ROOT, "assets", "setups", "thumb")
     os.makedirs(tdir, exist_ok=True)
     for p in posts:
+        if p.get("photo"):
+            continue
         src = os.path.join(ROOT, p["img"].lstrip("/"))
         out = os.path.join(tdir, p["slug"] + ".jpg")
         if not os.path.exists(src) or (os.path.exists(out) and os.path.getmtime(out) >= os.path.getmtime(src)):
@@ -54,6 +56,19 @@ def thumbs(posts):
         else:
             nh = int(w * th / tw); top = int((h - nh) * 0.4); im = im.crop((0, top, w, top + nh))
         im.resize((640, 800), Image.LANCZOS).save(out, quality=78, optimize=True, progressive=True)
+
+
+PXF = "https://images.pexels.com/photos/{0}/pexels-photo-{0}.jpeg?auto=compress&cs=tinysrgb&w={1}&h={2}&fit=crop"
+
+
+def full_src(p):
+    """Full picture: a free Pexels photo (hotlinked, credited) or a local file."""
+    return PXF.format(p["photo"], p["w"], p["h"]) if p.get("photo") else p["img"]
+
+
+def abs_src(p):
+    u = full_src(p)
+    return u if u.startswith("http") else SITE + u
 
 
 def side(x, y):
@@ -97,15 +112,18 @@ def post_html(p, by_slug):
         extra += f'<a class="pair" href="#{e(q["slug"])}" data-open="{e(q["slug"])}">Shop the matching desk: {e(q["title"])}</a>'
     icon = BAG if items else (DL if p.get("downloads") else "")
     ai = '<span class="aitag">AI-made picture</span>' if p.get("ai") else ""
+    if p.get("photo"):
+        ai = f'<a class="aitag" href="https://www.pexels.com/photo/{e(str(p["photo"]))}/" target="_blank" rel="noopener">Photo: Pexels</a>'
+    thumb = PXF.format(p["photo"], 640, 800) if p.get("photo") else f"/assets/setups/thumb/{p['slug']}.jpg"
     alt = ("AI-made picture: " if p.get("ai") else "") + p["title"]
     count = f'<span class="cnt">{BAG}{k}</span>' if items else ""
     return (f'<article class="post" id="{e(p["slug"])}" data-kind="{e(kind)}">'
             f'<a class="tile" href="#{e(p["slug"])}" data-open="{e(p["slug"])}" aria-label="Open {e(p["title"])}">'
-            f'<img src="/assets/setups/thumb/{e(p["slug"])}.jpg" width="640" height="800" loading="lazy" alt="{e(alt)}">'
+            f'<img src="{e(thumb)}" width="640" height="800" loading="lazy" alt="{e(alt)}">'
             f'<span class="ov"><span class="ovk">{e(KIND.get(kind, kind))}</span><span class="ovt">{e(p["title"])}</span>{count}</span>'
             f'<span class="badge-i">{icon}</span></a>'
             f'<div class="full" hidden><div class="stage"><div class="pic">'
-            f'<img data-src="{e(p["img"])}" width="{p["w"]}" height="{p["h"]}" alt="{e(alt)}">{ai}{"".join(spots)}</div></div>'
+            f'<img data-src="{e(full_src(p))}" width="{p["w"]}" height="{p["h"]}" alt="{e(alt)}">{ai}{"".join(spots)}</div></div>'
             f'<div class="side"><p class="kind">{e(KIND.get(kind, kind))}</p><h2>{e(p["title"])}</h2>'
             f'<p class="cap">{e(p.get("caption", ""))}</p>{extra}</div></div></article>')
 
@@ -376,12 +394,12 @@ def build():
     title = "Shop the Setup: Gaming Desk Setups with Gear Links | SteelGames"
     desc = "Real gaming desk setups you can shop: all-white, RGB neon, cozy wood, pink, console TV, handheld, sim racing, retro and more, with every piece linked on Amazon."
     ld = {"@context": "https://schema.org", "@type": "ImageGallery", "name": "SteelGames Setups", "url": f"{SITE}/setups/ideas/",
-          "image": [{"@type": "ImageObject", "contentUrl": SITE + p["img"], "name": p["title"]} for p in posts]}
-    og = f'<meta property="og:image" content="{SITE}{posts[0]["img"]}">'
+          "image": [{"@type": "ImageObject", "contentUrl": abs_src(p), "name": p["title"]} for p in posts]}
+    og = f'<meta property="og:image" content="{abs_src(posts[0])}">'
     head = layout.head(title, desc, f"{SITE}/setups/ideas/",
                        extra=f'<style>{CSS}</style>\n<script type="application/ld+json">{json.dumps(ld)}</script>\n')
     head = head.replace(f'<meta property="og:image" content="{SITE}/assets/og-steelgames.png"><meta property="og:image:width" content="1200"><meta property="og:image:height" content="630">', og)
-    head = head.replace(f'<meta name="twitter:image" content="{SITE}/assets/og-steelgames.png">', f'<meta name="twitter:image" content="{SITE}{posts[0]["img"]}">')
+    head = head.replace(f'<meta name="twitter:image" content="{SITE}/assets/og-steelgames.png">', f'<meta name="twitter:image" content="{abs_src(posts[0])}">')
     tabs = ('<div class="ig-tabs" role="toolbar" aria-label="Filter posts"><button type="button" data-k="all" aria-pressed="true">All</button>' + "".join(
         f'<button type="button" data-k="{k}" aria-pressed="false">{KIND[k]}s</button>' for k in kinds) + '</div>') if len(kinds) > 1 else '<div class="ig-tabs"></div>'
     n_dl = sum(len(p.get("downloads", [])) for p in posts)
@@ -410,7 +428,7 @@ def build():
 if __name__ == "__main__":
     out = "ideas-preview" if PREVIEW else "ideas"
     html = build()
-    html = html.replace("Pictures marked AI-made, and the drawings, are ideas, not photos of real desks.", "Pictures marked AI-made are ideas. The setup photos are free stock photos from Pexels that show the look, not the exact gear listed.", 1)
+    html = html.replace("Pictures marked AI-made, and the drawings, are ideas, not photos of real desks.", "All setup photos are real, free stock photos from Pexels. They show the look, not the exact gear listed.", 1)
     if PREVIEW:
         html = html.replace("<head>", '<head><meta name="robots" content="noindex,nofollow">', 1)
     if "ram-ticker.js" not in html:  # keep the site-wide RAM ticker another job adds

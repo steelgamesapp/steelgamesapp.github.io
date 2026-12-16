@@ -5,315 +5,236 @@
    "slug": "vice-city-sunset",
    "type": "setup",
    "title": "Vice City Sunset setup",
-   "caption": "Pink and purple neon, a palm-tree beach wallpaper and a retro cream keyboard. Built for the GTA 6 hype without a single logo.",
-   "tip": "Set the light bars to pink and purple, then grab a sunset palm-beach wallpaper for the monitor.",
-   "img": "/assets/setups/vice-city-sunset.jpg",
-   "w": 1536,
-   "h": 1536,
-   "ai": true,
+   "caption": "Pink and purple light, two screens, framed art on the wall and an orange-keycap keyboard. The neon night look GTA 6 fans love, without a single logo.",
+   "tip": "Set your light bars to pink and purple to get this glow.",
+   "w": 1200,
+   "h": 800,
    "items": [
     {
      "what": "Monitor",
      "name": "LG UltraGear 27GR75Q 27-inch 1440p Monitor",
-     "asin": "B0BVWMSP1V",
-     "x": 53,
-     "y": 36
+     "asin": "B0BVWMSP1V"
     },
     {
      "what": "Monitor light bar",
      "name": "BenQ ScreenBar Monitor Light",
-     "asin": "B076VNFZJG",
-     "x": 51,
-     "y": 13
+     "asin": "B076VNFZJG"
     },
     {
      "what": "Retro cream keyboard",
      "name": "Retro beige mechanical keyboards",
-     "q": "retro beige mechanical keyboard",
-     "x": 43,
-     "y": 72
+     "q": "retro beige mechanical keyboard"
     },
     {
      "what": "White wireless mouse",
      "name": "Logitech G305 Lightspeed Wireless Mouse (white option)",
-     "asin": "B07CMS5Q6P",
-     "x": 77,
-     "y": 77
+     "asin": "B07CMS5Q6P"
     },
     {
      "what": "Headset",
      "name": "White wireless gaming headsets",
-     "q": "white wireless gaming headset",
-     "x": 91,
-     "y": 42
+     "q": "white wireless gaming headset"
     },
     {
      "what": "Headphone stand",
      "name": "Metal headphone stands",
-     "q": "aluminum headphone stand",
-     "x": 91,
-     "y": 63
+     "q": "aluminum headphone stand"
     },
     {
      "what": "Controller",
      "name": "PlayStation DualSense Wireless Controller",
-     "asin": "B0CQKLS4RP",
-     "x": 18,
-     "y": 55
+     "asin": "B0CQKLS4RP"
     },
     {
      "what": "Controller stand",
      "name": "OIVO PS5 Controller Charging Station",
-     "asin": "B08LZGPPBH",
-     "x": 21,
-     "y": 64
+     "asin": "B08LZGPPBH"
     },
     {
      "what": "City map desk mat",
      "name": "City map desk mats",
-     "q": "city map desk mat xxl",
-     "x": 24,
-     "y": 87
+     "q": "city map desk mat xxl"
     },
     {
      "what": "Pink wall glow (behind the desk)",
      "name": "Govee RGBIC Gaming Light Bars",
      "asin": "B0B6CQ2LQ2"
     }
-   ]
+   ],
+   "photo": 33888373
   },
   {
    "slug": "clean-white",
    "type": "setup",
    "title": "Clean White setup",
-   "caption": "All white, daylight and one plant. Calm enough for work, fast enough for games.",
+   "caption": "A light desk, daylight through the blinds and two plants. Calm enough for work, fast enough for games.",
    "tip": "Pick the white color option on each Amazon page before you add it to your cart.",
-   "img": "/assets/setups/clean-white.jpg",
-   "w": 1536,
-   "h": 1536,
-   "ai": true,
+   "w": 1200,
+   "h": 800,
    "items": [
     {
      "what": "Monitor",
      "name": "Dell 27 Plus QHD Monitor S2725DSM",
-     "asin": "B0GD1LMWH3",
-     "x": 54,
-     "y": 38
+     "asin": "B0GD1LMWH3"
     },
     {
      "what": "White monitor arm",
      "name": "White single monitor arms",
-     "q": "white single monitor arm",
-     "x": 65,
-     "y": 64
+     "q": "white single monitor arm"
     },
     {
      "what": "Monitor light bar",
      "name": "BenQ ScreenBar Monitor Light",
-     "asin": "B076VNFZJG",
-     "x": 51,
-     "y": 20
+     "asin": "B076VNFZJG"
     },
     {
      "what": "Keyboard",
      "name": "AULA F75 Pro Wireless Mechanical Keyboard (white option)",
-     "asin": "B0D14N2QZF",
-     "x": 41,
-     "y": 76
+     "asin": "B0D14N2QZF"
     },
     {
      "what": "Mouse",
      "name": "Logitech G Pro X Superlight 2 (white option)",
-     "asin": "B09NBWL8J5",
-     "x": 69,
-     "y": 81
+     "asin": "B09NBWL8J5"
     },
     {
      "what": "Headset",
      "name": "Logitech G733 Lightspeed Wireless Headset (white option)",
-     "asin": "B081415GCS",
-     "x": 90,
-     "y": 53
+     "asin": "B081415GCS"
     },
     {
      "what": "Headphone stand",
      "name": "White headphone stands",
-     "q": "white headphone stand",
-     "x": 90,
-     "y": 67
+     "q": "white headphone stand"
     },
     {
      "what": "Speakers",
      "name": "Creative Pebble V3 Speakers (white option)",
-     "asin": "B08F57GSJ7",
-     "x": 21,
-     "y": 61
+     "asin": "B08F57GSJ7"
     },
     {
      "what": "Felt desk mat",
      "name": "Grey felt desk mats",
-     "q": "grey felt desk mat large",
-     "x": 13,
-     "y": 83
+     "q": "grey felt desk mat large"
     },
     {
      "what": "Controller",
      "name": "Xbox Wireless Controller (Robot White)",
-     "asin": "B01LPZM7VI",
-     "x": 91,
-     "y": 80
+     "asin": "B01LPZM7VI"
     }
-   ]
+   ],
+   "photo": 31726561
   },
   {
    "slug": "rgb-streamer",
    "type": "setup",
    "title": "RGB Streamer setup",
-   "caption": "Two screens, a boom-arm mic, a key light and hex panels. Everything you need to go live tonight.",
+   "caption": "Two screens, an RGB tower and cyan and pink wall light. Add a mic, a key light and a webcam and you can go live tonight.",
    "tip": "Start with the mic and the light. Viewers forgive a cheap webcam, not bad audio.",
-   "img": "/assets/setups/rgb-streamer.jpg",
-   "w": 1536,
-   "h": 1536,
-   "ai": true,
+   "w": 900,
+   "h": 1200,
    "items": [
     {
      "what": "Main monitor",
      "name": "LG UltraGear 27GR75Q 27-inch 1440p Monitor",
-     "asin": "B0BVWMSP1V",
-     "x": 24,
-     "y": 27
+     "asin": "B0BVWMSP1V"
     },
     {
      "what": "Microphone",
      "name": "FIFINE AmpliGame AM8 USB/XLR Microphone",
-     "asin": "B0BMFQP2ZZ",
-     "x": 43,
-     "y": 52
+     "asin": "B0BMFQP2ZZ"
     },
     {
      "what": "Mic boom arm",
      "name": "Low-profile mic boom arms",
-     "q": "low profile microphone boom arm",
-     "x": 16,
-     "y": 34
+     "q": "low profile microphone boom arm"
     },
     {
      "what": "Webcam",
      "name": "Logitech Brio 101 1080p Webcam",
-     "asin": "B0BXGFFSL1",
-     "x": 38,
-     "y": 22
+     "asin": "B0BXGFFSL1"
     },
     {
      "what": "Key light",
      "name": "LED key lights for streaming",
-     "q": "led key light streaming desk",
-     "x": 79,
-     "y": 13
+     "q": "led key light streaming desk"
     },
     {
      "what": "Stream controller",
      "name": "Elgato Stream Deck MK.2",
-     "asin": "B09738CV2G",
-     "x": 64,
-     "y": 62
+     "asin": "B09738CV2G"
     },
     {
      "what": "Hex wall lights",
      "name": "Hexagon RGB light panels",
-     "q": "hexagon rgb light panels",
-     "x": 55,
-     "y": 9
+     "q": "hexagon rgb light panels"
     },
     {
      "what": "RGB keyboard",
      "name": "SteelSeries Apex 3 Gaming Keyboard",
-     "asin": "B07ZGDPT4M",
-     "x": 43,
-     "y": 73
+     "asin": "B07ZGDPT4M"
     },
     {
      "what": "Mouse",
      "name": "Logitech G502 Hero Wired Mouse",
-     "asin": "B07GBZ4Q68",
-     "x": 80,
-     "y": 72
+     "asin": "B07GBZ4Q68"
     },
     {
      "what": "RGB desk mat",
      "name": "RGB extended mouse pads",
-     "q": "rgb extended gaming mouse pad",
-     "x": 20,
-     "y": 88
+     "q": "rgb extended gaming mouse pad"
     },
     {
      "what": "Headset",
      "name": "Razer BlackShark V2 X Headset",
-     "asin": "B086PKMZ21",
-     "x": 91,
-     "y": 40
+     "asin": "B086PKMZ21"
     },
     {
      "what": "RGB headset stand",
      "name": "Razer Base Station V2 Chroma Headset Stand",
-     "asin": "B08J5WQTL5",
-     "x": 91,
-     "y": 62
+     "asin": "B08J5WQTL5"
     }
-   ]
+   ],
+   "photo": 19836698
   },
   {
    "slug": "handheld-corner",
    "type": "setup",
    "title": "Cozy Handheld corner",
-   "caption": "An armchair, a warm lamp and a handheld PC on a dock. Couch gaming without the desk.",
+   "caption": "A handheld PC, a dock and a comfy chair by a warm lamp. Big-screen games without a desk.",
    "tip": "A dock turns the handheld into a TV console. Add a microSD card for more games.",
-   "img": "/assets/setups/handheld-corner.jpg",
-   "w": 1536,
-   "h": 1536,
-   "ai": true,
+   "w": 1200,
+   "h": 800,
    "items": [
     {
      "what": "Handheld PC",
      "name": "Handheld gaming PCs (ROG Xbox Ally, Steam Deck, Legion Go)",
-     "q": "handheld gaming pc",
-     "x": 54,
-     "y": 47
+     "q": "handheld gaming pc"
     },
     {
      "what": "Dock",
      "name": "Handheld gaming PC docks",
-     "q": "handheld gaming pc dock usb c hdmi",
-     "x": 54,
-     "y": 60
+     "q": "handheld gaming pc dock usb c hdmi"
     },
     {
      "what": "Carry case",
      "name": "Handheld gaming PC cases",
-     "q": "handheld gaming pc carrying case",
-     "x": 47,
-     "y": 71
+     "q": "handheld gaming pc carrying case"
     },
     {
      "what": "Power bank",
      "name": "65W USB-C power banks",
-     "q": "65w usb c power bank laptop",
-     "x": 18,
-     "y": 66
+     "q": "65w usb c power bank laptop"
     },
     {
      "what": "Earbuds",
      "name": "Low-latency gaming earbuds",
-     "q": "low latency gaming earbuds",
-     "x": 72,
-     "y": 69
+     "q": "low latency gaming earbuds"
     },
     {
      "what": "Warm lamp",
      "name": "Warm RGB table lamps",
-     "q": "rgb table lamp warm glow",
-     "x": 17,
-     "y": 34
+     "q": "rgb table lamp warm glow"
     },
     {
      "what": "Storage",
@@ -325,7 +246,8 @@
      "name": "8BitDo Ultimate 2 Wireless Controller",
      "asin": "B0DR8V899R"
     }
-   ]
+   ],
+   "photo": 12670694
   }
  ]
 }
