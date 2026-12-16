@@ -1,5 +1,11 @@
 # Daily delta log (newest first, under 10 lines per entry, no secrets: repo is public)
 
+## 2026-12-16
+- Did: traffic and income review; 3 new how-to guides for top Shorts topics; Valorant Points section on gift cards; IndexNow submission
+- Changed: guides/steam-input-fix-pc-controller-not-working, guides/best-obs-recording-settings, guides/after-installing-new-gpu-checklist, tools/giftcards_page.py, tools/indexnow.py, .github/workflows/indexnow.yml, IndexNow key file
+- Decided: Shorts links are not clickable, so channel profile links and search landing pages carry visits; no prices on Valorant cards (feed lists points, not dollars)
+- Open: IndexNow key verification pending (403 at first, scheduled runs retry); Jon's yes on YouTube links, program sign-ups, paid ads
+
 ## 2026-12-15
 - Did: Minecraft FPS Short description now has the Minecraft store link (Jon said Add the link)
 - Did: gift card page now has a Minecraft store link (Impact 48842) and blocks non-US Gameseal cards (Bahrain/Qatar PSN)
