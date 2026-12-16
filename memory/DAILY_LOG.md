@@ -1,6 +1,10 @@
 # Daily delta log (newest first, under 10 lines per entry, no secrets: repo is public)
 
 ## 2026-12-16
+- Did: daily SEO guide, best PC deckbuilder deals (Dec 16)
+- Changed: guides index, sitemap
+- Decided: none
+- Open: none
 - Did: traffic and income review; 3 new how-to guides for top Shorts topics; Valorant Points section on gift cards; IndexNow submission
 - Changed: guides/steam-input-fix-pc-controller-not-working, guides/best-obs-recording-settings, guides/after-installing-new-gpu-checklist, tools/giftcards_page.py, tools/indexnow.py, .github/workflows/indexnow.yml, IndexNow key file
 - Decided: Shorts links are not clickable, so channel profile links and search landing pages carry visits; no prices on Valorant cards (feed lists points, not dollars)
