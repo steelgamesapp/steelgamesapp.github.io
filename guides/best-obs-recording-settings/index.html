@@ -1,0 +1,86 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Best OBS Recording Settings for Smooth 1080p 60 FPS Gameplay (2026) | SteelGames</title>
+<meta name="description" content="OBS Studio recording settings for clean 1080p 60 FPS game footage: output mode, encoder, rate control, file format and audio tracks, plus storage and microphone picks.">
+<link rel="canonical" href="https://steelgamesapp.com/guides/best-obs-recording-settings/">
+<meta property="og:title" content="Best OBS Recording Settings for Smooth 1080p 60 FPS Gameplay (2026) | SteelGames"><meta property="og:description" content="OBS Studio recording settings for clean 1080p 60 FPS game footage: output mode, encoder, rate control, file format and audio tracks, plus storage and microphone picks."><meta property="og:url" content="https://steelgamesapp.com/guides/best-obs-recording-settings/">
+<meta property="og:site_name" content="SteelGames"><meta property="og:image" content="https://steelgamesapp.com/assets/og-steelgames.png"><meta property="og:image:width" content="1200"><meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image"><meta name="twitter:image" content="https://steelgamesapp.com/assets/og-steelgames.png">
+<link rel="icon" href="/favicon.ico" sizes="any"><link rel="icon" type="image/svg+xml" href="/favicon.svg"><link rel="apple-touch-icon" href="/apple-touch-icon.png"><meta name="theme-color" content="#0F0A24">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Space+Grotesk:wght@500;600;700&display=swap">
+<link rel="stylesheet" href="/assets/pages.css">
+<meta name="google-adsense-account" content="ca-pub-3613204296597380">
+<script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-3613204296597380" crossorigin="anonymous"></script>
+<script data-goatcounter="https://steelgames.goatcounter.com/count" async src="//gc.zgo.at/count.js"></script>
+<script src="/assets/shop.js" defer></script>
+<script src="/assets/ram-ticker.js" defer></script>
+<style>
+.sg-set{max-width:960px;margin:0 auto;padding:24px 0 48px}
+.sg-set-hero{background:linear-gradient(135deg,#1F1650 0%,#261B5C 60%,#35288A 100%);border:1px solid var(--line-strong);border-radius:18px;padding:24px;margin:12px 0 22px}
+.sg-set-hero h1{margin:8px 0 10px;font-size:clamp(28px,4.5vw,42px)}
+.sg-box{background:var(--surface);border:1px solid var(--line-strong);border-radius:16px;padding:18px 20px;margin:18px 0}
+.sg-box h2{font-size:clamp(20px,3vw,26px);margin:0 0 12px;color:#fff}
+.sg-tbl{width:100%;border-collapse:collapse;font-size:15px}
+.sg-tbl th,.sg-tbl td{padding:10px 12px;border-bottom:1px solid var(--line);text-align:left;vertical-align:top}
+.sg-tbl th{color:#FFB020;font:600 12px var(--display);text-transform:uppercase;letter-spacing:.7px}
+.sg-tbl tr:last-child td{border-bottom:0}
+.sg-ggrid{display:grid;grid-template-columns:repeat(auto-fill,minmax(220px,1fr));gap:14px;margin-top:14px}
+.sg-gcard{display:flex;flex-direction:column;background:var(--raised);border:1px solid var(--line-strong);border-radius:14px;overflow:hidden;color:#fff;text-decoration:none;transition:border-color .15s,transform .15s}
+.sg-gcard:hover{border-color:#FF8A1A;transform:translateY(-2px);color:#fff}
+.sg-gimg{background:#fff;height:150px;display:flex;align-items:center;justify-content:center;padding:12px}
+.sg-gimg img{max-width:100%;max-height:100%;object-fit:contain}
+.sg-gbody{padding:12px 14px 14px;display:flex;flex-direction:column;gap:5px;flex:1}
+.sg-gtag{font:700 11px/1 var(--display);text-transform:uppercase;letter-spacing:.7px;color:#FFB020}
+.sg-gbody h3{font-size:15px;line-height:1.3;margin:0}
+.sg-gbody p{font-size:13px;color:var(--muted);margin:0;flex:1}
+.sg-gcta{display:block;margin-top:8px;padding:8px 12px;border-radius:10px;background:#FF8A1A;color:#1A0E04;font:700 13px var(--display);text-align:center}
+.sg-links{display:flex;gap:10px;flex-wrap:wrap;margin-top:16px}
+.sg-links a{padding:9px 14px;border-radius:10px;background:var(--bg);border:1px solid var(--line-strong);color:#DAD4F7;text-decoration:none;font-weight:600;font-size:14px}
+.sg-links a:hover{border-color:#FF8A1A;color:#fff}
+.sg-steps{margin:0;padding-left:22px;line-height:1.6}.sg-steps li{margin:0 0 10px}
+@media (max-width:600px){.sg-tbl{font-size:14px}.sg-tbl th,.sg-tbl td{padding:8px 6px}}
+</style>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "What is the best OBS encoder for recording games?", "acceptedAnswer": {"@type": "Answer", "text": "Use your graphics card\u2019s hardware encoder: NVIDIA NVENC, AMD or Intel. It keeps the work off your processor so the game stays smooth."}}, {"@type": "Question", "name": "Should I record in MKV or MP4?", "acceptedAnswer": {"@type": "Answer", "text": "Use Hybrid MP4 if your OBS version has it, or MKV. Both survive a crash. Remux MKV files to MP4 in OBS before editing."}}, {"@type": "Question", "name": "What CQ level should I use in OBS?", "acceptedAnswer": {"@type": "Answer", "text": "Between 18 and 23. Start at 20; go lower for sharper footage if you have the storage space."}}]}</script>
+<link rel="stylesheet" href="/assets/mobile.css"></head>
+<body><a class="skip" href="#main" onclick="var m=document.querySelector('main');if(m){m.setAttribute('tabindex','-1');m.focus();m.scrollIntoView();}return false;">Skip to content</a>
+<header class="site-header">
+  <div class="wrap">
+    <a class="brand" href="/" aria-label="SteelGames home"><svg width="30" height="30" viewBox="0 0 32 32" aria-hidden="true"><path d="M16 2 28 9v14l-12 7L4 23V9z" fill="#261B5C" stroke="#DAD4F7" stroke-width="2" stroke-linejoin="round"/><path d="M20 11h-6a2.5 2.5 0 0 0 0 5h4a2.5 2.5 0 0 1 0 5h-6" fill="none" stroke="#FF7A1A" stroke-width="2.4" stroke-linecap="round"/></svg><span>STEELGAMES</span></a>
+    <nav class="nav" aria-label="Site"><a href="/games.html">Games</a><a href="/keys.html">Keys</a><a href="/news.html">News</a><a href="/gear.html" aria-current="page">Gear</a><a href="/gifts/">Gifts</a><a href="/pros/">Pro setups</a><a href="/setups/">Setups</a><a href="/reviews.html">Reviews</a><a href="/community.html">Community</a><a href="/military.html">Veterans</a><a class="nav-cta" href="/app/#/account">Profile</a></nav>
+  </div>
+</header>
+<main id="main"><div class="wrap sg-set">
+  <p class="crumbs"><a href="/">Home</a> / <a href="/guides/">Guides</a> / Best OBS Recording Settings for Smooth 1080p 60 FPS Gameplay (2026)</p>
+  <section class="sg-set-hero">
+    <p class="eyebrow">Recording Guide • OBS Studio</p>
+    <h1>Best OBS Recording Settings for Smooth 1080p 60 FPS Gameplay (2026)</h1>
+    <p class="lede">Stuttery or blurry recordings usually come from the wrong encoder, a bitrate set too low, or a drive that cannot keep up. These settings give clean footage without slowing your game down.</p>
+  </section>
+  <section class="sg-box"><h2>1. Output settings (Settings, Output, set Output Mode to Advanced)</h2><table class="sg-tbl"><thead><tr><th>Setting</th><th>Set it to</th><th>Why</th></tr></thead><tbody><tr><td><b>Recording format</b></td><td>Hybrid MP4, or MKV</td><td>A crash will not ruin the file. If you use MKV, use File, Remux Recordings to get an MP4 for editing.</td></tr><tr><td><b>Encoder</b></td><td>NVIDIA NVENC (H.264 or HEVC), or AMD or Intel hardware</td><td>The graphics card does the work, so the game keeps its frame rate.</td></tr><tr><td><b>Rate control</b></td><td>CQP</td><td>Keeps quality steady through fast action instead of capping it.</td></tr><tr><td><b>CQ level</b></td><td>18 to 23</td><td>Lower is sharper and makes bigger files. Start at 20.</td></tr><tr><td><b>Preset</b></td><td>P5 or P6 (NVIDIA), Quality (AMD)</td><td>Good quality without a big hit to the GPU.</td></tr><tr><td><b>Audio tracks</b></td><td>Tick tracks 1 and 2</td><td>Put game sound and your mic on separate tracks so you can fix levels later.</td></tr></tbody></table></section><section class="sg-box"><h2>2. Video and advanced settings</h2><table class="sg-tbl"><thead><tr><th>Setting</th><th>Set it to</th><th>Why</th></tr></thead><tbody><tr><td><b>Base resolution</b></td><td>Your monitor resolution</td><td>OBS captures the full picture before scaling.</td></tr><tr><td><b>Output resolution</b></td><td>1920x1080</td><td>The usual size for YouTube and Shorts edits.</td></tr><tr><td><b>FPS</b></td><td>60</td><td>Smooth motion for gameplay.</td></tr><tr><td><b>Process priority (Advanced)</b></td><td>Above Normal</td><td>Helps OBS keep up when the game is heavy.</td></tr><tr><td><b>Game Capture</b></td><td>Capture specific window</td><td>Uses less power than Display Capture and avoids a black screen in most games.</td></tr></tbody></table></section><section class="sg-box"><h2>3. If your recording still stutters</h2><ol class="sg-steps"><li><b>Check the status bar.</b> At the bottom of OBS, look for dropped or skipped frames while recording.</li><li><b>Cap your game frame rate.</b> If the GPU is at 99%, cap the game a little below your monitor refresh rate to give OBS room.</li><li><b>Record to a fast drive.</b> Save recordings to an SSD, not a nearly full hard drive. Set the path in Settings, Output, Recording Path.</li><li><b>Run OBS as administrator.</b> On Windows this lets OBS keep its priority when the game uses the GPU hard.</li></ol></section>
+  <section class="sg-box">
+    <h2>Gear that makes recordings better</h2>
+    <p class="fine">Prices change often, so tap any card to see today&#x27;s price and reviews on Amazon. These are picks we chose, not hands-on lab tests.</p>
+    <div class="sg-ggrid"><a class="sg-gcard" href="https://www.amazon.com/dp/B0BHJJ9Y77?tag=steelgames-20" target="_blank" rel="sponsored nofollow noopener"><div class="sg-gimg"><img src="https://m.media-amazon.com/images/I/71OWtcxKgvL._AC_SL400_.jpg" alt="Samsung 990 Pro 2TB NVMe SSD" loading="lazy" width="220" height="150"></div><div class="sg-gbody"><span class="sg-gtag">Fast recording drive</span><h3>Samsung 990 Pro 2TB NVMe SSD</h3><p>A 2TB NVMe SSD with room for hours of high-quality footage.</p><span class="sg-gcta">Check today&#x27;s price on Amazon &rarr;</span></div></a><a class="sg-gcard" href="https://www.amazon.com/dp/B0874XN4D8?tag=steelgames-20" target="_blank" rel="sponsored nofollow noopener"><div class="sg-gimg"><img src="https://m.media-amazon.com/images/I/91YfRIy7kYL._AC_SL400_.jpg" alt="Samsung T7 Portable SSD 1TB" loading="lazy" width="220" height="150"></div><div class="sg-gbody"><span class="sg-gtag">Portable storage</span><h3>Samsung T7 Portable SSD 1TB</h3><p>Small USB SSD to move big recordings to your editing PC.</p><span class="sg-gcta">Check today&#x27;s price on Amazon &rarr;</span></div></a><a class="sg-gcard" href="https://www.amazon.com/dp/B0BCXF3T1W?tag=steelgames-20" target="_blank" rel="sponsored nofollow noopener"><div class="sg-gimg"><img src="https://m.media-amazon.com/images/I/8170N5qtf5L._AC_SL400_.jpg" alt="JLab Go Talk USB-C Microphone" loading="lazy" width="220" height="150"></div><div class="sg-gbody"><span class="sg-gtag">Budget mic</span><h3>JLab Go Talk USB-C Microphone</h3><p>A simple USB-C mic that beats a headset mic for voiceovers.</p><span class="sg-gcta">Check today&#x27;s price on Amazon &rarr;</span></div></a><a class="sg-gcard" href="https://www.amazon.com/dp/B00N1YPXW2?tag=steelgames-20" target="_blank" rel="sponsored nofollow noopener"><div class="sg-gimg"><img src="https://m.media-amazon.com/images/I/61KTMvS5JBL._AC_SL400_.jpg" alt="Logitech Blue Yeti USB Microphone" loading="lazy" width="220" height="150"></div><div class="sg-gbody"><span class="sg-gtag">Classic streaming mic</span><h3>Logitech Blue Yeti USB Microphone</h3><p>A well-known USB mic with a built-in stand.</p><span class="sg-gcta">Check today&#x27;s price on Amazon &rarr;</span></div></a><a class="sg-gcard" href="https://www.amazon.com/dp/B0C3BV19Q3?tag=steelgames-20" target="_blank" rel="sponsored nofollow noopener"><div class="sg-gimg"><img src="https://m.media-amazon.com/images/I/71pz2njkNRL._AC_SL400_.jpg" alt="HyperX Cloud III Gaming Headset" loading="lazy" width="220" height="150"></div><div class="sg-gbody"><span class="sg-gtag">Headset</span><h3>HyperX Cloud III Gaming Headset</h3><p>Hear your game audio clearly while you record.</p><span class="sg-gcta">Check today&#x27;s price on Amazon &rarr;</span></div></a></div>
+    <div class="sg-links"><a href="/obs/">Recording gear from our videos &rarr;</a><a href="/guides/best-usb-microphone-for-streaming-under-100/">Best USB mics under $100 &rarr;</a><a href="/guides/best-mouse-settings-for-gaming/">Best mouse settings &rarr;</a><a href="/gear.html">All gaming gear &rarr;</a></div>
+  </section>
+  <section class="sg-box"><h2>Quick answers</h2><h3>What is the best OBS encoder for recording games?</h3><p>Use your graphics card’s hardware encoder: NVIDIA NVENC, AMD or Intel. It keeps the work off your processor so the game stays smooth.</p><h3>Should I record in MKV or MP4?</h3><p>Use Hybrid MP4 if your OBS version has it, or MKV. Both survive a crash. Remux MKV files to MP4 in OBS before editing.</p><h3>What CQ level should I use in OBS?</h3><p>Between 18 and 23. Start at 20; go lower for sharper footage if you have the storage space.</p></section>
+</div></main>
+<footer class="site-footer">
+  <div class="wrap">
+    <span class="vet-badge"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="#8FB4E3" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 2l2.6 5.6 6 .7-4.5 4.1 1.2 6L12 15.4l-5.3 3 1.2-6L3.4 8.3l6-.7z"/></svg>Veteran-owned and operated</span>
+    <div class="footer-links">
+      <a href="/games.html">Games</a><a href="/game/">All game prices</a><a href="/keys.html">Key resellers</a><a href="/deals/">Deal lists</a><a href="/gear.html">Shop gear</a><a href="/pros/">Pro setups</a><a href="/military.html">Veteran discounts</a>
+      <a href="/about.html">About</a><a href="/privacy.html">Privacy policy</a><a href="/terms.html">Terms of use</a><a href="/advertise.html">Advertise</a>
+      <a href="https://www.tiktok.com/@steelgamesapp" rel="noopener">TikTok</a><a href="https://www.instagram.com/steelgamesapp/" rel="noopener">Instagram</a><a href="https://chromewebstore.google.com/detail/digihifdddmmflefajfemioefidnoaif" rel="noopener">Chrome extension</a><a href="mailto:steelgames.app@outlook.com">Contact us</a><span>© 2026 Lonestar PPS, LLC</span>
+    </div>
+    <p>As an Amazon Associate, SteelGames earns from qualifying purchases. We earn a commission from links on this site, at no extra cost to you. Prices can change at any time.</p>
+    <p>SteelGames is a product of Lonestar PPS, LLC, a veteran-owned company. Not affiliated with Valve, Epic Games, Microsoft, Sony or Nintendo.</p>
+  </div>
+</footer>
+</body>
+</html>

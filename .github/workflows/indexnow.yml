@@ -1,0 +1,40 @@
+name: Tell Bing about new pages (IndexNow)
+# Sends new and changed URLs from sitemap.xml to IndexNow (Bing, Yandex and others) after the deal page builds.
+# See tools/indexnow.py.
+on:
+  schedule:
+    - cron: "5 13 * * *"
+    - cron: "5 19 * * *"
+  push:
+    branches: [main]
+    paths:
+      - "tools/indexnow.py"
+      - "guides/**"
+      - ".github/workflows/indexnow.yml"
+  workflow_dispatch:
+permissions:
+  contents: write
+concurrency:
+  group: indexnow
+  cancel-in-progress: false
+jobs:
+  send:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+      - run: python3 tools/indexnow.py
+      - name: Save what was sent
+        run: |
+          git config user.name "SteelGames Bot"
+          git config user.email "steelgames.app@outlook.com"
+          git add data/indexnow-sent.json
+          git diff --cached --quiet && { echo "Nothing new."; exit 0; }
+          git commit -m "IndexNow: record submitted pages"
+          for i in 1 2 3; do
+            git pull --rebase --autostash -X theirs origin main && git push && exit 0
+            git rebase --abort 2>/dev/null || true
+            sleep 10
+          done
+          echo "Could not push after 3 tries" >&2
+          exit 1

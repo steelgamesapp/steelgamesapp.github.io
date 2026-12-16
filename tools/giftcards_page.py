@@ -43,6 +43,28 @@ MINECRAFT = f"""<section class="block" id="minecraft">
 </section>
 """
 
+# Valorant Points cards for US Riot accounts, sold on Kinguin (program 50048). Kinguin's feed lists them at 15% commission (Dec 2026).
+# Kinguin's feed names these cards by points, not dollars, so they are not in the live price table; no prices shown here.
+VALORANT_CARDS = [
+    ("2565 Valorant Points", "562683", "valorant-2565-valorant-points-gift-card-us"),
+    ("5350 Valorant Points", "285332", "valorant-5350-valorant-points-gift-card-us"),
+    ("11000 Valorant Points", "294204", "valorant-11000-valorant-points-gift-card-us"),
+]
+
+
+def valorant_url(sku, slug):
+    return (f"https://kinguin.sjv.io/c/8059330/3834946/50048?prodsku={sku}&u=https%3A%2F%2Fwww.kinguin.net%2Fcategory%2F{sku}%2F{slug}"
+            "%3Fnosalesbooster%3D1%26currency%3DUSD&intsrc=APIG_32047&subId1=site-giftcards-valorant")
+
+
+VALORANT = ('<section class="block" id="valorant">\n<h2>Valorant Points cards (US accounts)</h2>\n'
+            '<p class="fine">Valorant Points buy skins and the battle pass in Valorant. These codes only work on a Riot account set to the United States. '
+            'Kinguin is a marketplace, so read the seller rating and the region in the listing before you buy.</p>\n<div class="gk-card">'
+            + "".join(f'<div class="gk-row"><div class="gk-store"><b>{n}</b><small>Kinguin (marketplace)</small></div><div class="gk-price"></div>'
+                      f'<a class="gk-buy" href="{html.escape(valorant_url(sku, slug))}" target="_blank" rel="sponsored nofollow noopener" data-gk="valorant-{sku}">Check today&#x27;s price &#8599;</a></div>'
+                      for n, sku, slug in VALORANT_CARDS)
+            + '</div>\n</section>\n')
+
 PROMOS = [
     {"store": "all", "until": "2026-12-25", "html": '<b>Christmas 2026 gifts:</b> instant digital gift cards under face value, plus our <a href="/guides/christmas-gaming-gift-guide-2026/">Christmas 2026 Gaming Gift Guide</a> and <a href="/gifts/">full gift shop</a>.'},
 ]
@@ -161,6 +183,7 @@ def build():
 <div class="gk-tabs" role="tablist" aria-label="Gift card brand">{tabs}</div>
 {panels}
 {MINECRAFT}
+{VALORANT}
 <section class="block" id="tips">
 <h2>Before you buy a gift card code</h2>
 <ul class="gc-tips fine">
