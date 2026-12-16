@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-15T19:30:10Z",
+ "updated": "2026-12-16T06:00:40Z",
  "gear": [
   {
    "brand": "Satechi",
@@ -48,21 +48,21 @@
   },
   {
    "brand": "SOLAKAKA",
-   "name": "SOLAKAKA A99 Pro Mechanical Keyboard",
-   "price": 69.99,
-   "was": 99.99,
-   "off": 30,
-   "url": "https://solakaka.sjv.io/c/8059330/4088125/59170?prodsku=10921453912367&u=https%3A%2F%2Fsolakaka.com%2Fproducts%2Fsolakaka-a99-pro-mechanical-keyboard&intsrc=APIG_37975",
-   "img": "https://cdn.shopify.com/s/files/1/0910/3661/4959/files/a99-pro-zhutu-brown.jpg?v=1792651068"
-  },
-  {
-   "brand": "SOLAKAKA",
    "name": "SOLAKAKA Ki75 Wireless Mechanical Keyboard",
    "price": 69.99,
    "was": 100.0,
    "off": 30,
    "url": "https://solakaka.sjv.io/c/8059330/4088125/59170?prodsku=10464499859759&u=https%3A%2F%2Fsolakaka.com%2Fproducts%2Fsolakaka-ki75-gaming-keyboard&intsrc=APIG_37975",
    "img": "https://cdn.shopify.com/s/files/1/0910/3661/4959/files/Ki75WirelessKeyboard.png?v=1792119354"
+  },
+  {
+   "brand": "SOLAKAKA",
+   "name": "SOLAKAKA A99 Pro Mechanical Keyboard",
+   "price": 69.99,
+   "was": 99.99,
+   "off": 30,
+   "url": "https://solakaka.sjv.io/c/8059330/4088125/59170?prodsku=10921453912367&u=https%3A%2F%2Fsolakaka.com%2Fproducts%2Fsolakaka-a99-pro-mechanical-keyboard&intsrc=APIG_37975",
+   "img": "https://cdn.shopify.com/s/files/1/0910/3661/4959/files/a99-pro-zhutu-brown.jpg?v=1792651068"
   },
   {
    "brand": "SOLAKAKA",
@@ -117,24 +117,6 @@
    "off": 22,
    "url": "https://solakaka.sjv.io/c/8059330/4088125/59170?prodsku=10406144475439&u=https%3A%2F%2Fsolakaka.com%2Fproducts%2Fsm600-wireless-gaming-mouse&intsrc=APIG_37975",
    "img": "https://cdn.shopify.com/s/files/1/0910/3661/4959/files/SOLAKAKA_SM600_Wireless_Gaming_Mouse.png?v=1776046234"
-  },
-  {
-   "brand": "Satechi",
-   "name": "Slim EX1 Wireless Keyboard",
-   "price": 39.99,
-   "was": 49.99,
-   "off": 20,
-   "url": "https://satechi.pxf.io/c/8059330/3856653/50830?prodsku=8546716188760&u=https%3A%2F%2Fsatechi.com%2Fproducts%2Fslim-ex1-wireless-keyboard&intsrc=APIG_32670",
-   "img": "https://cdn.shopify.com/s/files/1/1520/4366/files/slim-ex1-wireless-keyboard-satechi-879769.webp?v=1770747426"
-  },
-  {
-   "brand": "Satechi",
-   "name": "SM3 Slim Mechanical Backlit Bluetooth Keyboard",
-   "price": 95.99,
-   "was": 119.99,
-   "off": 20,
-   "url": "https://satechi.pxf.io/c/8059330/3856653/50830?prodsku=8132651581528&u=https%3A%2F%2Fsatechi.com%2Fproducts%2Fsm3-slim-mechanical-backlit-bluetooth-keyboard&intsrc=APIG_32670",
-   "img": "https://cdn.shopify.com/s/files/1/1520/4366/files/sm3-slim-mechanical-backlit-bluetooth-keyboard-keyboards-satechi-869622.jpg?v=1742588228"
   }
  ],
  "games": [
@@ -235,12 +217,12 @@
    "img": "https://cdn.loaded.com/500x706/media/catalog/product/s/i/sims4swe.jpg"
   },
   {
-   "name": "The Sims 4 - Cottage Living PC",
-   "price": 12.39,
+   "name": "The Sims 4 - Eco Lifestyle PC",
+   "price": 11.79,
    "was": 45.79,
-   "off": 73,
-   "url": "https://go.loaded.com/c/8059330/1625317/18216?prodsku=TS4CTLVPC&u=https%3A%2F%2Fwww.loaded.com%2Fthe-sims-4-cottage-living-pc-origin%3F__currency%3Dusd&intsrc=APIG_12134",
-   "img": "https://cdn.loaded.com/500x706/media/catalog/product/s/i/sims4cl.jpg"
+   "off": 74,
+   "url": "https://go.loaded.com/c/8059330/1625317/18216?prodsku=TS4ECOLSTPC&u=https%3A%2F%2Fwww.loaded.com%2Fthe-sims-4-eco-lifestyle-origin-pc%3F__currency%3Dusd&intsrc=APIG_12134",
+   "img": "https://cdn.loaded.com/500x706/media/catalog/product/s/i/sims4els.jpg"
   },
   {
    "name": "The Sims 4 - Get Together PC",
@@ -291,14 +273,6 @@
    "img": "https://cdn.loaded.com/500x706/media/catalog/product/f/f/ffcover_1_.jpg"
   },
   {
-   "name": "Assassin's Creed 2 PC",
-   "price": 3.29,
-   "was": 13.09,
-   "off": 75,
-   "url": "https://go.loaded.com/c/8059330/1625317/18216?prodsku=ASSNSCR2PC&u=https%3A%2F%2Fwww.loaded.com%2Fassassins-creed-2-uplay-pc%3F__currency%3Dusd&intsrc=APIG_12134",
-   "img": "https://cdn.loaded.com/500x706/media/catalog/product/a/s/assassins-creed-2-pc-cover-cdkeys.jpg"
-  },
-  {
    "name": "Final Fantasy VII PC",
    "price": 5.59,
    "was": 13.09,
@@ -317,6 +291,15 @@
  ],
  "cards": [
   {
+   "card": "Nintendo eShop",
+   "face": 10,
+   "store": "Kinguin",
+   "usd": 8.25,
+   "approx": true,
+   "off": 18,
+   "url": "https://kinguin.sjv.io/c/8059330/3856237/50048?prodsku=3926&u=https%3A%2F%2Fwww.kinguin.net%2Fen%2Fcategory%2F3926%2Fnintendo-eshop-prepaid-card-usd-10-us-key%3Fnosalesbooster%3D1%26currency%3DUSD&intsrc=APIG_32658&subId1=site-bf-card-nintendo10-kinguin"
+  },
+  {
    "card": "PlayStation Store",
    "face": 10,
    "store": "Kinguin",
@@ -326,28 +309,10 @@
    "url": "https://kinguin.sjv.io/c/8059330/3856237/50048?prodsku=3292&u=https%3A%2F%2Fwww.kinguin.net%2Fen%2Fcategory%2F3292%2Fplaystation-network-card-usd-10-gift-card-us%3Fnosalesbooster%3D1%26currency%3DUSD&intsrc=APIG_32658&subId1=site-bf-card-psn10-kinguin"
   },
   {
-   "card": "Nintendo eShop",
-   "face": 10,
-   "store": "Kinguin",
-   "usd": 8.68,
-   "approx": true,
-   "off": 13,
-   "url": "https://kinguin.sjv.io/c/8059330/3856237/50048?prodsku=3926&u=https%3A%2F%2Fwww.kinguin.net%2Fen%2Fcategory%2F3926%2Fnintendo-eshop-prepaid-card-usd-10-us-key%3Fnosalesbooster%3D1%26currency%3DUSD&intsrc=APIG_32658&subId1=site-bf-card-nintendo10-kinguin"
-  },
-  {
-   "card": "Xbox",
-   "face": 25,
-   "store": "Kinguin",
-   "usd": 22.55,
-   "approx": true,
-   "off": 10,
-   "url": "https://kinguin.sjv.io/c/8059330/3856237/50048?prodsku=6320&u=https%3A%2F%2Fwww.kinguin.net%2Fen%2Fcategory%2F6320%2Fxbox-live-usd-25-prepaid-card-us%3Fnosalesbooster%3D1%26currency%3DUSD&intsrc=APIG_32658&subId1=site-bf-card-xbox25-kinguin"
-  },
-  {
    "card": "Xbox",
    "face": 100,
    "store": "Kinguin",
-   "usd": 90.32,
+   "usd": 90.19,
    "approx": true,
    "off": 10,
    "url": "https://kinguin.sjv.io/c/8059330/3856237/50048?prodsku=19173&u=https%3A%2F%2Fwww.kinguin.net%2Fen%2Fcategory%2F19173%2Fxbox-live-usd-100-prepaid-card-us%3Fnosalesbooster%3D1%26currency%3DUSD&intsrc=APIG_32658&subId1=site-bf-card-xbox100-kinguin"
@@ -365,25 +330,34 @@
    "card": "Xbox",
    "face": 10,
    "store": "Kinguin",
-   "usd": 9.21,
+   "usd": 9.14,
    "approx": true,
-   "off": 8,
+   "off": 9,
    "url": "https://kinguin.sjv.io/c/8059330/3856237/50048?prodsku=11097&u=https%3A%2F%2Fwww.kinguin.net%2Fen%2Fcategory%2F11097%2Fxbox-live-us-10-usd-prepaid%3Fnosalesbooster%3D1%26currency%3DUSD&intsrc=APIG_32658&subId1=site-bf-card-xbox10-kinguin"
   },
   {
    "card": "Xbox",
    "face": 15,
    "store": "Kinguin",
-   "usd": 13.74,
+   "usd": 13.71,
+   "approx": true,
+   "off": 9,
+   "url": "https://kinguin.sjv.io/c/8059330/3856237/50048?prodsku=6319&u=https%3A%2F%2Fwww.kinguin.net%2Fen%2Fcategory%2F6319%2Fxbox-live-usd-15-prepaid-card-us%3Fnosalesbooster%3D1%26currency%3DUSD&intsrc=APIG_32658&subId1=site-bf-card-xbox15-kinguin"
+  },
+  {
+   "card": "PlayStation Store",
+   "face": 75,
+   "store": "Kinguin",
+   "usd": 69.09,
    "approx": true,
    "off": 8,
-   "url": "https://kinguin.sjv.io/c/8059330/3856237/50048?prodsku=6319&u=https%3A%2F%2Fwww.kinguin.net%2Fen%2Fcategory%2F6319%2Fxbox-live-usd-15-prepaid-card-us%3Fnosalesbooster%3D1%26currency%3DUSD&intsrc=APIG_32658&subId1=site-bf-card-xbox15-kinguin"
+   "url": "https://kinguin.sjv.io/c/8059330/3856237/50048?prodsku=41259&u=https%3A%2F%2Fwww.kinguin.net%2Fen%2Fcategory%2F41259%2Fplaystation-network-card-usd-75-gift-card-us%3Fnosalesbooster%3D1%26currency%3DUSD&intsrc=APIG_32658&subId1=site-bf-card-psn75-kinguin"
   },
   {
    "card": "Xbox",
    "face": 50,
    "store": "Kinguin",
-   "usd": 46.13,
+   "usd": 46.03,
    "approx": true,
    "off": 8,
    "url": "https://kinguin.sjv.io/c/8059330/3856237/50048?prodsku=7234&u=https%3A%2F%2Fwww.kinguin.net%2Fen%2Fcategory%2F7234%2Fxbox-live-usd-50-prepaid-card-us%3Fnosalesbooster%3D1%26currency%3DUSD&intsrc=APIG_32658&subId1=site-bf-card-xbox50-kinguin"
