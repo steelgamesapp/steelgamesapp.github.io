@@ -1,13 +1,13 @@
 {
  "games": {
   "1001": {
-   "checked": "2026-12-15",
+   "checked": "2026-12-17",
    "name": "FlatOut 2 Steam CD Key",
    "region": "global",
    "sku": "6538",
    "slug": "flatout-2-steam-key",
    "title": "FlatOut 2",
-   "usd": 1.13
+   "usd": 1.12
   },
   "100120": {
    "checked": "2026-12-16",
@@ -46,7 +46,7 @@
    "usd": 2.27
   },
   "100911": {
-   "checked": "2026-12-15",
+   "checked": "2026-12-17",
    "name": "Hammerwatch Steam CD Key",
    "region": "global",
    "sku": "11551",
@@ -71,6 +71,15 @@
    "slug": "project-freedom-steam-key",
    "title": "Project Freedom",
    "usd": 0.38
+  },
+  "101308": {
+   "checked": "2026-12-17",
+   "name": "SpeedRunners PC Steam CD Key",
+   "region": "global",
+   "sku": "6826",
+   "slug": "speedrunners-pc-steam-cd-key",
+   "title": "SpeedRunners",
+   "usd": 2.16
   },
   "101459": {
    "checked": "2026-12-15",
@@ -154,22 +163,22 @@
    "usd": 4.01
   },
   "102249": {
-   "checked": "2026-12-14",
+   "checked": "2026-12-17",
    "name": "Deus Ex: Human Revolution - Director's Cut PC Steam CD Key",
    "region": "global",
    "sku": "4080",
    "slug": "deus-ex-human-revolution-director-s-cut-pc-steam-cd-key",
    "title": "Deus Ex: Human Revolution - Director's Cut",
-   "usd": 1.76
+   "usd": 1.68
   },
   "102285": {
-   "checked": "2026-12-15",
+   "checked": "2026-12-17",
    "name": "LEGO Marvel Super Heroes PC Steam CD Key",
    "region": "global",
    "sku": "3145",
    "slug": "lego-marvel-super-heroes-pc-steam-cd-key",
    "title": "LEGO MARVEL Super Heroes",
-   "usd": 1.35
+   "usd": 1.43
   },
   "102328": {
    "checked": "2026-12-17",
@@ -235,13 +244,13 @@
    "usd": 3.99
   },
   "102722": {
-   "checked": "2026-12-14",
+   "checked": "2026-12-17",
    "name": "Project Zomboid Steam CD Key",
    "region": "global",
    "sku": "7298",
    "slug": "project-zomboid-steam-key",
    "title": "Project Zomboid",
-   "usd": 17.32
+   "usd": 16.7
   },
   "102738": {
    "checked": "2026-12-16",
@@ -289,13 +298,13 @@
    "usd": 0.59
   },
   "104006": {
-   "checked": "2026-12-14",
+   "checked": "2026-12-17",
    "name": "RUST PC Steam CD Key",
    "region": "global",
    "sku": "4176",
    "slug": "rust-pc-steam-cd-key",
    "title": "Rust",
-   "usd": 30.15
+   "usd": 22.25
   },
   "104051": {
    "checked": "2026-12-15",
@@ -352,13 +361,13 @@
    "usd": 1.85
   },
   "108359": {
-   "checked": "2026-12-15",
+   "checked": "2026-12-17",
    "name": "Borderlands: The Pre-Sequel Steam CD Key",
    "region": "global",
    "sku": "9320",
    "slug": "borderlands-the-pre-sequel-steam-key",
    "title": "Borderlands: The Pre-Sequel",
-   "usd": 1.91
+   "usd": 1.88
   },
   "108543": {
    "checked": "2026-12-17",
@@ -442,13 +451,13 @@
    "usd": 1.56
   },
   "109737": {
-   "checked": "2026-12-15",
+   "checked": "2026-12-17",
    "name": "Bad Mojo Redux PC Steam CD Key",
    "region": "global",
    "sku": "9540",
    "slug": "bad-mojo-redux-pc-steam-cd-key",
    "title": "Bad Mojo Redux",
-   "usd": 10.57
+   "usd": 10.51
   },
   "109745": {
    "checked": "2026-12-16",
@@ -505,7 +514,7 @@
    "usd": 0.51
   },
   "113043": {
-   "checked": "2026-12-15",
+   "checked": "2026-12-17",
    "name": "Space Run Steam CD Key",
    "region": "global",
    "sku": "9494",
@@ -514,7 +523,7 @@
    "usd": 0.42
   },
   "113336": {
-   "checked": "2026-12-15",
+   "checked": "2026-12-17",
    "name": "Ultra Street Fighter IV PC Steam CD Key",
    "region": "global",
    "sku": "8782",
@@ -541,13 +550,13 @@
    "usd": 0.68
   },
   "1148": {
-   "checked": "2026-12-15",
+   "checked": "2026-12-17",
    "name": "Runaway, a Road Adventure Steam CD Key",
    "region": "global",
    "sku": "4758",
    "slug": "runaway-a-road-adventure-steam-key",
    "title": "Runaway, A Road Adventure",
-   "usd": 1.2
+   "usd": 1.19
   },
   "1155": {
    "checked": "2026-12-17",
@@ -559,13 +568,13 @@
    "usd": 1.1
   },
   "119305": {
-   "checked": "2026-12-14",
+   "checked": "2026-12-17",
    "name": "Darkwood PC Steam CD Key",
    "region": "global",
    "sku": "8509",
    "slug": "darkwood-pc-steam-cd-key",
    "title": "Darkwood",
-   "usd": 1.67
+   "usd": 1.7
   },
   "119353": {
    "checked": "2026-12-17",
@@ -586,22 +595,22 @@
    "usd": 1.39
   },
   "119755": {
-   "checked": "2026-12-14",
+   "checked": "2026-12-17",
    "name": "Crypt of the NecroDancer PC Steam CD Key",
    "region": "global",
    "sku": "8642",
    "slug": "crypt-of-the-necrodancer-pc-steam-cd-key",
    "title": "Crypt of the NecroDancer",
-   "usd": 2.36
+   "usd": 2.34
   },
   "1220": {
-   "checked": "2026-12-15",
+   "checked": "2026-12-17",
    "name": "FlatOut PC Steam CD Key",
    "region": "global",
    "sku": "1447",
    "slug": "flatout-pc-steam-cd-key",
    "title": "FlatOut",
-   "usd": 0.9
+   "usd": 0.92
   },
   "122040": {
    "checked": "2026-12-16",
@@ -702,23 +711,14 @@
    "title": "Death to Spies",
    "usd": 0.79
   },
-  "132497": {
-   "checked": "2026-12-15",
-   "name": "A Golden Wake PC Steam CD Key",
-   "region": "global",
-   "sku": "12057",
-   "slug": "a-golden-wake-pc-steam-cd-key",
-   "title": "A Golden Wake",
-   "usd": 6.2
-  },
   "1329": {
-   "checked": "2026-12-15",
+   "checked": "2026-12-17",
    "name": "City Life 2008 Steam CD Key",
    "region": "global",
    "sku": "24447",
    "slug": "city-life-2008-steam-gift",
    "title": "City Life 2008",
-   "usd": 1.57
+   "usd": 1.56
   },
   "134516": {
    "checked": "2026-12-17",
@@ -764,15 +764,6 @@
    "slug": "this-war-of-mine-steam-cd-key",
    "title": "This War of Mine",
    "usd": 0.96
-  },
-  "137348": {
-   "checked": "2026-12-17",
-   "name": "Chariot PC Steam CD Key",
-   "region": "global",
-   "sku": "11743",
-   "slug": "chariot-pc-steam-cd-key",
-   "title": "Chariot",
-   "usd": 1.4
   },
   "137357": {
    "checked": "2026-12-16",
@@ -820,31 +811,31 @@
    "usd": 1.25
   },
   "140618": {
-   "checked": "2026-12-14",
+   "checked": "2026-12-17",
    "name": "Don't Starve Together PC Steam CD Key",
    "region": "global",
    "sku": "113839",
    "slug": "don-t-starve-together-pc-steam-cd-key",
    "title": "Don't Starve Together",
-   "usd": 10.09
+   "usd": 4.8
   },
   "140643": {
-   "checked": "2026-12-14",
+   "checked": "2026-12-17",
    "name": "Subnautica PC Steam CD Key",
    "region": "global",
    "sku": "28424",
    "slug": "subnautica-pc-steam-cd-key",
    "title": "Subnautica",
-   "usd": 6.98
+   "usd": 7.09
   },
   "140941": {
-   "checked": "2026-12-15",
+   "checked": "2026-12-17",
    "name": "Zombie Army Trilogy Steam CD Key",
    "region": "global",
    "sku": "15010",
    "slug": "zombie-army-trilogy-steam-key",
    "title": "Zombie Army Trilogy",
-   "usd": 1.31
+   "usd": 1.38
   },
   "141": {
    "checked": "2026-12-16",
@@ -892,7 +883,7 @@
    "usd": 0.88
   },
   "141340": {
-   "checked": "2026-12-15",
+   "checked": "2026-12-17",
    "name": "Pix The Cat Steam CD Key",
    "region": "global",
    "sku": "15910",
@@ -982,13 +973,13 @@
    "usd": 2.18
   },
   "143165": {
-   "checked": "2026-12-14",
+   "checked": "2026-12-17",
    "name": "Deus Ex: Mankind Divided PC Steam CD Key",
    "region": "global",
    "sku": "28335",
    "slug": "deus-ex-mankind-divided-pc-steam-cd-key",
    "title": "Deus Ex: Mankind Divided",
-   "usd": 2.54
+   "usd": 2.58
   },
   "143380": {
    "checked": "2026-12-15",
@@ -1027,22 +1018,22 @@
    "usd": 1.76
   },
   "143898": {
-   "checked": "2026-12-15",
+   "checked": "2026-12-17",
    "name": "Axiom Verge PC Steam CD Key",
    "region": "global",
    "sku": "16698",
    "slug": "axiom-verge-pc-steam-cd-key",
    "title": "Axiom Verge",
-   "usd": 3.23
+   "usd": 3.16
   },
   "143926": {
-   "checked": "2026-12-15",
+   "checked": "2026-12-17",
    "name": "CrossCode PC Steam CD Key",
    "region": "global",
    "sku": "22879",
    "slug": "crosscode-pc-steam-cd-key",
    "title": "CrossCode",
-   "usd": 12.04
+   "usd": 11.97
   },
   "144": {
    "checked": "2026-12-16",
@@ -1054,13 +1045,13 @@
    "usd": 35.51
   },
   "144158": {
-   "checked": "2026-12-14",
+   "checked": "2026-12-17",
    "name": "BeamNG.drive PC Steam CD Key",
    "region": "global",
    "sku": "15814",
    "slug": "beamng-drive-pc-steam-cd-key",
    "title": "BeamNG.drive",
-   "usd": 27.68
+   "usd": 28.58
   },
   "144175": {
    "checked": "2026-12-16",
@@ -1072,13 +1063,13 @@
    "usd": 2.11
   },
   "144222": {
-   "checked": "2026-12-14",
+   "checked": "2026-12-17",
    "name": "Fallout 4 Steam CD Key",
    "region": "global",
    "sku": "21962",
    "slug": "fallout-4-steam-cd-key",
    "title": "Fallout 4",
-   "usd": 5.17
+   "usd": 5.05
   },
   "144427": {
    "checked": "2026-12-16",
@@ -1126,13 +1117,13 @@
    "usd": null
   },
   "144703": {
-   "checked": "2026-12-14",
+   "checked": "2026-12-17",
    "name": "Tales of Zestiria PC Steam CD Key",
    "region": "global",
    "sku": "21340",
    "slug": "tales-of-zestiria-pc-steam-cd-key",
    "title": "Tales of Zestiria",
-   "usd": 2.77
+   "usd": 2.74
   },
   "144806": {
    "checked": "2026-12-16",
@@ -1153,13 +1144,13 @@
    "usd": 3.95
   },
   "144832": {
-   "checked": "2026-12-15",
+   "checked": "2026-12-17",
    "name": "One Piece Pirate Warriors 3 PC Steam CD Key",
    "region": "global",
    "sku": "19755",
    "slug": "one-piece-pirate-warriors-3-pc-steam-cd-key",
    "title": "One Piece Pirate Warriors 3",
-   "usd": 1.49
+   "usd": 1.54
   },
   "144875": {
    "checked": "2026-12-15",
@@ -1189,13 +1180,13 @@
    "usd": 1.44
   },
   "145115": {
-   "checked": "2026-12-14",
+   "checked": "2026-12-17",
    "name": "Splasher Steam CD Key",
    "region": "global",
    "sku": "33732",
    "slug": "splasher-steam-cd-key",
    "title": "Splasher",
-   "usd": 0.31
+   "usd": 0.29
   },
   "145156": {
    "checked": "2026-12-16",
@@ -1261,7 +1252,7 @@
    "usd": 3.31
   },
   "145875": {
-   "checked": "2026-12-15",
+   "checked": "2026-12-17",
    "name": "Penarium PC Steam CD Key",
    "region": "global",
    "sku": "20558",
@@ -1287,6 +1278,15 @@
    "title": "System Shock: Enhanced Edition",
    "usd": 0.62
   },
+  "146158": {
+   "checked": "2026-12-17",
+   "name": "Extreme Exorcism Steam CD Key",
+   "region": "global",
+   "sku": "33156",
+   "slug": "extreme-exorcism-steam-cd-key",
+   "title": "Extreme Exorcism",
+   "usd": 0.91
+  },
   "146236": {
    "checked": "2026-12-17",
    "name": "Dragon's Dogma: Dark Arisen PC Steam CD Key",
@@ -1295,6 +1295,15 @@
    "slug": "dragon-s-dogma-dark-arisen-pc-steam-cd-key",
    "title": "Dragons Dogma: Dark Arisen",
    "usd": 4.07
+  },
+  "146451": {
+   "checked": "2026-12-17",
+   "name": "Burly Men at Sea Steam CD Key",
+   "region": "global",
+   "sku": "30346",
+   "slug": "burly-men-at-sea-steam-cd-key",
+   "title": "Burly Men at Sea",
+   "usd": 0.61
   },
   "146648": {
    "checked": "2026-12-16",
@@ -1306,13 +1315,13 @@
    "usd": 1.63
   },
   "146865": {
-   "checked": "2026-12-14",
+   "checked": "2026-12-17",
    "name": "The Incredible Adventures of Van Helsing: Final Cut Steam CD Key",
    "region": "global",
    "sku": "21976",
    "slug": "the-incredible-adventures-of-van-helsing-the-final-cut-steam-cd-key",
    "title": "The Incredible Adventures of Van Helsing Final Cut",
-   "usd": 3.2
+   "usd": 3.14
   },
   "147115": {
    "checked": "2026-12-17",
@@ -1414,13 +1423,13 @@
    "usd": 2.19
   },
   "150308": {
-   "checked": "2026-12-14",
+   "checked": "2026-12-17",
    "name": "Factorio PC Steam CD Key",
    "region": "global",
    "sku": "24688",
    "slug": "factorio-pc-steam-cd-key",
    "title": "Factorio",
-   "usd": 30.36
+   "usd": 30.04
   },
   "150689": {
    "checked": "2026-12-16",
@@ -1432,13 +1441,13 @@
    "usd": 4.11
   },
   "150691": {
-   "checked": "2026-12-14",
+   "checked": "2026-12-17",
    "name": "No Man's Sky PC Steam CD Key",
    "region": "global",
    "sku": "27518",
    "slug": "no-man-s-sky-pc-steam-cd-key",
    "title": "No Man's Sky",
-   "usd": 16.08
+   "usd": 15.57
   },
   "150701": {
    "checked": "2026-12-16",
@@ -1450,22 +1459,22 @@
    "usd": 3.86
   },
   "150728": {
-   "checked": "2026-12-15",
+   "checked": "2026-12-17",
    "name": "Momodora: Reverie Under the Moonlight Steam CD Key",
    "region": "global",
    "sku": "36884",
    "slug": "momodora-reverie-under-the-moonlight-steam-cd-key",
    "title": "Momodora: Reverie Under the Moonlight",
-   "usd": 2.15
+   "usd": 2.16
   },
   "150789": {
-   "checked": "2026-12-15",
+   "checked": "2026-12-17",
    "name": "Day of the Tentacle Remastered Steam CD Key",
    "region": "global",
    "sku": "25358",
    "slug": "day-of-the-tentacle-remastered-steam-cd-key",
    "title": "Day of the Tentacle Remastered",
-   "usd": 4.92
+   "usd": 3.67
   },
   "150791": {
    "checked": "2026-12-16",
@@ -1486,7 +1495,7 @@
    "usd": 0.61
   },
   "150918": {
-   "checked": "2026-12-14",
+   "checked": "2026-12-17",
    "name": "Aurion: Legacy of the Kori-Odan Steam CD Key",
    "region": "global",
    "sku": "25905",
@@ -1504,7 +1513,7 @@
    "usd": 17.75
   },
   "151259": {
-   "checked": "2026-12-15",
+   "checked": "2026-12-17",
    "name": "Shadwen PC Steam CD Key",
    "region": "global",
    "sku": "32229",
@@ -1540,13 +1549,13 @@
    "usd": 1.14
   },
   "152058": {
-   "checked": "2026-12-14",
+   "checked": "2026-12-17",
    "name": "Dead by Daylight PC Steam CD Key",
    "region": "global",
    "sku": "27890",
    "slug": "dead-by-daylight-pc-steam-cd-key",
    "title": "Dead by Daylight",
-   "usd": 11.25
+   "usd": 11.13
   },
   "152117": {
    "checked": "2026-12-16",
@@ -1558,31 +1567,31 @@
    "usd": 4.67
   },
   "152578": {
-   "checked": "2026-12-14",
+   "checked": "2026-12-17",
    "name": "Sid Meier's Civilization VI Steam CD Key",
    "region": "global",
    "sku": "30268",
    "slug": "civilization-6-steam-key",
    "title": "Sid Meiers Civilization VI",
-   "usd": 7.06
+   "usd": 6.24
   },
   "152738": {
-   "checked": "2026-12-14",
+   "checked": "2026-12-17",
    "name": "Hearts of Iron IV PC Steam CD Key",
    "region": "global",
    "sku": "170656",
    "slug": "hearts-of-iron-iv-pc-steam-cd-key",
    "title": "Hearts of Iron IV",
-   "usd": 17.98
+   "usd": 17.32
   },
   "152812": {
-   "checked": "2026-12-15",
+   "checked": "2026-12-17",
    "name": "Sengoku Jidai: Shadow of the Shogun Steam CD Key",
    "region": "global",
    "sku": "27009",
    "slug": "sengoku-jidai-shadow-of-the-shogun-steam-cd-key",
    "title": "Sengoku Jidai: Shadow of the Shogun",
-   "usd": 1.11
+   "usd": 1.1
   },
   "153017": {
    "checked": "2026-12-17",
@@ -1621,13 +1630,13 @@
    "usd": 18.81
   },
   "154475": {
-   "checked": "2026-12-15",
+   "checked": "2026-12-17",
    "name": "This Is the Police PC Steam CD Key",
    "region": "global",
    "sku": "28733",
    "slug": "this-is-the-police-pc-steam-cd-key",
    "title": "This Is the Police",
-   "usd": 1.78
+   "usd": 1.79
   },
   "154592": {
    "checked": "2026-12-17",
@@ -1657,13 +1666,13 @@
    "usd": 1.32
   },
   "154826": {
-   "checked": "2026-12-15",
+   "checked": "2026-12-17",
    "name": "Anarcute Steam CD Key",
    "region": "global",
    "sku": "28398",
    "slug": "anarcute-steam-cd-key",
    "title": "Anarcute",
-   "usd": 0.67
+   "usd": 0.61
   },
   "154838": {
    "checked": "2026-12-16",
@@ -1684,13 +1693,13 @@
    "usd": 5.26
   },
   "154946": {
-   "checked": "2026-12-14",
+   "checked": "2026-12-17",
    "name": "RimWorld Steam CD Key",
    "region": "global",
    "sku": "28299",
    "slug": "rimworld-steam-cd-key",
    "title": "RimWorld",
-   "usd": 24.06
+   "usd": 22.97
   },
   "154947": {
    "checked": "2026-12-16",
@@ -1702,13 +1711,13 @@
    "usd": 2.26
   },
   "155021": {
-   "checked": "2026-12-15",
+   "checked": "2026-12-17",
    "name": "Ghost of a Tale PC Steam CD Key",
    "region": "global",
    "sku": "28506",
    "slug": "ghost-of-a-tale-pc-steam-cd-key",
    "title": "Ghost of a Tale",
-   "usd": 0.81
+   "usd": 0.8
   },
   "155097": {
    "checked": "2026-12-16",
@@ -1720,13 +1729,13 @@
    "usd": 4.03
   },
   "155363": {
-   "checked": "2026-12-15",
+   "checked": "2026-12-17",
    "name": "Day of Infamy Steam CD Key",
    "region": "global",
    "sku": "28682",
    "slug": "day-of-infamy-steam-cd-key",
    "title": "Day of Infamy",
-   "usd": 1.66
+   "usd": 1.65
   },
   "155407": {
    "checked": "2026-12-15",
@@ -1756,13 +1765,13 @@
    "usd": 7.35
   },
   "157215": {
-   "checked": "2026-12-14",
+   "checked": "2026-12-17",
    "name": "Project Highrise Steam CD Key",
    "region": "global",
    "sku": "29675",
    "slug": "project-highrise-steam-cd-key",
    "title": "Project Highrise",
-   "usd": 2.4
+   "usd": 1.48
   },
   "157231": {
    "checked": "2026-12-16",
@@ -1918,13 +1927,13 @@
    "usd": 2.42
   },
   "160759": {
-   "checked": "2026-12-14",
+   "checked": "2026-12-17",
    "name": "The Elder Scrolls V: Skyrim Special Edition PC Steam CD Key",
    "region": "global",
    "sku": "31221",
    "slug": "the-elder-scrolls-v-skyrim-special-edition-pc-steam-cd-key",
    "title": "The Elder Scrolls V: Skyrim Special Edition",
-   "usd": 11.44
+   "usd": 11.13
   },
   "160967": {
    "checked": "2026-12-17",
@@ -1936,13 +1945,13 @@
    "usd": 1.42
   },
   "162": {
-   "checked": "2026-12-15",
+   "checked": "2026-12-17",
    "name": "Nuclear Dawn PC Steam CD Key",
    "region": "global",
    "sku": "954",
    "slug": "nuclear-dawn-pc-steam-cd-key",
    "title": "Nuclear Dawn",
-   "usd": 0.76
+   "usd": 0.75
   },
   "163": {
    "checked": "2026-12-16",
@@ -1971,6 +1980,15 @@
    "title": "Line of Sight: Vietnam",
    "usd": 2.14
   },
+  "163507": {
+   "checked": "2026-12-17",
+   "name": "Bulletstorm Full Clip Edition PC Steam CD Key",
+   "region": "global",
+   "sku": "35701",
+   "slug": "bulletstorm-full-clip-edition-pc-steam-cd-key",
+   "title": "Bulletstorm: Full Clip Edition",
+   "usd": 0.94
+  },
   "164161": {
    "checked": "2026-12-15",
    "name": "Styx: Shards of Darkness Steam CD Key",
@@ -1981,13 +1999,13 @@
    "usd": 1.7
   },
   "164182": {
-   "checked": "2026-12-14",
+   "checked": "2026-12-17",
    "name": "Astroneer PC Steam CD Key",
    "region": "global",
    "sku": "32526",
    "slug": "astroneer-pc-steam-cd-key",
    "title": "ASTRONEER",
-   "usd": 6.78
+   "usd": 6.48
   },
   "164421": {
    "checked": "2026-12-17",
@@ -1999,13 +2017,13 @@
    "usd": 0.88
   },
   "165154": {
-   "checked": "2026-12-15",
+   "checked": "2026-12-17",
    "name": "2064: Read Only Memories PC Steam CD Key",
    "region": "global",
    "sku": "20986",
    "slug": "2064-read-only-memories-pc-steam-cd-key",
    "title": "2064: Read Only Memories",
-   "usd": 0.71
+   "usd": 0.7
   },
   "165337": {
    "checked": "2026-12-16",
@@ -2071,13 +2089,13 @@
    "usd": 0.55
   },
   "166239": {
-   "checked": "2026-12-14",
+   "checked": "2026-12-17",
    "name": "Geometry Dash Steam CD Key",
    "region": "global",
    "sku": "39840",
    "slug": "geometry-dash-steam-cd-key",
    "title": "Geometry Dash",
-   "usd": 190.06
+   "usd": 188.02
   },
   "166248": {
    "checked": "2026-12-15",
@@ -2105,6 +2123,15 @@
    "slug": "middle-earth-shadow-of-war-pc-steam-cd-key",
    "title": "Middle-earth: Shadow of War",
    "usd": 2.7
+  },
+  "166740": {
+   "checked": "2026-12-17",
+   "name": "For The King PC Steam CD Key",
+   "region": "global",
+   "sku": "34456",
+   "slug": "for-the-king-pc-steam-cd-key",
+   "title": "For The King",
+   "usd": 0.96
   },
   "166943": {
    "checked": "2026-12-16",
@@ -2251,13 +2278,13 @@
    "usd": 1.35
   },
   "169980": {
-   "checked": "2026-12-15",
+   "checked": "2026-12-17",
    "name": "Vampyr PC Steam CD Key",
    "region": "global",
    "sku": "50940",
    "slug": "vampyr-pc-steam-cd-key",
    "title": "Vampyr",
-   "usd": 5.6
+   "usd": 5.58
   },
   "170049": {
    "checked": "2026-12-16",
@@ -2323,13 +2350,13 @@
    "usd": 0.89
   },
   "171003": {
-   "checked": "2026-12-15",
+   "checked": "2026-12-17",
    "name": "Kingsway PC Steam CD Key",
    "region": "global",
    "sku": "38799",
    "slug": "kingsway-pc-steam-cd-key",
    "title": "Kingsway",
-   "usd": 7.41
+   "usd": 7.38
   },
   "171669": {
    "checked": "2026-12-16",
@@ -2377,13 +2404,13 @@
    "usd": 1.51
   },
   "171913": {
-   "checked": "2026-12-15",
+   "checked": "2026-12-17",
    "name": ">observer_ PC Steam CD Key",
    "region": "global",
    "sku": "39844",
    "slug": "observer",
    "title": "observer_",
-   "usd": 1.04
+   "usd": 0.79
   },
   "172014": {
    "checked": "2026-12-15",
@@ -2413,13 +2440,13 @@
    "usd": 0.56
   },
   "172155": {
-   "checked": "2026-12-15",
+   "checked": "2026-12-17",
    "name": "Into the Breach Steam CD Key",
    "region": "global",
    "sku": "46315",
    "slug": "into-the-breach-steam-cd-key",
    "title": "Into the Breach",
-   "usd": 3.12
+   "usd": 3.1
   },
   "172299": {
    "checked": "2026-12-17",
@@ -2476,13 +2503,13 @@
    "usd": null
   },
   "173367": {
-   "checked": "2026-12-14",
+   "checked": "2026-12-17",
    "name": "Super Hydorah Steam CD Key",
    "region": "global",
    "sku": "44008",
    "slug": "super-hydorah-steam-cd-key",
    "title": "Super Hydorah",
-   "usd": 1.43
+   "usd": 1.35
   },
   "173440": {
    "checked": "2026-12-17",
@@ -2494,13 +2521,13 @@
    "usd": 3.76
   },
   "173455": {
-   "checked": "2026-12-14",
+   "checked": "2026-12-17",
    "name": "Figment PC Steam CD Key",
    "region": "global",
    "sku": "41266",
    "slug": "figment-pc-steam-cd-key",
    "title": "Figment",
-   "usd": 0.4
+   "usd": 0.37
   },
   "173596": {
    "checked": "2026-12-16",
@@ -2530,7 +2557,7 @@
    "usd": 1.93
   },
   "174381": {
-   "checked": "2026-12-14",
+   "checked": "2026-12-17",
    "name": "The Inner World: The Last Wind Monk PC Steam CD Key",
    "region": "global",
    "sku": "41707",
@@ -2539,13 +2566,13 @@
    "usd": 1.24
   },
   "174454": {
-   "checked": "2026-12-14",
+   "checked": "2026-12-17",
    "name": "DRAGON BALL FighterZ Steam CD Key",
    "region": "global",
    "sku": "44998",
    "slug": "dragon-ball-fighterz-steam-cd-key",
    "title": "DRAGON BALL FighterZ",
-   "usd": 8.1
+   "usd": 8.35
   },
   "174507": {
    "checked": "2026-12-16",
@@ -2584,13 +2611,13 @@
    "usd": 0.87
   },
   "175271": {
-   "checked": "2026-12-14",
+   "checked": "2026-12-17",
    "name": "Slay the Spire PC Steam CD Key",
    "region": "global",
    "sku": "43047",
    "slug": "slay-the-spire-pc-steam-cd-key",
    "title": "Slay the Spire",
-   "usd": 6.69
+   "usd": 6.42
   },
   "175332": {
    "checked": "2026-12-16",
@@ -2602,22 +2629,22 @@
    "usd": 0.98
   },
   "175727": {
-   "checked": "2026-12-15",
+   "checked": "2026-12-17",
    "name": "Driftland: The Magic Revival PC Steam CD Key",
    "region": "global",
    "sku": "43738",
    "slug": "driftland-the-magic-revival-pc-steam-cd-key",
    "title": "Driftland: The Magic Revival",
-   "usd": 0.28
+   "usd": 0.26
   },
   "177226": {
-   "checked": "2026-12-15",
+   "checked": "2026-12-17",
    "name": "Full Metal Furies Steam CD Key",
    "region": "global",
    "sku": "44849",
    "slug": "full-metal-furies-steam-cd-key",
    "title": "Full Metal Furies",
-   "usd": 0.93
+   "usd": 0.83
   },
   "177333": {
    "checked": "2026-12-17",
@@ -2629,13 +2656,13 @@
    "usd": 1.54
   },
   "177466": {
-   "checked": "2026-12-14",
+   "checked": "2026-12-17",
    "name": "Strikers Edge Steam CD Key",
    "region": "global",
    "sku": "45156",
    "slug": "strikers-edge-steam-cd-key",
    "title": "Strikers Edge",
-   "usd": 0.41
+   "usd": 0.4
   },
   "177880": {
    "checked": "2026-12-17",
@@ -2665,13 +2692,13 @@
    "usd": 7.04
   },
   "178715": {
-   "checked": "2026-12-15",
+   "checked": "2026-12-17",
    "name": "The Council Steam CD Key",
    "region": "global",
    "sku": "46958",
    "slug": "the-council-steam-cd-key",
    "title": "The Council",
-   "usd": 2.14
+   "usd": 2.13
   },
   "178964": {
    "checked": "2026-12-17",
@@ -2701,13 +2728,13 @@
    "usd": 0.89
   },
   "182895": {
-   "checked": "2026-12-15",
+   "checked": "2026-12-17",
    "name": "Masters of Anima Steam CD Key",
    "region": "global",
    "sku": "48364",
    "slug": "masters-of-anima-steam-cd-key",
    "title": "Masters of Anima",
-   "usd": 1.36
+   "usd": 1.31
   },
   "183886": {
    "checked": "2026-12-15",
@@ -2737,16 +2764,16 @@
    "usd": 6.81
   },
   "185655": {
-   "checked": "2026-12-14",
+   "checked": "2026-12-17",
    "name": "Shadows: Awakening Steam CD Key",
    "region": "global",
    "sku": "52923",
    "slug": "shadows-awakening-steam-cd-key",
    "title": "Shadows: Awakening",
-   "usd": 1.4
+   "usd": 0.92
   },
   "185881": {
-   "checked": "2026-12-14",
+   "checked": "2026-12-17",
    "name": "Vandals Steam CD Key",
    "region": "global",
    "sku": "48463",
@@ -2764,22 +2791,22 @@
    "usd": 1.88
   },
   "186375": {
-   "checked": "2026-12-15",
+   "checked": "2026-12-17",
    "name": "Strange Brigade Steam CD Key",
    "region": "global",
    "sku": "54244",
    "slug": "strange-brigade-steam-cd-key",
    "title": "Strange Brigade",
-   "usd": 1.33
+   "usd": 1.29
   },
   "186482": {
-   "checked": "2026-12-15",
+   "checked": "2026-12-17",
    "name": "Monster Prom Steam CD Key",
    "region": "global",
    "sku": "49642",
    "slug": "monster-prom-steam-cd-key",
    "title": "Monster Prom",
-   "usd": 1.07
+   "usd": 1.0
   },
   "186651": {
    "checked": "2026-12-16",
@@ -2872,7 +2899,7 @@
    "usd": 1.45
   },
   "188642": {
-   "checked": "2026-12-15",
+   "checked": "2026-12-17",
    "name": "Metal Fatigue Steam CD Key",
    "region": "global",
    "sku": "63767",
@@ -2907,6 +2934,15 @@
    "title": "Mega Man 11",
    "usd": 5.35
   },
+  "189551": {
+   "checked": "2026-12-17",
+   "name": "Semblance PC Steam CD Key",
+   "region": "global",
+   "sku": "53364",
+   "slug": "semblance-pc-steam-cd-key",
+   "title": "Semblance",
+   "usd": 0.43
+  },
   "189699": {
    "checked": "2026-12-16",
    "name": "Tempest 4000 Steam CD Key",
@@ -2926,13 +2962,13 @@
    "usd": 8.13
   },
   "189778": {
-   "checked": "2026-12-14",
+   "checked": "2026-12-17",
    "name": "Impulsion Steam CD Key",
    "region": "global",
    "sku": "53238",
    "slug": "impulsion-steam-cd-key",
    "title": "Impulsion",
-   "usd": 0.49
+   "usd": 0.48
   },
   "189948": {
    "checked": "2026-12-16",
@@ -3025,13 +3061,13 @@
    "usd": 2.67
   },
   "191446": {
-   "checked": "2026-12-15",
+   "checked": "2026-12-17",
    "name": "Creed: Rise to Glory PC Steam CD Key",
    "region": "global",
    "sku": "55585",
    "slug": "creed-rise-to-glory-pc-steam-cd-key",
    "title": "Creed: Rise to Glory",
-   "usd": 6.58
+   "usd": 6.65
   },
   "191469": {
    "checked": "2026-12-17",
@@ -3052,13 +3088,13 @@
    "usd": 0.59
   },
   "192743": {
-   "checked": "2026-12-15",
+   "checked": "2026-12-17",
    "name": "Thronebreaker: The Witcher Tales Steam CD Key",
    "region": "global",
    "sku": "58780",
    "slug": "thronebreaker-the-witcher-tales-steam-cd-key",
    "title": "Thronebreaker: The Witcher Tales",
-   "usd": 0.82
+   "usd": 0.89
   },
   "192744": {
    "checked": "2026-12-16",
@@ -3070,13 +3106,13 @@
    "usd": 9.03
   },
   "193282": {
-   "checked": "2026-12-15",
+   "checked": "2026-12-17",
    "name": "Project Warlock Steam CD Key",
    "region": "global",
    "sku": "58130",
    "slug": "project-warlock-steam-cd-key",
    "title": "Project Warlock",
-   "usd": 2.41
+   "usd": 2.4
   },
   "193934": {
    "checked": "2026-12-16",
@@ -3088,22 +3124,22 @@
    "usd": 2.24
   },
   "194612": {
-   "checked": "2026-12-14",
+   "checked": "2026-12-17",
    "name": "Beholder 2 PC Steam CD Key",
    "region": "global",
    "sku": "58086",
    "slug": "beholder-2-pc-steam-cd-key",
    "title": "Beholder 2",
-   "usd": 0.79
+   "usd": 0.74
   },
   "194665": {
-   "checked": "2026-12-14",
+   "checked": "2026-12-17",
    "name": "When Ski Lifts Go Wrong Steam CD Key",
    "region": "global",
    "sku": "59531",
    "slug": "when-ski-lifts-go-wrong-steam-cd-key",
    "title": "When Ski Lifts Go Wrong",
-   "usd": 0.38
+   "usd": 0.37
   },
   "194679": {
    "checked": "2026-12-15",
@@ -3115,13 +3151,13 @@
    "usd": 1.04
   },
   "194981": {
-   "checked": "2026-12-15",
+   "checked": "2026-12-17",
    "name": "Tales of Vesperia: Definitive Edition Steam CD Key",
    "region": "global",
    "sku": "58977",
    "slug": "tales-of-vesperia-definitive-edition-steam-cd-key",
    "title": "Tales of Vesperia: Definitive Edition",
-   "usd": 6.27
+   "usd": 6.14
   },
   "195093": {
    "checked": "2026-12-16",
@@ -3133,13 +3169,13 @@
    "usd": 2.26
   },
   "195981": {
-   "checked": "2026-12-15",
+   "checked": "2026-12-17",
    "name": "Katamari Damacy REROLL PC Steam CD Key",
    "region": "global",
    "sku": "58110",
    "slug": "katamari-damacy-reroll-pc-steam-cd-key",
    "title": "Katamari Damacy REROLL",
-   "usd": 2.39
+   "usd": 1.97
   },
   "196536": {
    "checked": "2026-12-15",
@@ -3160,25 +3196,25 @@
    "usd": 2.5
   },
   "196729": {
-   "checked": "2026-12-15",
+   "checked": "2026-12-17",
    "name": "SpellForce 3: Soul Harvest PC Steam CD Key",
    "region": "global",
    "sku": "63869",
    "slug": "spellforce-3-soul-harvest-pc-steam-cd-key",
    "title": "SpellForce 3: Soul Harvest",
-   "usd": 2.64
+   "usd": 2.63
   },
   "197058": {
-   "checked": "2026-12-14",
+   "checked": "2026-12-17",
    "name": "Arcade Spirits Steam CD Key",
    "region": "global",
    "sku": "60273",
    "slug": "arcade-spirits-steam-cd-key",
    "title": "Arcade Spirits",
-   "usd": 0.39
+   "usd": 0.4
   },
   "197097": {
-   "checked": "2026-12-14",
+   "checked": "2026-12-17",
    "name": "Bury Me, My Love Steam CD Key",
    "region": "global",
    "sku": "58940",
@@ -3187,13 +3223,13 @@
    "usd": 0.26
   },
   "197367": {
-   "checked": "2026-12-14",
+   "checked": "2026-12-17",
    "name": "Unruly Heroes Steam CD Key",
    "region": "global",
    "sku": "59669",
    "slug": "unruly-heroes-steam-cd-key",
    "title": "Unruly Heroes",
-   "usd": 4.47
+   "usd": 4.38
   },
   "197412": {
    "checked": "2026-12-16",
@@ -3223,13 +3259,13 @@
    "usd": 4.32
   },
   "198090": {
-   "checked": "2026-12-15",
+   "checked": "2026-12-17",
    "name": "Rainswept PC Steam CD Key",
    "region": "global",
    "sku": "59936",
    "slug": "rainswept-pc-steam-cd-key",
    "title": "Rainswept",
-   "usd": 6.58
+   "usd": 6.55
   },
   "198143": {
    "checked": "2026-12-17",
@@ -3241,13 +3277,13 @@
    "usd": 0.26
   },
   "198268": {
-   "checked": "2026-12-15",
+   "checked": "2026-12-17",
    "name": "The Metronomicon: Slay The Dance Floor PC Steam CD Key",
    "region": "global",
    "sku": "107484",
    "slug": "the-metronomicon-slay-the-dance-floor-pc-steam-cd-key",
    "title": "The Metronomicon: Slay The Dance Floor",
-   "usd": 0.9
+   "usd": 0.87
   },
   "198394": {
    "checked": "2026-12-17",
@@ -3277,13 +3313,13 @@
    "usd": 8.33
   },
   "199566": {
-   "checked": "2026-12-14",
+   "checked": "2026-12-17",
    "name": "Satisfactory PC Steam CD Key",
    "region": "global",
    "sku": "74406",
    "slug": "satisfactory-pc-steam-cd-key",
    "title": "Satisfactory",
-   "usd": 23.61
+   "usd": 23.52
   },
   "199647": {
    "checked": "2026-12-16",
@@ -3313,13 +3349,22 @@
    "usd": 0.56
   },
   "200303": {
-   "checked": "2026-12-15",
+   "checked": "2026-12-17",
    "name": "ISLANDERS PC Steam CD Key",
    "region": "global",
    "sku": "62083",
    "slug": "islanders-pc-steam-cd-key",
    "title": "ISLANDERS",
-   "usd": 1.18
+   "usd": 1.17
+  },
+  "200621": {
+   "checked": "2026-12-17",
+   "name": "Borderlands 3 PC Steam CD Key",
+   "region": "global",
+   "sku": "71512",
+   "slug": "borderlands-3-pc-steam-cd-key",
+   "title": "Borderlands 3",
+   "usd": 3.67
   },
   "200898": {
    "checked": "2026-12-17",
@@ -3331,22 +3376,22 @@
    "usd": 3.11
   },
   "200997": {
-   "checked": "2026-12-15",
+   "checked": "2026-12-17",
    "name": "Mordhau Steam CD Key",
    "region": "global",
    "sku": "62791",
    "slug": "mordhau-steam-cd-key",
    "title": "MORDHAU",
-   "usd": 2.15
+   "usd": 2.05
   },
   "201111": {
-   "checked": "2026-12-15",
+   "checked": "2026-12-17",
    "name": "Close to the Sun PC Steam CD Key",
    "region": "global",
    "sku": "73283",
    "slug": "close-to-the-sun-pc-steam-cd-key",
    "title": "Close to the Sun",
-   "usd": 2.37
+   "usd": 1.93
   },
   "201153": {
    "checked": "2026-12-16",
@@ -3403,13 +3448,13 @@
    "usd": 0.9
   },
   "202402": {
-   "checked": "2026-12-14",
+   "checked": "2026-12-17",
    "name": "Spyro Reignited Trilogy US Steam CD Key",
    "region": "na",
    "sku": "71805",
    "slug": "spyro-reignited-trilogy-us-steam-cd-key",
    "title": "Spyro Reignited Trilogy",
-   "usd": 35.41
+   "usd": 34.5
   },
   "202608": {
    "checked": "2026-12-16",
@@ -3473,15 +3518,6 @@
    "slug": "beyond-two-souls-pc-steam-cd-key",
    "title": "Beyond: Two Souls",
    "usd": 1.58
-  },
-  "203450": {
-   "checked": "2026-12-17",
-   "name": "Iratus: Lord of the Dead PC Steam CD Key",
-   "region": "global",
-   "sku": "66033",
-   "slug": "iratus-lord-of-the-dead-pc-steam-cd-key",
-   "title": "Iratus Lord of the Dead",
-   "usd": 1.47
   },
   "203464": {
    "checked": "2026-12-16",
@@ -3547,13 +3583,13 @@
    "usd": 6.04
   },
   "204666": {
-   "checked": "2026-12-15",
+   "checked": "2026-12-17",
    "name": "WRC 8 FIA World Rally Championship Steam CD Key",
    "region": "global",
    "sku": "66874",
    "slug": "wrc-8-fia-world-rally-championship-steam-cd-key",
    "title": "WRC 8 FIA World Rally Championship",
-   "usd": 1.62
+   "usd": 1.6
   },
   "204787": {
    "checked": "2026-12-17",
@@ -3610,13 +3646,13 @@
    "usd": 4.59
   },
   "206054": {
-   "checked": "2026-12-14",
+   "checked": "2026-12-17",
    "name": "Vampire: The Masquerade - Coteries of New York Steam CD Key",
    "region": "global",
    "sku": "69509",
    "slug": "vampire-the-masquerade-coteries-of-new-york-steam-cd-key",
    "title": "Vampire: The Masquerade - Coteries of New York",
-   "usd": 0.6
+   "usd": 0.55
   },
   "206171": {
    "checked": "2026-12-16",
@@ -3626,15 +3662,6 @@
    "slug": "arise-a-simple-story-pc-steam-cd-key",
    "title": "Arise: A Simple Story",
    "usd": 2.01
-  },
-  "206247": {
-   "checked": "2026-12-15",
-   "name": "Darksiders Genesis PC Steam CD Key",
-   "region": "global",
-   "sku": "68833",
-   "slug": "darksiders-genesis-pc-steam-cd-key",
-   "title": "Darksiders Genesis",
-   "usd": 3.21
   },
   "206307": {
    "checked": "2026-12-16",
@@ -3682,13 +3709,13 @@
    "usd": null
   },
   "206721": {
-   "checked": "2026-12-14",
+   "checked": "2026-12-17",
    "name": "Sniper Ghost Warrior Contracts PC Steam CD Key",
    "region": "global",
    "sku": "68328",
    "slug": "sniper-ghost-warrior-contracts-pc-steam-cd-key",
    "title": "Sniper Ghost Warrior Contracts",
-   "usd": 1.17
+   "usd": 1.16
   },
   "206783": {
    "checked": "2026-12-15",
@@ -3709,13 +3736,13 @@
    "usd": 0.37
   },
   "207139": {
-   "checked": "2026-12-15",
+   "checked": "2026-12-17",
    "name": "Unity of Command II PC Steam CD Key",
    "region": "global",
    "sku": "68592",
    "slug": "unity-of-command-ii-pc-steam-cd-key",
    "title": "Unity of Command II",
-   "usd": 2.14
+   "usd": 2.13
   },
   "207170": {
    "checked": "2026-12-16",
@@ -3727,13 +3754,22 @@
    "usd": 0.71
   },
   "207336": {
-   "checked": "2026-12-15",
+   "checked": "2026-12-17",
    "name": "Still There PC Steam CD Key",
    "region": "global",
    "sku": "69190",
    "slug": "still-there-pc-steam-cd-key",
    "title": "Still There",
-   "usd": 0.46
+   "usd": 0.31
+  },
+  "2081": {
+   "checked": "2026-12-17",
+   "name": "Max Payne 2: The Fall of Max Payne PC Steam CD Key",
+   "region": "global",
+   "sku": "1306",
+   "slug": "max-payne-2-the-fall-of-max-payne-pc-steam-cd-key",
+   "title": "Max Payne 2: The Fall of Max Payne",
+   "usd": 1.88
   },
   "209296": {
    "checked": "2026-12-16",
@@ -3761,15 +3797,6 @@
    "slug": "mythic-ocean-steam-cd-key",
    "title": "Mythic Ocean",
    "usd": 0.33
-  },
-  "209863": {
-   "checked": "2026-12-15",
-   "name": "Lightmatter Steam CD Key",
-   "region": "global",
-   "sku": "70587",
-   "slug": "lightmatter-steam-cd-key",
-   "title": "Lightmatter",
-   "usd": 0.59
   },
   "209921": {
    "checked": "2026-12-16",
@@ -3799,13 +3826,13 @@
    "usd": 1.53
   },
   "210240": {
-   "checked": "2026-12-14",
+   "checked": "2026-12-17",
    "name": "MY HERO ONE'S JUSTICE 2 Steam CD Key",
    "region": "global",
    "sku": "104026",
    "slug": "my-hero-one-s-justice-2-steam-cd-key",
    "title": "MY HERO ONE'S JUSTICE 2",
-   "usd": 5.29
+   "usd": 4.84
   },
   "210690": {
    "checked": "2026-12-16",
@@ -3988,13 +4015,13 @@
    "usd": 1.76
   },
   "214829": {
-   "checked": "2026-12-15",
+   "checked": "2026-12-17",
    "name": "Destroy All Humans! PC Steam CD Key",
    "region": "global",
    "sku": "75802",
    "slug": "destroy-all-humans-pc-steam-cd-key",
    "title": "Destroy All Humans!",
-   "usd": 4.62
+   "usd": 4.59
   },
   "214916": {
    "checked": "2026-12-17",
@@ -4015,13 +4042,13 @@
    "usd": 0.94
   },
   "215255": {
-   "checked": "2026-12-14",
+   "checked": "2026-12-17",
    "name": "Vampire: The Masquerade - Shadows of New York PC Steam CD Key",
    "region": "global",
    "sku": "76896",
    "slug": "vampire-the-masquerade-shadows-of-new-york-pc-steam-cd-key",
    "title": "Vampire The Masquerade - Shadows of New York",
-   "usd": 0.47
+   "usd": 0.42
   },
   "215568": {
    "checked": "2026-12-17",
@@ -4033,13 +4060,13 @@
    "usd": 3.67
   },
   "216847": {
-   "checked": "2026-12-14",
+   "checked": "2026-12-17",
    "name": "Eldest Souls Steam CD Key",
    "region": "global",
    "sku": "92001",
    "slug": "eldest-souls-steam-cd-key",
    "title": "Eldest Souls",
-   "usd": 1.27
+   "usd": 1.26
   },
   "216848": {
    "checked": "2026-12-16",
@@ -4078,13 +4105,13 @@
    "usd": 1.24
   },
   "217476": {
-   "checked": "2026-12-15",
+   "checked": "2026-12-17",
    "name": "Mr. DRILLER DrillLand Steam CD Key",
    "region": "global",
    "sku": "74998",
    "slug": "mr-driller-drillland-steam-cd-key",
    "title": "Mr. DRILLER DrillLand",
-   "usd": 2.7
+   "usd": 2.69
   },
   "217831": {
    "checked": "2026-12-16",
@@ -4105,13 +4132,13 @@
    "usd": 2.08
   },
   "218116": {
-   "checked": "2026-12-14",
+   "checked": "2026-12-17",
    "name": "The Dungeon Of Naheulbeuk: The Amulet Of Chaos Steam CD Key",
    "region": "global",
    "sku": "77076",
    "slug": "the-dungeon-of-naheulbeuk-the-amulet-of-chaos-steam-cd-key",
    "title": "The Dungeon Of Naheulbeuk: The Amulet Of Chaos",
-   "usd": 1.4
+   "usd": 1.22
   },
   "218281": {
    "checked": "2026-12-17",
@@ -4168,7 +4195,7 @@
    "usd": 4.3
   },
   "219076": {
-   "checked": "2026-12-15",
+   "checked": "2026-12-17",
    "name": "SpellForce 3: Fallen God PC Steam CD Key",
    "region": "global",
    "sku": "78797",
@@ -4249,13 +4276,13 @@
    "usd": 1.54
   },
   "220134": {
-   "checked": "2026-12-15",
+   "checked": "2026-12-17",
    "name": "RIDE 4 PC Steam CD Key",
    "region": "global",
    "sku": "77771",
    "slug": "ride-4-pc-steam-cd-key",
    "title": "RIDE 4",
-   "usd": 9.54
+   "usd": 9.49
   },
   "220402": {
    "checked": "2026-12-15",
@@ -4265,6 +4292,15 @@
    "slug": "riders-republic-pc-steam-cd-key",
    "title": "Riders Republic",
    "usd": 10.61
+  },
+  "220415": {
+   "checked": "2026-12-17",
+   "name": "Inertial Drift Steam CD Key",
+   "region": "global",
+   "sku": "76850",
+   "slug": "inertial-drift-steam-cd-key",
+   "title": "Inertial Drift",
+   "usd": 1.74
   },
   "220484": {
    "checked": "2026-12-17",
@@ -4321,13 +4357,13 @@
    "usd": 31.19
   },
   "221241": {
-   "checked": "2026-12-15",
+   "checked": "2026-12-17",
    "name": "The Red Lantern Steam CD Key",
    "region": "global",
    "sku": "156736",
    "slug": "the-red-lantern-steam-cd-key",
    "title": "The Red Lantern",
-   "usd": 0.98
+   "usd": 0.96
   },
   "221440": {
    "checked": "2026-12-16",
@@ -4357,31 +4393,31 @@
    "usd": 1.24
   },
   "223406": {
-   "checked": "2026-12-14",
+   "checked": "2026-12-17",
    "name": "Disjunction PC Steam CD Key",
    "region": "global",
    "sku": "81897",
    "slug": "disjunction-pc-steam-cd-key",
    "title": "Disjunction",
-   "usd": 2.18
+   "usd": 1.68
   },
   "223657": {
-   "checked": "2026-12-15",
+   "checked": "2026-12-17",
    "name": "PHOGS! PC Steam CD Key",
    "region": "global",
    "sku": "80087",
    "slug": "phogs-pc-steam-cd-key",
    "title": "PHOGS!",
-   "usd": 0.77
+   "usd": 0.78
   },
   "223989": {
-   "checked": "2026-12-14",
+   "checked": "2026-12-17",
    "name": "It Takes Two Steam CD Key",
    "region": "global",
    "sku": "106598",
    "slug": "it-takes-two-steam-cd-key",
    "title": "It Takes Two",
-   "usd": 42.53
+   "usd": 42.07
   },
   "223991": {
    "checked": "2026-12-17",
@@ -4420,31 +4456,31 @@
    "usd": null
   },
   "225221": {
-   "checked": "2026-12-15",
+   "checked": "2026-12-17",
    "name": "Monster Energy Supercross - The Official Videogame 4 Steam CD Key",
    "region": "global",
    "sku": "82729",
    "slug": "monster-energy-supercross-the-official-videogame-4-steam-cd-key",
    "title": "Monster Energy Supercross - The Official Videogame 4",
-   "usd": 3.28
+   "usd": 3.36
   },
   "225336": {
-   "checked": "2026-12-14",
+   "checked": "2026-12-17",
    "name": "Resident Evil Village Steam CD Key",
    "region": "global",
    "sku": "85671",
    "slug": "resident-evil-village-steam-cd-key",
    "title": "Resident Evil Village",
-   "usd": 11.22
+   "usd": 11.1
   },
   "225747": {
-   "checked": "2026-12-14",
+   "checked": "2026-12-17",
    "name": "Valheim PC Steam CD Key",
    "region": "global",
    "sku": "81982",
    "slug": "valheim-pc-steam-cd-key",
    "title": "Valheim",
-   "usd": 20.24
+   "usd": 20.02
   },
   "225750": {
    "checked": "2026-12-16",
@@ -4456,13 +4492,13 @@
    "usd": 61.5
   },
   "225769": {
-   "checked": "2026-12-15",
+   "checked": "2026-12-17",
    "name": "Roguebook Steam CD Key",
    "region": "global",
    "sku": "89543",
    "slug": "roguebook-steam-cd-key",
    "title": "Roguebook",
-   "usd": 1.24
+   "usd": 1.61
   },
   "225778": {
    "checked": "2026-12-15",
@@ -4519,13 +4555,13 @@
    "usd": 1.56
   },
   "226862": {
-   "checked": "2026-12-14",
+   "checked": "2026-12-17",
    "name": "Monster Jam Steel Titans 2 PC Steam CD Key",
    "region": "global",
    "sku": "81393",
    "slug": "monster-jam-steel-titans-2-pc-steam-cd-key",
    "title": "Monster Jam Steel Titans 2",
-   "usd": 2.63
+   "usd": 2.6
   },
   "227218": {
    "checked": "2026-12-17",
@@ -4564,13 +4600,13 @@
    "usd": 0.38
   },
   "227775": {
-   "checked": "2026-12-14",
+   "checked": "2026-12-17",
    "name": "Kaze and the Wild Masks Steam CD Key",
    "region": "global",
    "sku": "84355",
    "slug": "kaze-and-the-wild-masks-steam-cd-key",
    "title": "Kaze and the Wild Masks",
-   "usd": 0.88
+   "usd": 0.87
   },
   "227942": {
    "checked": "2026-12-17",
@@ -4609,22 +4645,22 @@
    "usd": 0.27
   },
   "228533": {
-   "checked": "2026-12-14",
+   "checked": "2026-12-17",
    "name": "Sniper Ghost Warrior Contracts 2 PC Steam CD Key",
    "region": "global",
    "sku": "87922",
    "slug": "sniper-ghost-warrior-contracts-2-pc-steam-cd-key",
    "title": "Sniper Ghost Warrior Contracts 2",
-   "usd": 2.27
+   "usd": 2.22
   },
   "228547": {
-   "checked": "2026-12-15",
+   "checked": "2026-12-17",
    "name": "WE ARE FOOTBALL Steam CD Key",
    "region": "global",
    "sku": "87993",
    "slug": "we-are-football-steam-cd-key",
    "title": "WE ARE FOOTBALL",
-   "usd": 2.88
+   "usd": 2.73
   },
   "228682": {
    "checked": "2026-12-16",
@@ -4645,13 +4681,13 @@
    "usd": 1.06
   },
   "228747": {
-   "checked": "2026-12-15",
+   "checked": "2026-12-17",
    "name": "World Splitter Steam CD Key",
    "region": "global",
    "sku": "86302",
    "slug": "world-splitter-steam-cd-key",
    "title": "World Splitter",
-   "usd": 0.58
+   "usd": 0.57
   },
   "228789": {
    "checked": "2026-12-17",
@@ -4689,6 +4725,15 @@
    "title": "The World After",
    "usd": 0.91
   },
+  "229531": {
+   "checked": "2026-12-17",
+   "name": "Patch Quest Steam CD Key",
+   "region": "global",
+   "sku": "86216",
+   "slug": "patch-quest-steam-cd-key",
+   "title": "Patch Quest",
+   "usd": 0.47
+  },
   "229739": {
    "checked": "2026-12-15",
    "name": "Aerial_Knight's Never Yield PC Steam CD Key",
@@ -4699,13 +4744,13 @@
    "usd": 0.82
   },
   "229914": {
-   "checked": "2026-12-15",
+   "checked": "2026-12-17",
    "name": "In Sound Mind PC Steam CD Key",
    "region": "global",
    "sku": "99876",
    "slug": "in-sound-mind-pc-steam-cd-key",
    "title": "In Sound Mind",
-   "usd": 3.35
+   "usd": 3.32
   },
   "229938": {
    "checked": "2026-12-17",
@@ -4789,13 +4834,13 @@
    "usd": 0.38
   },
   "231959": {
-   "checked": "2026-12-14",
+   "checked": "2026-12-17",
    "name": "Road 96 Steam CD Key",
    "region": "global",
    "sku": "93631",
    "slug": "road-96-steam-cd-key",
    "title": "Road 96",
-   "usd": 3.5
+   "usd": 3.09
   },
   "232460": {
    "checked": "2026-12-16",
@@ -4861,13 +4906,13 @@
    "usd": 6.23
   },
   "233850": {
-   "checked": "2026-12-14",
+   "checked": "2026-12-17",
    "name": "Sifu Steam CD Key",
    "region": "global",
    "sku": "154729",
    "slug": "sifu-steam-cd-key",
    "title": "Sifu",
-   "usd": 6.39
+   "usd": 6.3
   },
   "234043": {
    "checked": "2026-12-16",
@@ -4924,13 +4969,13 @@
    "usd": 2.19
   },
   "235064": {
-   "checked": "2026-12-15",
+   "checked": "2026-12-17",
    "name": "Forgive Me Father PC Steam CD Key",
    "region": "global",
    "sku": "101325",
    "slug": "forgive-me-father-pc-steam-cd-key",
    "title": "Forgive me Father",
-   "usd": 1.51
+   "usd": 1.88
   },
   "235190": {
    "checked": "2026-12-17",
@@ -4987,7 +5032,7 @@
    "usd": 1.2
   },
   "236049": {
-   "checked": "2026-12-14",
+   "checked": "2026-12-17",
    "name": "Grotto Steam CD Key",
    "region": "global",
    "sku": "101397",
@@ -5005,13 +5050,13 @@
    "usd": 15.49
   },
   "236395": {
-   "checked": "2026-12-15",
+   "checked": "2026-12-17",
    "name": "Subway Midnight Steam CD Key",
    "region": "global",
    "sku": "114694",
    "slug": "subway-midnight-steam-cd-key",
    "title": "Subway Midnight",
-   "usd": 2.6
+   "usd": 2.42
   },
   "236612": {
    "checked": "2026-12-16",
@@ -5041,13 +5086,13 @@
    "usd": 4.44
   },
   "237689": {
-   "checked": "2026-12-15",
+   "checked": "2026-12-17",
    "name": "Expeditions: Rome Steam CD Key",
    "region": "global",
    "sku": "106283",
    "slug": "expeditions-rome-steam-cd-key",
    "title": "Expeditions: Rome",
-   "usd": 5.3
+   "usd": 5.28
   },
   "237790": {
    "checked": "2026-12-16",
@@ -5068,13 +5113,13 @@
    "usd": 2.86
   },
   "238150": {
-   "checked": "2026-12-15",
+   "checked": "2026-12-17",
    "name": "Heavenly Bodies Steam CD Key",
    "region": "global",
    "sku": "106852",
    "slug": "heavenly-bodies-steam-cd-key",
    "title": "Heavenly Bodies",
-   "usd": 4.74
+   "usd": 4.7
   },
   "238266": {
    "checked": "2026-12-16",
@@ -5095,22 +5140,22 @@
    "usd": 1.3
   },
   "238475": {
-   "checked": "2026-12-15",
+   "checked": "2026-12-17",
    "name": "OlliOlli World PC Steam CD Key",
    "region": "global",
    "sku": "109885",
    "slug": "olliolli-world-pc-steam-cd-key",
    "title": "OlliOlli World",
-   "usd": 1.0
+   "usd": 1.01
   },
   "238634": {
-   "checked": "2026-12-14",
+   "checked": "2026-12-17",
    "name": "Ready Or Not PC Steam CD Key",
    "region": "global",
    "sku": "106418",
    "slug": "ready-or-not-pc-steam-cd-key",
    "title": "Ready or Not",
-   "usd": 16.08
+   "usd": 15.9
   },
   "239594": {
    "checked": "2026-12-17",
@@ -5139,15 +5184,6 @@
    "title": "LEGO Star Wars: The Skywalker Saga",
    "usd": 5.8
   },
-  "239973": {
-   "checked": "2026-12-15",
-   "name": "Two Point Campus PC Steam CD Key",
-   "region": "global",
-   "sku": "119981",
-   "slug": "two-point-campus-pc-steam-cd-key",
-   "title": "Two Point Campus",
-   "usd": 3.01
-  },
   "240544": {
    "checked": "2026-12-16",
    "name": "PowerSlave Exhumed Steam CD Key",
@@ -5158,13 +5194,13 @@
    "usd": 1.62
   },
   "241456": {
-   "checked": "2026-12-15",
+   "checked": "2026-12-17",
    "name": "Death Stranding Director's Cut PC Steam CD Key",
    "region": "global",
    "sku": "114494",
    "slug": "death-stranding-director-s-cut-pc-steam-cd-key",
    "title": "DEATH STRANDING Directors Cut",
-   "usd": 8.72
+   "usd": 8.51
   },
   "241733": {
    "checked": "2026-12-16",
@@ -5221,13 +5257,13 @@
    "usd": 0.64
   },
   "242699": {
-   "checked": "2026-12-15",
+   "checked": "2026-12-17",
    "name": "FixFox Steam CD Key",
    "region": "global",
    "sku": "115416",
    "slug": "fixfox-steam-cd-key",
    "title": "FixFox",
-   "usd": 1.8
+   "usd": 1.72
   },
   "242944": {
    "checked": "2026-12-16",
@@ -5248,22 +5284,22 @@
    "usd": 0.28
   },
   "244127": {
-   "checked": "2026-12-14",
+   "checked": "2026-12-17",
    "name": "Skabma - Snowfall PC Steam CD Key",
    "region": "global",
    "sku": "116749",
    "slug": "skabma-snowfall-pc-steam-cd-key",
    "title": "Skabma - Snowfall",
-   "usd": 1.39
+   "usd": 1.33
   },
   "244891": {
-   "checked": "2026-12-15",
+   "checked": "2026-12-17",
    "name": "The Gunk Steam CD Key",
    "region": "global",
    "sku": "117461",
    "slug": "the-gunk-steam-cd-key",
    "title": "The Gunk",
-   "usd": 1.15
+   "usd": 1.14
   },
   "245251": {
    "checked": "2026-12-16",
@@ -5311,13 +5347,13 @@
    "usd": 0.91
   },
   "246642": {
-   "checked": "2026-12-15",
+   "checked": "2026-12-17",
    "name": "V Rising PC Steam CD Key",
    "region": "global",
    "sku": "119070",
    "slug": "v-rising-steam-cd-key",
    "title": "V Rising",
-   "usd": 4.8
+   "usd": 4.39
   },
   "246748": {
    "checked": "2026-12-16",
@@ -5338,13 +5374,13 @@
    "usd": 2.03
   },
   "246941": {
-   "checked": "2026-12-15",
+   "checked": "2026-12-17",
    "name": "Floppy Knights PC Steam CD Key",
    "region": "global",
    "sku": "119378",
    "slug": "floppy-knights-pc-steam-cd-key",
    "title": "Floppy Knights",
-   "usd": 0.53
+   "usd": 0.52
   },
   "247103": {
    "checked": "2026-12-17",
@@ -5356,13 +5392,13 @@
    "usd": 3.32
   },
   "247173": {
-   "checked": "2026-12-14",
+   "checked": "2026-12-17",
    "name": "Stray PC Steam CD Key",
    "region": "global",
    "sku": "124474",
    "slug": "stray-pc-steam-cd-key",
    "title": "Stray",
-   "usd": 12.1
+   "usd": 12.54
   },
   "247354": {
    "checked": "2026-12-16",
@@ -5372,6 +5408,15 @@
    "slug": "warhammer-40-000-darktide-pc-steam-cd-key",
    "title": "Warhammer 40,000: Darktide",
    "usd": 7.79
+  },
+  "247373": {
+   "checked": "2026-12-17",
+   "name": "Endling: Extinction is Forever PC Steam CD Key",
+   "region": "global",
+   "sku": "124473",
+   "slug": "endling-extinction-is-forever-pc-steam-cd-key",
+   "title": "Endling - Extinction is Forever",
+   "usd": 3.23
   },
   "247374": {
    "checked": "2026-12-17",
@@ -5410,13 +5455,13 @@
    "usd": 0.89
   },
   "248711": {
-   "checked": "2026-12-14",
+   "checked": "2026-12-17",
    "name": "Marvel's Spider-Man Remastered PC Steam CD Key",
    "region": "global",
    "sku": "125949",
    "slug": "marvel-s-spider-man-remastered-pc-steam-cd-key",
    "title": "Marvels Spider-Man Remastered",
-   "usd": 20.41
+   "usd": 20.19
   },
   "248819": {
    "checked": "2026-12-16",
@@ -5482,13 +5527,13 @@
    "usd": 6.01
   },
   "250255": {
-   "checked": "2026-12-15",
+   "checked": "2026-12-17",
    "name": "BLACKTAIL PC Steam CD Key",
    "region": "global",
    "sku": "140863",
    "slug": "blacktail-pc-steam-cd-key",
    "title": "BLACKTAIL",
-   "usd": 1.66
+   "usd": 1.7
   },
   "250709": {
    "checked": "2026-12-16",
@@ -5509,7 +5554,7 @@
    "usd": 1.0
   },
   "251021": {
-   "checked": "2026-12-14",
+   "checked": "2026-12-17",
    "name": "Foretales Steam CD Key",
    "region": "global",
    "sku": "130661",
@@ -5571,23 +5616,14 @@
    "title": "Batora: Lost Haven",
    "usd": 1.26
   },
-  "252306": {
-   "checked": "2026-12-15",
-   "name": "Persona 5 Royal PC Steam CD Key",
-   "region": "global",
-   "sku": "135454",
-   "slug": "persona-5-royal-pc-steam-cd-key",
-   "title": "Persona 5 Royal",
-   "usd": 13.04
-  },
   "252614": {
-   "checked": "2026-12-14",
+   "checked": "2026-12-17",
    "name": "Dave the Diver PC Steam CD Key",
    "region": "global",
    "sku": "136541",
    "slug": "dave-the-diver-pc-steam-cd-key",
    "title": "DAVE THE DIVER",
-   "usd": 7.55
+   "usd": 7.46
   },
   "252640": {
    "checked": "2026-12-16",
@@ -5617,16 +5653,16 @@
    "usd": 0.68
   },
   "253": {
-   "checked": "2026-12-15",
+   "checked": "2026-12-17",
    "name": "The Longest Journey Steam CD Key",
    "region": "global",
    "sku": "7188",
    "slug": "the-longest-journey-steam-cd-key",
    "title": "The Longest Journey",
-   "usd": 3.1
+   "usd": 2.83
   },
   "253210": {
-   "checked": "2026-12-15",
+   "checked": "2026-12-17",
    "name": "This Way Madness Lies Steam CD Key",
    "region": "global",
    "sku": "137949",
@@ -5653,13 +5689,13 @@
    "usd": 1.7
   },
   "253729": {
-   "checked": "2026-12-14",
+   "checked": "2026-12-17",
    "name": "Jagged Alliance 3 PC Steam CD Key",
    "region": "global",
    "sku": "169801",
    "slug": "jagged-alliance-3-pc-steam-cd-key",
    "title": "Jagged Alliance 3",
-   "usd": 3.63
+   "usd": 3.45
   },
   "254380": {
    "checked": "2026-12-17",
@@ -5725,13 +5761,13 @@
    "usd": 0.67
   },
   "258191": {
-   "checked": "2026-12-15",
+   "checked": "2026-12-17",
    "name": "Figment 2: Creed Valley PC Steam CD Key",
    "region": "global",
    "sku": "149486",
    "slug": "figment-2-creed-valley-pc-steam-cd-key",
    "title": "Figment 2: Creed Valley",
-   "usd": 0.53
+   "usd": 0.48
   },
   "258222": {
    "checked": "2026-12-16",
@@ -5752,13 +5788,13 @@
    "usd": 5.48
   },
   "258378": {
-   "checked": "2026-12-14",
+   "checked": "2026-12-17",
    "name": "Vernal Edge PC Steam CD Key",
    "region": "global",
    "sku": "152773",
    "slug": "vernal-edge-pc-steam-cd-key",
    "title": "Vernal Edge",
-   "usd": 1.75
+   "usd": 1.72
   },
   "258588": {
    "checked": "2026-12-16",
@@ -5788,13 +5824,13 @@
    "usd": 1.68
   },
   "259543": {
-   "checked": "2026-12-14",
+   "checked": "2026-12-17",
    "name": "Immortals of Aveum Steam CD Key",
    "region": "global",
    "sku": "179895",
    "slug": "immortals-of-aveum-steam-cd-key",
    "title": "Immortals of Aveum",
-   "usd": 25.88
+   "usd": 25.6
   },
   "259570": {
    "checked": "2026-12-16",
@@ -5860,13 +5896,13 @@
    "usd": 0.98
   },
   "259837": {
-   "checked": "2026-12-14",
+   "checked": "2026-12-17",
    "name": "Dead Island 2 PC Steam CD Key",
    "region": "global",
    "sku": "225548",
    "slug": "dead-island-2-steam-cd-key",
    "title": "Dead Island 2",
-   "usd": 4.83
+   "usd": 4.79
   },
   "259924": {
    "checked": "2026-12-16",
@@ -5914,13 +5950,13 @@
    "usd": 7.87
   },
   "261031": {
-   "checked": "2026-12-15",
+   "checked": "2026-12-17",
    "name": "Planet of Lana PC Steam CD Key",
    "region": "global",
    "sku": "163300",
    "slug": "planet-of-lana-pc-steam-cd-key",
    "title": "Planet of Lana",
-   "usd": 0.88
+   "usd": 0.83
   },
   "261055": {
    "checked": "2026-12-16",
@@ -5930,15 +5966,6 @@
    "slug": "bread-fred-pc-steam-cd-key",
    "title": "Bread and Fred",
    "usd": 2.36
-  },
-  "263850": {
-   "checked": "2026-12-17",
-   "name": "Starfield PC Steam CD Key",
-   "region": "global",
-   "sku": "181222",
-   "slug": "starfield-pc-steam-cd-key",
-   "title": "Starfield",
-   "usd": 32.67
   },
   "263925": {
    "checked": "2026-12-16",
@@ -5950,13 +5977,13 @@
    "usd": 2.53
   },
   "264052": {
-   "checked": "2026-12-14",
+   "checked": "2026-12-17",
    "name": "Nocturnal PC Steam CD Key",
    "region": "global",
    "sku": "166658",
    "slug": "nocturnal-pc-steam-cd-key",
    "title": "Nocturnal",
-   "usd": 1.93
+   "usd": 1.9
   },
   "264074": {
    "checked": "2026-12-16",
@@ -5968,13 +5995,13 @@
    "usd": 2.03
   },
   "264210": {
-   "checked": "2026-12-14",
+   "checked": "2026-12-17",
    "name": "Remnant II PC Steam CD Key",
    "region": "global",
    "sku": "169818",
    "slug": "remnant-ii-pc-steam-cd-key",
    "title": "Remnant II",
-   "usd": 4.28
+   "usd": 3.97
   },
   "264421": {
    "checked": "2026-12-17",
@@ -6004,13 +6031,13 @@
    "usd": 3.38
   },
   "265818": {
-   "checked": "2026-12-15",
+   "checked": "2026-12-17",
    "name": "RoboCop: Rogue City PC Steam CD Key",
    "region": "global",
    "sku": "155687",
    "slug": "robocop-rogue-city-pc-steam-cd-key",
    "title": "RoboCop: Rogue City",
-   "usd": 1.92
+   "usd": 2.0
   },
   "265819": {
    "checked": "2026-12-16",
@@ -6031,22 +6058,22 @@
    "usd": 0.77
   },
   "266410": {
-   "checked": "2026-12-14",
+   "checked": "2026-12-17",
    "name": "Prince of Persia The Lost Crown PC Steam CD Key",
    "region": "global",
    "sku": "271331",
    "slug": "prince-of-persia-the-lost-crown-pc-steam-cd-key",
    "title": "Prince of Persia The Lost Crown",
-   "usd": 4.08
+   "usd": 4.16
   },
   "267370": {
-   "checked": "2026-12-14",
+   "checked": "2026-12-17",
    "name": "Gravity Circuit PC Steam CD Key",
    "region": "global",
    "sku": "172632",
    "slug": "gravity-circuit-pc-steam-cd-key",
    "title": "Gravity Circuit",
-   "usd": 0.52
+   "usd": 0.48
   },
   "267824": {
    "checked": "2026-12-17",
@@ -6174,24 +6201,6 @@
    "title": "Psychonauts",
    "usd": 1.71
   },
-  "273488": {
-   "checked": "2026-12-15",
-   "name": "Like a Dragon: Infinite Wealth Steam CD Key",
-   "region": "global",
-   "sku": "211667",
-   "slug": "like-a-dragon-infinite-wealth-steam-cd-key",
-   "title": "Like a Dragon Infinite Wealth",
-   "usd": 4.92
-  },
-  "274143": {
-   "checked": "2026-12-15",
-   "name": "The Talos Principle 2 PC Steam CD Key",
-   "region": "global",
-   "sku": "195502",
-   "slug": "the-talos-principle-2-pc-steam-cd-key",
-   "title": "The Talos Principle 2",
-   "usd": 10.96
-  },
   "274441": {
    "checked": "2026-12-16",
    "name": "Savant - Ascent REMIX Steam CD Key",
@@ -6211,13 +6220,13 @@
    "usd": 2.13
   },
   "276883": {
-   "checked": "2026-12-14",
+   "checked": "2026-12-17",
    "name": "ARK: Survival Ascended Steam CD Key",
    "region": "global",
    "sku": "193795",
    "slug": "ark-survival-ascended-steam-cd-key",
    "title": "ARK: Survival Ascended",
-   "usd": 33.74
+   "usd": 33.38
   },
   "278153": {
    "checked": "2026-12-16",
@@ -6265,13 +6274,13 @@
    "usd": 6.87
   },
   "279229": {
-   "checked": "2026-12-14",
+   "checked": "2026-12-17",
    "name": "SteamWorld Build PC Steam CD Key",
    "region": "global",
    "sku": "201394",
    "slug": "steamworld-build-pc-steam-cd-key",
    "title": "SteamWorld Build",
-   "usd": 0.52
+   "usd": 0.65
   },
   "279309": {
    "checked": "2026-12-16",
@@ -6283,13 +6292,13 @@
    "usd": 3.01
   },
   "279403": {
-   "checked": "2026-12-14",
+   "checked": "2026-12-17",
    "name": "Born of Bread PC Steam CD Key",
    "region": "global",
    "sku": "203152",
    "slug": "born-of-bread-pc-steam-cd-key",
    "title": "Born of Bread",
-   "usd": 2.62
+   "usd": 2.59
   },
   "280237": {
    "checked": "2026-12-16",
@@ -6301,13 +6310,13 @@
    "usd": 3.48
   },
   "281345": {
-   "checked": "2026-12-14",
+   "checked": "2026-12-17",
    "name": "Balatro PC Steam CD Key",
    "region": "global",
    "sku": "216949",
    "slug": "balatro-pc-steam-cd-key",
    "title": "Balatro",
-   "usd": 9.99
+   "usd": 10.13
   },
   "281411": {
    "checked": "2026-12-17",
@@ -6355,13 +6364,13 @@
    "usd": 1.77
   },
   "284493": {
-   "checked": "2026-12-14",
+   "checked": "2026-12-17",
    "name": "Saviorless Steam CD Key",
    "region": "global",
    "sku": "226966",
    "slug": "saviorless-steam-cd-key",
    "title": "Saviorless",
-   "usd": 1.67
+   "usd": 1.66
   },
   "284560": {
    "checked": "2026-12-16",
@@ -6399,15 +6408,6 @@
    "title": "Gray Zone Warfare",
    "usd": 20.43
   },
-  "285864": {
-   "checked": "2026-12-15",
-   "name": "Still Wakes the Deep PC Steam CD Key",
-   "region": "global",
-   "sku": "247894",
-   "slug": "still-wakes-the-deep-pc-steam-cd-key",
-   "title": "Still Wakes the Deep",
-   "usd": 5.82
-  },
   "286170": {
    "checked": "2026-12-17",
    "name": "F1 Manager 2024 PC Steam CD Key",
@@ -6418,13 +6418,13 @@
    "usd": 7.98
   },
   "286209": {
-   "checked": "2026-12-15",
+   "checked": "2026-12-17",
    "name": "Read Only Memories: NEURODIVER PC Steam CD Key",
    "region": "global",
    "sku": "236969",
    "slug": "read-only-memories-neurodiver-pc-steam-cd-key",
    "title": "Read Only Memories: NEURODIVER",
-   "usd": 1.65
+   "usd": 1.63
   },
   "286423": {
    "checked": "2026-12-16",
@@ -6490,7 +6490,7 @@
    "usd": 16.67
   },
   "289202": {
-   "checked": "2026-12-15",
+   "checked": "2026-12-17",
    "name": "Galactic Glitch PC Steam CD Key",
    "region": "global",
    "sku": "257207",
@@ -6562,13 +6562,13 @@
    "usd": 19.4
   },
   "291258": {
-   "checked": "2026-12-15",
+   "checked": "2026-12-17",
    "name": "Amber Isle PC Steam CD Key",
    "region": "global",
    "sku": "272495",
    "slug": "amber-isle-pc-steam-cd-key",
    "title": "Amber Isle",
-   "usd": 1.2
+   "usd": 1.19
   },
   "291975": {
    "checked": "2026-12-17",
@@ -6607,22 +6607,22 @@
    "usd": 6.25
   },
   "294704": {
-   "checked": "2026-12-14",
+   "checked": "2026-12-17",
    "name": "Mindcop PC Steam CD Key",
    "region": "global",
    "sku": "291800",
    "slug": "mindcop-pc-steam-cd-key",
    "title": "Mindcop",
-   "usd": 1.32
+   "usd": 1.31
   },
   "297214": {
-   "checked": "2026-12-14",
+   "checked": "2026-12-17",
    "name": "Clair Obscur: Expedition 33 PC Steam CD Key",
    "region": "global",
    "sku": "329133",
    "slug": "clair-obscur-expedition-33-pc-steam-cd-key",
    "title": "Clair Obscur: Expedition 33",
-   "usd": 25.89
+   "usd": 25.71
   },
   "297257": {
    "checked": "2026-12-16",
@@ -6688,13 +6688,13 @@
    "usd": 1.17
   },
   "305770": {
-   "checked": "2026-12-14",
+   "checked": "2026-12-17",
    "name": "Marathon PC Steam CD Key",
    "region": "global",
    "sku": "1098991",
    "slug": "marathon-pc-steam-cd-key",
    "title": "Marathon",
-   "usd": 17.82
+   "usd": 17.58
   },
   "305806": {
    "checked": "2026-12-15",
@@ -6741,15 +6741,6 @@
    "title": "The Knightling",
    "usd": 28.9
   },
-  "307846": {
-   "checked": "2026-12-15",
-   "name": "Metal Eden PC Steam CD Key",
-   "region": "global",
-   "sku": "327080",
-   "slug": "metal-eden-pc-steam-cd-key",
-   "title": "METAL EDEN",
-   "usd": null
-  },
   "307927": {
    "checked": "2026-12-17",
    "name": "Hollow Knight: Silksong PC Steam CD Key",
@@ -6769,22 +6760,22 @@
    "usd": 8.0
   },
   "308654": {
-   "checked": "2026-12-14",
+   "checked": "2026-12-17",
    "name": "ARC Raiders PC Steam CD Key",
    "region": "global",
    "sku": "391296",
    "slug": "arc-raiders-pc-steam-cd-key",
    "title": "ARC Raiders",
-   "usd": 33.49
+   "usd": 32.92
   },
   "310666": {
-   "checked": "2026-12-15",
+   "checked": "2026-12-17",
    "name": "The Crazy Hyper-Dungeon Chronicles PC Steam CD Key",
    "region": "global",
    "sku": "400540",
    "slug": "the-crazy-hyper-dungeon-chronicles-pc-steam-cd-key",
    "title": "The Crazy Hyper-Dungeon Chronicles",
-   "usd": 3.87
+   "usd": 3.74
   },
   "311654": {
    "checked": "2026-12-16",
@@ -6841,7 +6832,7 @@
    "usd": 0.55
   },
   "315520": {
-   "checked": "2026-12-15",
+   "checked": "2026-12-17",
    "name": "Don't Stop, Girlypop! PC Steam CD Key",
    "region": "global",
    "sku": "439802",
@@ -6859,22 +6850,22 @@
    "usd": 10.79
   },
   "316362": {
-   "checked": "2026-12-14",
+   "checked": "2026-12-17",
    "name": "Dead in Antares PC Steam CD Key",
    "region": "global",
    "sku": "450195",
    "slug": "dead-in-antares-pc-steam-cd-key",
    "title": "Dead in Antares",
-   "usd": 7.71
+   "usd": 8.01
   },
   "317813": {
-   "checked": "2026-12-15",
+   "checked": "2026-12-17",
    "name": "Gangsters Way PC Steam CD Key",
    "region": "global",
    "sku": "1229990",
    "slug": "gangsters-way-pc-steam-cd-key",
    "title": "Gangsters way",
-   "usd": 2.02
+   "usd": 1.86
   },
   "318721": {
    "checked": "2026-12-16",
@@ -6886,40 +6877,40 @@
    "usd": 2.44
   },
   "321190": {
-   "checked": "2026-12-14",
+   "checked": "2026-12-17",
    "name": "The Last Gas Station PC Steam CD Key",
    "region": "global",
    "sku": "507483",
    "slug": "the-last-gas-station-pc-steam-cd-key",
    "title": "The Last Gas Station",
-   "usd": 1.33
+   "usd": 1.43
   },
   "327581": {
-   "checked": "2026-12-14",
+   "checked": "2026-12-17",
    "name": "EA Sports FC 27 PC Steam CD Key",
    "region": "global",
    "sku": "609585",
    "slug": "ea-sports-fc-27-pc-steam-cd-key",
    "title": "EA SPORTS FC 27",
-   "usd": 65.28
+   "usd": 64.58
   },
   "328808": {
-   "checked": "2026-12-14",
+   "checked": "2026-12-17",
    "name": "WARDOGS PC Steam CD Key",
    "region": "global",
    "sku": "659614",
    "slug": "wardogs-pc-steam-cd-key",
    "title": "WARDOGS",
-   "usd": 31.8
+   "usd": 31.33
   },
   "328839": {
-   "checked": "2026-12-14",
+   "checked": "2026-12-17",
    "name": "Phantom Blade Zero PC Steam CD Key",
    "region": "global",
    "sku": "556989",
    "slug": "phantom-blade-zero-pc-steam-cd-key",
    "title": "Phantom Blade Zero",
-   "usd": 52.88
+   "usd": 59.99
   },
   "330972": {
    "checked": "2026-12-16",
@@ -7003,7 +6994,7 @@
    "usd": 0.98
   },
   "36": {
-   "checked": "2026-12-14",
+   "checked": "2026-12-17",
    "name": "Portal 2 PC Steam CD Key",
    "region": "global",
    "sku": "1073",
@@ -7012,7 +7003,7 @@
    "usd": null
   },
   "362": {
-   "checked": "2026-12-15",
+   "checked": "2026-12-17",
    "name": "Lara Croft and the Guardian of Light Steam CD Key",
    "region": "global",
    "sku": "612",
@@ -7048,13 +7039,13 @@
    "usd": 6.65
   },
   "394": {
-   "checked": "2026-12-15",
+   "checked": "2026-12-17",
    "name": "Runaway: A Twist of Fate Steam CD Key",
    "region": "global",
    "sku": "4760",
    "slug": "runaway-a-twist-of-fate-steam-key",
    "title": "Runaway: A Twist of Fate",
-   "usd": 1.04
+   "usd": 1.03
   },
   "3957": {
    "checked": "2026-12-17",
@@ -7102,13 +7093,13 @@
    "usd": 4.43
   },
   "43": {
-   "checked": "2026-12-14",
+   "checked": "2026-12-17",
    "name": "Left 4 Dead 2 PC Steam CD Key",
    "region": "global",
    "sku": "3318",
    "slug": "left-4-dead-2-pc-steam-cd-key",
    "title": "Left 4 Dead 2",
-   "usd": 427.1
+   "usd": 422.52
   },
   "437": {
    "checked": "2026-12-16",
@@ -7201,22 +7192,22 @@
    "usd": 0.5
   },
   "5572": {
-   "checked": "2026-12-15",
+   "checked": "2026-12-17",
    "name": "The Witcher 2: Assassins of Kings Enhanced Edition Steam CD Key",
    "region": "global",
    "sku": "133",
    "slug": "the-witcher-2-assassins-of-kings-enhanced-edition-steam-key",
    "title": "The Witcher 2: Assassins of Kings Enhanced Edition",
-   "usd": 10.94
+   "usd": 10.34
   },
   "56": {
-   "checked": "2026-12-15",
+   "checked": "2026-12-17",
    "name": "Orcs Must Die! PC Steam CD Key",
    "region": "global",
    "sku": "5319",
    "slug": "orcs-must-die-pc-steam-cd-key",
    "title": "Orcs Must Die!",
-   "usd": 1.07
+   "usd": 1.06
   },
   "562": {
    "checked": "2026-12-16",
@@ -7264,13 +7255,13 @@
    "usd": 2.26
   },
   "5992": {
-   "checked": "2026-12-15",
+   "checked": "2026-12-17",
    "name": "Risen 2: Dark Waters PC Steam CD Key",
    "region": "global",
    "sku": "3660",
    "slug": "risen-2-dark-waters-pc-steam-cd-key",
    "title": "Risen 2: Dark Waters",
-   "usd": 1.06
+   "usd": 1.05
   },
   "612": {
    "checked": "2026-12-16",
@@ -7327,13 +7318,13 @@
    "usd": 0.37
   },
   "726": {
-   "checked": "2026-12-15",
+   "checked": "2026-12-17",
    "name": "Nexus: The Jupiter Incident PC Steam CD Key",
    "region": "global",
    "sku": "2738",
    "slug": "nexus-the-jupiter-incident-pc-steam-cd-key",
    "title": "Nexus - The Jupiter Incident",
-   "usd": 0.81
+   "usd": 0.8
   },
   "754": {
    "checked": "2026-12-16",
@@ -7354,13 +7345,13 @@
    "usd": 1.26
   },
   "80": {
-   "checked": "2026-12-14",
+   "checked": "2026-12-17",
    "name": "Fallout: New Vegas PC Steam CD Key",
    "region": "global",
    "sku": "350",
    "slug": "fallout-new-vegas-pc-steam-cd-key",
    "title": "Fallout: New Vegas",
-   "usd": 2.54
+   "usd": 2.45
   },
   "800": {
    "checked": "2026-12-16",
@@ -7372,7 +7363,7 @@
    "usd": 0.88
   },
   "803": {
-   "checked": "2026-12-15",
+   "checked": "2026-12-17",
    "name": "Lead and Gold: Gangs of the Wild West Steam CD Key",
    "region": "global",
    "sku": "272",
@@ -7570,7 +7561,7 @@
    "usd": 1.17
   },
   "89863": {
-   "checked": "2026-12-14",
+   "checked": "2026-12-17",
    "name": "Of Orcs And Men PC Steam CD Key",
    "region": "global",
    "sku": "12525",
@@ -7606,13 +7597,13 @@
    "usd": 1.41
   },
   "91": {
-   "checked": "2026-12-14",
+   "checked": "2026-12-17",
    "name": "Star Wars: Knights of the Old Republic Steam CD Key",
    "region": "global",
    "sku": "6508",
    "slug": "star-wars-knights-of-the-old-republic-steam-cd-key",
    "title": "Star Wars: Knights of the Old Republic",
-   "usd": 4.03
+   "usd": 4.38
   },
   "91616": {
    "checked": "2026-12-16",
@@ -7624,13 +7615,13 @@
    "usd": 1.26
   },
   "93389": {
-   "checked": "2026-12-14",
+   "checked": "2026-12-17",
    "name": "Euro Truck Simulator 2 PC Steam CD Key",
    "region": "global",
    "sku": "329",
    "slug": "euro-truck-simulator-2-pc-steam-cd-key",
    "title": "Euro Truck Simulator 2",
-   "usd": 9.96
+   "usd": 9.79
   },
   "93451": {
    "checked": "2026-12-17",
@@ -7651,13 +7642,13 @@
    "usd": 0.8
   },
   "93486": {
-   "checked": "2026-12-15",
+   "checked": "2026-12-17",
    "name": "Giana Sisters: Twisted Dreams PC Steam CD Key",
    "region": "global",
    "sku": "1976",
    "slug": "giana-sisters-twisted-dreams-pc-steam-cd-key",
    "title": "Giana Sisters: Twisted Dreams",
-   "usd": 1.12
+   "usd": 1.08
   },
   "93503": {
    "checked": "2026-12-16",
@@ -7678,13 +7669,13 @@
    "usd": 0.64
   },
   "93749": {
-   "checked": "2026-12-15",
+   "checked": "2026-12-17",
    "name": "Fly'N Steam CD Key",
    "region": "global",
    "sku": "7401",
    "slug": "fly-n-steam-key",
    "title": "Fly'N",
-   "usd": 0.81
+   "usd": 0.8
   },
   "93786": {
    "checked": "2026-12-16",
@@ -7696,13 +7687,13 @@
    "usd": 1.12
   },
   "93796": {
-   "checked": "2026-12-15",
+   "checked": "2026-12-17",
    "name": "Little Inferno PC Steam CD Key",
    "region": "global",
    "sku": "1385",
    "slug": "little-inferno-pc-steam-cd-key",
    "title": "Little Inferno",
-   "usd": 5.74
+   "usd": 5.64
   },
   "93909": {
    "checked": "2026-12-16",
@@ -7730,6 +7721,15 @@
    "slug": "a-new-beginning-final-cut-steam-key",
    "title": "A New Beginning - Final Cut",
    "usd": 0.44
+  },
+  "96246": {
+   "checked": "2026-12-17",
+   "name": "Prison Architect Steam CD Key",
+   "region": "global",
+   "sku": "7749",
+   "slug": "prison-architect-steam-key",
+   "title": "Prison Architect",
+   "usd": 2.64
   },
   "96278": {
    "checked": "2026-12-15",
@@ -7777,13 +7777,13 @@
    "usd": 1.05
   },
   "97193": {
-   "checked": "2026-12-15",
+   "checked": "2026-12-17",
    "name": "Insurgency PC Steam CD Key",
    "region": "global",
    "sku": "4442",
    "slug": "insurgency-pc-steam-cd-key",
    "title": "INSURGENCY",
-   "usd": 2.34
+   "usd": 2.31
   },
   "97298": {
    "checked": "2026-12-16",
@@ -7804,13 +7804,13 @@
    "usd": 2.31
   },
   "97671": {
-   "checked": "2026-12-14",
+   "checked": "2026-12-17",
    "name": "The Night of the Rabbit PC Steam CD Key",
    "region": "global",
    "sku": "7125",
    "slug": "the-night-of-the-rabbit-pc-steam-cd-key",
    "title": "The Night of the Rabbit",
-   "usd": 0.84
+   "usd": 0.83
   },
   "97710": {
    "checked": "2026-12-17",
@@ -7902,6 +7902,7 @@
   "153781": "2026-11-19",
   "153990": "2026-12-15",
   "156": "2026-11-25",
+  "157736": "2026-12-17",
   "167387": "2026-11-28",
   "167954": "2026-12-10",
   "1684": "2026-11-20",
@@ -7923,7 +7924,6 @@
   "202278": "2026-12-10",
   "202350": "2026-12-10",
   "204096": "2026-11-20",
-  "206149": "2026-11-20",
   "212315": "2026-12-08",
   "212387": "2026-11-21",
   "216305": "2026-11-26",
@@ -7976,6 +7976,7 @@
   "333912": "2026-12-02",
   "339": "2026-12-09",
   "341820": "2026-12-09",
+  "342670": "2026-12-17",
   "347": "2026-12-15",
   "365": "2026-11-19",
   "418": "2026-12-08",
@@ -7992,5 +7993,5 @@
   "96380": "2026-11-20",
   "98612": "2026-11-26"
  },
- "updated": "2026-12-17 06:40 UTC"
+ "updated": "2026-12-17 13:53 UTC"
 }
