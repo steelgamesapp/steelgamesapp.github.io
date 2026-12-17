@@ -1,5 +1,11 @@
 # Daily delta log (newest first, under 10 lines per entry, no secrets: repo is public)
 
+## 2026-12-17
+- Did: daily SEO guide, best PC sports game deals (Dec 17)
+- Changed: guides index, sitemap
+- Decided: none
+- Open: none
+
 ## 2026-12-16
 - Did: daily SEO guide, best PC deckbuilder deals (Dec 16)
 - Changed: guides index, sitemap
