@@ -1,5 +1,5 @@
 {
-"updated": "2026-12-17T00:02:03Z",
+"updated": "2026-12-17T12:58:10Z",
 "source": "Amazon Best Sellers: PC Games & Accessories",
 "items": [
 {
@@ -76,21 +76,21 @@
 },
 {
 "rank": 12,
-"asin": "B0C1GTXY5S",
-"name": "IMYB A36 Gaming Headset with Mic Stereo Headphones for Pc PS5, Xbox | RGB Wired Over-Ear Noise Cancelling for Xbox Series X/S",
-"short": "IMYB A36 Gaming Headset with Mic Stereo Headphones for Pc",
-"img": "https://images-na.ssl-images-amazon.com/images/I/61n3DWmBUTL._AC_SL400_.jpg",
-"url": "https://www.amazon.com/dp/B0C1GTXY5S?tag=steelgames-20",
-"kind": "headset"
-},
-{
-"rank": 13,
 "asin": "B0CSY8PD63",
 "name": "BOBOVR S3 Pro Battery Strap Accessories,Head Air Cooling System and 10000mah Hot-swappable Battery Pack,Compatible with Meta",
 "short": "BOBOVR S3 Pro Battery Strap Accessories,Head Air Cooling",
 "img": "https://images-na.ssl-images-amazon.com/images/I/71WIeOVkQyL._AC_SL400_.jpg",
 "url": "https://www.amazon.com/dp/B0CSY8PD63?tag=steelgames-20",
 "kind": "gear"
+},
+{
+"rank": 13,
+"asin": "B0C1GTXY5S",
+"name": "IMYB A36 Gaming Headset with Mic Stereo Headphones for Pc PS5, Xbox | RGB Wired Over-Ear Noise Cancelling for Xbox Series X/S",
+"short": "IMYB A36 Gaming Headset with Mic Stereo Headphones for Pc",
+"img": "https://images-na.ssl-images-amazon.com/images/I/61n3DWmBUTL._AC_SL400_.jpg",
+"url": "https://www.amazon.com/dp/B0C1GTXY5S?tag=steelgames-20",
+"kind": "headset"
 },
 {
 "rank": 14,
@@ -139,15 +139,6 @@
 },
 {
 "rank": 19,
-"asin": "B0CJ2PWSWP",
-"name": "AMZDM Controller Grip for Meta Quest 3S Oculus Quest 3 VR Accessories Grips Cover for VR Touch Controllers Straps Silicone Co",
-"short": "AMZDM Controller Grip for Meta Quest 3S Oculus Quest 3 VR",
-"img": "https://images-na.ssl-images-amazon.com/images/I/61TwYKl3iwL._AC_SL400_.jpg",
-"url": "https://www.amazon.com/dp/B0CJ2PWSWP?tag=steelgames-20",
-"kind": "controller"
-},
-{
-"rank": 20,
 "asin": "B09C13PZX7",
 "name": "Razer Basilisk V3 Customizable RGB Wired Ergonomic Gaming Mouse, Black | Fastest Gaming Mouse Switch, Chroma RGB Lighting, 26",
 "short": "Razer Basilisk V3 Customizable RGB Wired Ergonomic Gaming",
@@ -156,22 +147,31 @@
 "kind": "mouse"
 },
 {
-"rank": 21,
-"asin": "B07NSSPV9S",
-"name": "Logitech G703 LIGHTSPEED Wireless Gaming Mouse, Hero 25K Sensor - Black | Lightweight gaming mouse, PowerPlay compatible, Lig",
-"short": "Logitech G703 LIGHTSPEED Wireless Gaming Mouse",
-"img": "https://images-na.ssl-images-amazon.com/images/I/61-jAartdjL._AC_SL400_.jpg",
-"url": "https://www.amazon.com/dp/B07NSSPV9S?tag=steelgames-20",
-"kind": "mouse"
+"rank": 20,
+"asin": "B0CJ2PWSWP",
+"name": "AMZDM Controller Grip for Meta Quest 3S Oculus Quest 3 VR Accessories Grips Cover for VR Touch Controllers Straps Silicone Co",
+"short": "AMZDM Controller Grip for Meta Quest 3S Oculus Quest 3 VR",
+"img": "https://images-na.ssl-images-amazon.com/images/I/61TwYKl3iwL._AC_SL400_.jpg",
+"url": "https://www.amazon.com/dp/B0CJ2PWSWP?tag=steelgames-20",
+"kind": "controller"
 },
 {
-"rank": 22,
+"rank": 21,
 "asin": "B0F6NZWPTC",
 "name": "HyperX Cloud III S Wireless Gaming Headset | Multi-Platform Compatibility | Wireless Headphones | 2.4GHz + Bluetooth | 120-Ho",
 "short": "HyperX Cloud III S Wireless Gaming Headset",
 "img": "https://images-na.ssl-images-amazon.com/images/I/71mqaEv2KRL._AC_SL400_.jpg",
 "url": "https://www.amazon.com/dp/B0F6NZWPTC?tag=steelgames-20",
 "kind": "headset"
+},
+{
+"rank": 22,
+"asin": "B07NSSPV9S",
+"name": "Logitech G703 LIGHTSPEED Wireless Gaming Mouse, Hero 25K Sensor - Black | Lightweight gaming mouse, PowerPlay compatible, Lig",
+"short": "Logitech G703 LIGHTSPEED Wireless Gaming Mouse",
+"img": "https://images-na.ssl-images-amazon.com/images/I/61-jAartdjL._AC_SL400_.jpg",
+"url": "https://www.amazon.com/dp/B07NSSPV9S?tag=steelgames-20",
+"kind": "mouse"
 },
 {
 "rank": 23,
@@ -184,15 +184,6 @@
 },
 {
 "rank": 24,
-"asin": "B09738CV2G",
-"name": "Elgato Stream Deck MK.2 Studio Controller, 15 Macro Keys | Trigger actions in OBS, Twitch, YouTube and more, Visual feedback,",
-"short": "Elgato Stream Deck MK.2 Studio Controller",
-"img": "https://images-na.ssl-images-amazon.com/images/I/61gtdFnK+UL._AC_SL400_.jpg",
-"url": "https://www.amazon.com/dp/B09738CV2G?tag=steelgames-20",
-"kind": "controller"
-},
-{
-"rank": 25,
 "asin": "B0DR8V899R",
 "name": "8Bitdo Ultimate 2 Wireless Controller for PC, Apple, Steam & Android, Black | TMR Joysticks, Hall/Tactile Triggers, 8Speed 2.",
 "short": "8Bitdo Ultimate 2 Wireless Controller for PC",
@@ -201,22 +192,31 @@
 "kind": "controller"
 },
 {
-"rank": 26,
-"asin": "B07TVK8WJP",
-"name": "Gaming Keyboard and Mouse and Mouse pad and Gaming Headset, Wired LED RGB Backlight Bundle for PC Gamers and Xbox and PS4 Use",
-"short": "Gaming Keyboard and Mouse and Mouse pad and Gaming Headset",
-"img": "https://images-na.ssl-images-amazon.com/images/I/71S-pQNQyIL._AC_SL400_.jpg",
-"url": "https://www.amazon.com/dp/B07TVK8WJP?tag=steelgames-20",
-"kind": "pad"
+"rank": 25,
+"asin": "B09738CV2G",
+"name": "Elgato Stream Deck MK.2 Studio Controller, 15 Macro Keys | Trigger actions in OBS, Twitch, YouTube and more, Visual feedback,",
+"short": "Elgato Stream Deck MK.2 Studio Controller",
+"img": "https://images-na.ssl-images-amazon.com/images/I/61gtdFnK+UL._AC_SL400_.jpg",
+"url": "https://www.amazon.com/dp/B09738CV2G?tag=steelgames-20",
+"kind": "controller"
 },
 {
-"rank": 27,
+"rank": 26,
 "asin": "B092CRH1RX",
 "name": "Logitech G502 X Lightspeed Wireless Gaming Mouse for PC/MacOS - Black | Wireless mouse with optical switches, 13 buttons, <14",
 "short": "Logitech G502 X Lightspeed Wireless Gaming Mouse for",
 "img": "https://images-na.ssl-images-amazon.com/images/I/61eq3HKPzzL._AC_SL400_.jpg",
 "url": "https://www.amazon.com/dp/B092CRH1RX?tag=steelgames-20",
 "kind": "mouse"
+},
+{
+"rank": 27,
+"asin": "B07TVK8WJP",
+"name": "Gaming Keyboard and Mouse and Mouse pad and Gaming Headset, Wired LED RGB Backlight Bundle for PC Gamers and Xbox and PS4 Use",
+"short": "Gaming Keyboard and Mouse and Mouse pad and Gaming Headset",
+"img": "https://images-na.ssl-images-amazon.com/images/I/71S-pQNQyIL._AC_SL400_.jpg",
+"url": "https://www.amazon.com/dp/B07TVK8WJP?tag=steelgames-20",
+"kind": "pad"
 }
 ]
 }
