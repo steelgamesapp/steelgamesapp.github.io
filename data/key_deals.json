@@ -2,7 +2,7 @@
  "days": [
   {
    "date": "2026-12-17",
-   "updated": "2026-12-17 12:06 UTC",
+   "updated": "2026-12-17 17:24 UTC",
    "picks": [
     {
      "gameID": "152578",
@@ -13,7 +13,7 @@
      "normal": 59.99,
      "off": 92,
      "rating": 85,
-     "reviews": 108522,
+     "reviews": 108523,
      "steam": "289070",
      "thumb": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/289070/5462edd1f4d1dcdefd4be3592c74608dfa84ef9e/capsule_231x87.jpg?t=1797456354",
      "score": 10.0,
@@ -58,7 +58,7 @@
      "normal": 69.99,
      "off": 91,
      "rating": 79,
-     "reviews": 168564,
+     "reviews": 168587,
      "steam": "1150220",
      "thumb": "https://shared.fastly.steamstatic.com/store_item_assets/steam/subs/1150220/a0ced8851916c07adebcaff392330545e078fe1d/capsule_231x87.jpg?t=1738590604",
      "score": 10.0,
@@ -96,17 +96,17 @@
     },
     {
      "gameID": "219615",
-     "dealID": "X80x0vyi5g383MAq0hMHuh9QQ6KPzvODtlvX6XoePUc%3D",
+     "dealID": "3nwmTz2vKsMa1K9HDN1POYUQ5GdFqjhqvVh1K3D4qRM%3D",
      "title": "Control Ultimate Edition",
-     "store": "Green Man Gaming",
-     "sale": 4.0,
+     "store": "IndieGala",
+     "sale": 3.99,
      "normal": 39.99,
      "off": 90,
      "rating": 88,
-     "reviews": 27663,
+     "reviews": 27664,
      "steam": "870780",
      "thumb": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/870780/40054b94c2e8734ad9e76787534af5ba1b034a53/capsule_231x87.jpg?t=1781607969",
-     "score": 9.6,
+     "score": 9.7,
      "low": 3.41
     },
     {
@@ -148,7 +148,7 @@
      "normal": 39.99,
      "off": 91,
      "rating": 82,
-     "reviews": 8419,
+     "reviews": 8420,
      "steam": "2290180",
      "thumb": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/2290180/335ac1ea5a01498b9b5b41f131fbbe3708c54a3c/capsule_231x87_alt_assets_6.jpg?t=1796892686",
      "score": 9.5,
