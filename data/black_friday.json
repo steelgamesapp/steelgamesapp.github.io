@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-17T19:48:06Z",
+ "updated": "2026-12-18T00:42:10Z",
  "gear": [
   {
    "brand": "Satechi",
@@ -122,7 +122,7 @@
  "games": [
   {
    "name": "Borderlands 4 Deluxe Edition PC",
-   "price": 31.39,
+   "price": 30.99,
    "was": 99.99,
    "off": 69,
    "url": "https://go.loaded.com/c/8059330/1625317/18216?prodsku=BRDRLNDS4DEPC&u=https%3A%2F%2Fwww.loaded.com%2Fborderlands-4-deluxe-edition-pc-steam-ww%3F__currency%3Dusd&intsrc=APIG_12134",
@@ -130,7 +130,7 @@
   },
   {
    "name": "SILENT HILL 2 PC",
-   "price": 18.29,
+   "price": 18.09,
    "was": 78.59,
    "off": 77,
    "url": "https://go.loaded.com/c/8059330/1625317/18216?prodsku=SLHL2PC&u=https%3A%2F%2Fwww.loaded.com%2Fsilent-hill-2-pc-steam%3F__currency%3Dusd&intsrc=APIG_12134",
@@ -138,7 +138,7 @@
   },
   {
    "name": "Monster Hunter Wilds PC (North America)",
-   "price": 26.19,
+   "price": 25.79,
    "was": 78.59,
    "off": 67,
    "url": "https://go.loaded.com/c/8059330/1625317/18216?prodsku=MSTHWPC_NA&u=https%3A%2F%2Fwww.loaded.com%2Fmonster-hunter-wilds-pc-na-steam%3F__currency%3Dusd&intsrc=APIG_12134",
@@ -146,79 +146,71 @@
   },
   {
    "name": "Cyberpunk 2077: Ultimate Edition PC (GOG)",
-   "price": 27.49,
+   "price": 27.09,
    "was": 78.59,
-   "off": 65,
+   "off": 66,
    "url": "https://go.loaded.com/c/8059330/1625317/18216?prodsku=CPK77UEPC_GOG&u=https%3A%2F%2Fwww.loaded.com%2Fcyberpunk-2077-ultimate-edition-pc-gog%3F__currency%3Dusd&intsrc=APIG_12134",
    "img": "https://cdn.loaded.com/500x706/media/catalog/product/c/y/cyberpunk_gog.png"
   },
   {
    "name": "Borderlands 4 PC",
-   "price": 20.99,
+   "price": 20.59,
    "was": 69.99,
-   "off": 70,
+   "off": 71,
    "url": "https://go.loaded.com/c/8059330/1625317/18216?prodsku=BRDRLNDS4PC&u=https%3A%2F%2Fwww.loaded.com%2Fborderlands-4-pc-steam%3F__currency%3Dusd&intsrc=APIG_12134",
    "img": "https://cdn.loaded.com/500x706/media/catalog/product/b/o/borderlands_4_cdkeys_updated.png"
   },
   {
    "name": "Battlefield 6 PC (EA App)",
-   "price": 39.29,
+   "price": 38.69,
    "was": 69.99,
-   "off": 44,
+   "off": 45,
    "url": "https://go.loaded.com/c/8059330/1625317/18216?prodsku=BF6EAPC&u=https%3A%2F%2Fwww.loaded.com%2Fbattlefield-6-pc-eaapp%3F__currency%3Dusd&intsrc=APIG_12134",
    "img": "https://cdn.loaded.com/500x706/media/catalog/product/b/a/battlefield_6_pc_cdkeys_1.png"
   },
   {
-   "name": "Black Myth: Wukong Digital Deluxe Edition PC",
-   "price": 43.89,
-   "was": 69.99,
-   "off": 37,
-   "url": "https://go.loaded.com/c/8059330/1625317/18216?prodsku=BCKMWGDEPC&u=https%3A%2F%2Fwww.loaded.com%2Fblack-myth-wukong-digital-deluxe-edition-pc-steam%3F__currency%3Dusd&intsrc=APIG_12134",
-   "img": "https://cdn.loaded.com/500x706/media/catalog/product/b/l/black_myth_wukong_de.jpg"
-  },
-  {
    "name": "Hogwarts Legacy PC",
-   "price": 5.59,
+   "price": 5.49,
    "was": 65.49,
-   "off": 91,
+   "off": 92,
    "url": "https://go.loaded.com/c/8059330/1625317/18216?prodsku=HGWTLGYPC&u=https%3A%2F%2Fwww.loaded.com%2Fhogwarts-legacy-pc-steam%3F__currency%3Dusd&intsrc=APIG_12134",
    "img": "https://cdn.loaded.com/500x706/media/catalog/product/c/u/cupheaddeliciouslast-1640043161876_3_.jpg"
   },
   {
    "name": "Cyberpunk 2077 PC (GOG.com)",
-   "price": 37.99,
+   "price": 37.39,
    "was": 65.49,
-   "off": 42,
+   "off": 43,
    "url": "https://go.loaded.com/c/8059330/1625317/18216?prodsku=CYBPNK2077PC&u=https%3A%2F%2Fwww.loaded.com%2Fcyberpunk-2077-gog-pc%3F__currency%3Dusd&intsrc=APIG_12134",
    "img": "https://cdn.loaded.com/500x706/media/catalog/product/1/1/111-1119967_cyberpunk-2077-yellow-plain-background-wallpaper-cyberpunk-2077_4.jpg"
   },
   {
    "name": "Black Myth: Wukong PC",
-   "price": 39.29,
+   "price": 38.69,
    "was": 59.99,
-   "off": 35,
+   "off": 36,
    "url": "https://go.loaded.com/c/8059330/1625317/18216?prodsku=BCKMWGPC&u=https%3A%2F%2Fwww.loaded.com%2Fblack-myth-wukong-pc-steam%3F__currency%3Dusd&intsrc=APIG_12134",
    "img": "https://cdn.loaded.com/500x706/media/catalog/product/b/l/black-myth-wukong-steam.jpg"
   },
   {
    "name": "FINAL FANTASY XVI PC",
-   "price": 19.19,
+   "price": 18.99,
    "was": 58.89,
-   "off": 67,
+   "off": 68,
    "url": "https://go.loaded.com/c/8059330/1625317/18216?prodsku=FLFYXVIPC&u=https%3A%2F%2Fwww.loaded.com%2Ffinal-fantasy-xvi-pc-steam%3F__currency%3Dusd&intsrc=APIG_12134",
    "img": "https://cdn.loaded.com/500x706/media/catalog/product/f/i/final_fantasy_xvi_.png"
   },
   {
    "name": "SILENT HILL: Townfall PC",
-   "price": 35.39,
+   "price": 34.79,
    "was": 58.89,
-   "off": 40,
+   "off": 41,
    "url": "https://go.loaded.com/c/8059330/1625317/18216?prodsku=SHTFPC&u=https%3A%2F%2Fwww.loaded.com%2Fsilent-hill-townfall-pc-steam%3F__currency%3Dusd&intsrc=APIG_12134",
    "img": "https://cdn.loaded.com/500x706/media/catalog/product/s/i/silent_hill-_townfall_pc.png"
   },
   {
    "name": "Assassin's Creed Unity PC",
-   "price": 6.39,
+   "price": 6.29,
    "was": 52.39,
    "off": 88,
    "url": "https://go.loaded.com/c/8059330/1625317/18216?prodsku=3307215786178&u=https%3A%2F%2Fwww.loaded.com%2Fassassin-s-creed-unity-pc-cd-key-uplay%3F__currency%3Dusd&intsrc=APIG_12134",
@@ -234,7 +226,7 @@
   },
   {
    "name": "The Sims 4 - Snowy Escape PC",
-   "price": 11.09,
+   "price": 10.99,
    "was": 45.79,
    "off": 76,
    "url": "https://go.loaded.com/c/8059330/1625317/18216?prodsku=TS4SNWEPC&u=https%3A%2F%2Fwww.loaded.com%2Fthe-sims-4-snowy-escape-pc-origin%3F__currency%3Dusd&intsrc=APIG_12134",
@@ -242,15 +234,15 @@
   },
   {
    "name": "The Sims 4 - Eco Lifestyle PC",
-   "price": 11.79,
+   "price": 11.59,
    "was": 45.79,
-   "off": 74,
+   "off": 75,
    "url": "https://go.loaded.com/c/8059330/1625317/18216?prodsku=TS4ECOLSTPC&u=https%3A%2F%2Fwww.loaded.com%2Fthe-sims-4-eco-lifestyle-origin-pc%3F__currency%3Dusd&intsrc=APIG_12134",
    "img": "https://cdn.loaded.com/500x706/media/catalog/product/s/i/sims4els.jpg"
   },
   {
    "name": "The Sims 4 - Cottage Living PC",
-   "price": 12.39,
+   "price": 12.19,
    "was": 45.79,
    "off": 73,
    "url": "https://go.loaded.com/c/8059330/1625317/18216?prodsku=TS4CTLVPC&u=https%3A%2F%2Fwww.loaded.com%2Fthe-sims-4-cottage-living-pc-origin%3F__currency%3Dusd&intsrc=APIG_12134",
@@ -258,59 +250,67 @@
   },
   {
    "name": "The Sims 4 - Get Together PC",
-   "price": 11.09,
+   "price": 10.99,
    "was": 39.99,
-   "off": 72,
+   "off": 73,
    "url": "https://go.loaded.com/c/8059330/1625317/18216?prodsku=5035224112753&u=https%3A%2F%2Fwww.loaded.com%2Fthe-sims-4-get-together-pc-cd-key-origin%3F__currency%3Dusd&intsrc=APIG_12134",
    "img": "https://cdn.loaded.com/500x706/media/catalog/product/s/i/sims4gte.jpg"
   },
   {
    "name": "HELLDIVERS 2 PC",
-   "price": 23.59,
+   "price": 23.19,
    "was": 39.99,
-   "off": 41,
+   "off": 42,
    "url": "https://go.loaded.com/c/8059330/1625317/18216?prodsku=HLDV2PC&u=https%3A%2F%2Fwww.loaded.com%2Fhelldivers-2-pc-steam%3F__currency%3Dusd&intsrc=APIG_12134",
    "img": "https://cdn.loaded.com/500x706/media/catalog/product/h/e/helldivers_2_wings_of_ann.png"
   },
   {
+   "name": "ARC Raiders PC",
+   "price": 29.99,
+   "was": 39.99,
+   "off": 25,
+   "url": "https://go.loaded.com/c/8059330/1625317/18216?prodsku=ARCRDERSPC&u=https%3A%2F%2Fwww.loaded.com%2Farc-raiders-pc-steam%3F__currency%3Dusd&intsrc=APIG_12134",
+   "img": "https://cdn.loaded.com/500x706/media/catalog/product/u/n/untitled_design.png"
+  },
+  {
    "name": "Minecraft: Java & Bedrock Edition PC (WW)",
-   "price": 13.09,
+   "price": 12.89,
    "was": 32.69,
-   "off": 60,
+   "off": 61,
    "url": "https://go.loaded.com/c/8059330/1625317/18216?prodsku=MNCJBEPC_WW&u=https%3A%2F%2Fwww.loaded.com%2Fminecraft-java-bedrock-edition-pc-ww%3F__currency%3Dusd&intsrc=APIG_12134",
    "img": "https://cdn.loaded.com/500x706/media/catalog/product/n/e/new_project_88__2_1.jpg"
   },
   {
    "name": "Silent Hill Homecoming PC",
-   "price": 6.49,
+   "price": 6.39,
    "was": 23.59,
-   "off": 72,
+   "off": 73,
    "url": "https://go.loaded.com/c/8059330/1625317/18216?prodsku=SHHOCPC&u=https%3A%2F%2Fwww.loaded.com%2Fsilent-hill-homecoming-pc-steam-cd-key%3F__currency%3Dusd&intsrc=APIG_12134",
    "img": "https://cdn.loaded.com/500x706/media/catalog/product/s/i/silent_hill_homecoming_pc.jpg"
   },
   {
    "name": "DOOM PC",
-   "price": 3.69,
+   "price": 3.59,
    "was": 19.59,
-   "off": 81,
+   "off": 82,
    "url": "https://go.loaded.com/c/8059330/1625317/18216?prodsku=5050013388898&u=https%3A%2F%2Fwww.loaded.com%2Fdoom-pc-cd-key-steam%3F__currency%3Dusd&intsrc=APIG_12134",
    "img": "https://cdn.loaded.com/500x706/media/catalog/product/n/e/new_project_7__2.jpg"
   },
   {
    "name": "Assassin's Creed Revelations PC",
-   "price": 4.69,
+   "price": 4.59,
    "was": 16.39,
-   "off": 71,
+   "off": 72,
    "url": "https://go.loaded.com/c/8059330/1625317/18216?prodsku=3307215588277&u=https%3A%2F%2Fwww.loaded.com%2Fassassin-s-creed-revelations-pc%3F__currency%3Dusd&intsrc=APIG_12134",
    "img": "https://cdn.loaded.com/500x706/media/catalog/product/a/s/assassin_s_creed_revelations_pc.png"
   },
   {
-   "name": "Final Fantasy III PC",
-   "price": 5.59,
-   "was": 14.39,
-   "off": 61,
-   "url": "https://go.loaded.com/c/8059330/1625317/18216?prodsku=FINALFANT3PC&u=https%3A%2F%2Fwww.loaded.com%2Ffinal-fantasy-3-pc-steam%3F__currency%3Dusd&intsrc=APIG_12134",
-   "img": "https://cdn.loaded.com/500x706/media/catalog/product/f/f/ffcover_1_.jpg"
+   "name": "Assassin's Creed 2 PC",
+   "price": 3.19,
+   "was": 13.09,
+   "off": 76,
+   "url": "https://go.loaded.com/c/8059330/1625317/18216?prodsku=ASSNSCR2PC&u=https%3A%2F%2Fwww.loaded.com%2Fassassins-creed-2-uplay-pc%3F__currency%3Dusd&intsrc=APIG_12134",
+   "img": "https://cdn.loaded.com/500x706/media/catalog/product/a/s/assassins-creed-2-pc-cover-cdkeys.jpg"
   }
  ],
  "cards": [
@@ -322,15 +322,6 @@
    "approx": true,
    "off": 17,
    "url": "https://kinguin.sjv.io/c/8059330/3856237/50048?prodsku=3292&u=https%3A%2F%2Fwww.kinguin.net%2Fen%2Fcategory%2F3292%2Fplaystation-network-card-usd-10-gift-card-us%3Fnosalesbooster%3D1%26currency%3DUSD&intsrc=APIG_32658&subId1=site-bf-card-psn10-kinguin"
-  },
-  {
-   "card": "Xbox",
-   "face": 25,
-   "store": "Kinguin",
-   "usd": 21.51,
-   "approx": true,
-   "off": 14,
-   "url": "https://kinguin.sjv.io/c/8059330/3856237/50048?prodsku=6320&u=https%3A%2F%2Fwww.kinguin.net%2Fen%2Fcategory%2F6320%2Fxbox-live-usd-25-prepaid-card-us%3Fnosalesbooster%3D1%26currency%3DUSD&intsrc=APIG_32658&subId1=site-bf-card-xbox25-kinguin"
   },
   {
    "card": "Nintendo eShop",
@@ -363,7 +354,7 @@
    "card": "PlayStation Store",
    "face": 25,
    "store": "Kinguin",
-   "usd": 22.61,
+   "usd": 22.39,
    "approx": true,
    "off": 10,
    "url": "https://kinguin.sjv.io/c/8059330/3856237/50048?prodsku=51810&u=https%3A%2F%2Fwww.kinguin.net%2Fen%2Fcategory%2F51810%2Fplaystation-network-card-usd-25-gift-card-us%3Fnosalesbooster%3D1%26currency%3DUSD&intsrc=APIG_32658&subId1=site-bf-card-psn25-kinguin"
@@ -385,6 +376,15 @@
    "approx": true,
    "off": 9,
    "url": "https://kinguin.sjv.io/c/8059330/3856237/50048?prodsku=6319&u=https%3A%2F%2Fwww.kinguin.net%2Fen%2Fcategory%2F6319%2Fxbox-live-usd-15-prepaid-card-us%3Fnosalesbooster%3D1%26currency%3DUSD&intsrc=APIG_32658&subId1=site-bf-card-xbox15-kinguin"
+  },
+  {
+   "card": "PlayStation Store",
+   "face": 75,
+   "store": "Kinguin",
+   "usd": 69.1,
+   "approx": true,
+   "off": 8,
+   "url": "https://kinguin.sjv.io/c/8059330/3856237/50048?prodsku=41259&u=https%3A%2F%2Fwww.kinguin.net%2Fen%2Fcategory%2F41259%2Fplaystation-network-card-usd-75-gift-card-us%3Fnosalesbooster%3D1%26currency%3DUSD&intsrc=APIG_32658&subId1=site-bf-card-psn75-kinguin"
   }
  ]
 }
