@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-19T12:19:45Z",
+ "updated": "2026-12-19T19:10:09Z",
  "gear": [
   {
    "brand": "Satechi",
@@ -48,21 +48,21 @@
   },
   {
    "brand": "SOLAKAKA",
-   "name": "SOLAKAKA Ki75 Wireless Mechanical Keyboard",
-   "price": 69.99,
-   "was": 100.0,
-   "off": 30,
-   "url": "https://solakaka.sjv.io/c/8059330/4088125/59170?prodsku=10464499859759&u=https%3A%2F%2Fsolakaka.com%2Fproducts%2Fsolakaka-ki75-gaming-keyboard&intsrc=APIG_37975",
-   "img": "https://cdn.shopify.com/s/files/1/0910/3661/4959/files/Ki75WirelessKeyboard.png?v=1792119354"
-  },
-  {
-   "brand": "SOLAKAKA",
    "name": "SOLAKAKA A99 Pro Mechanical Keyboard",
    "price": 69.99,
    "was": 99.99,
    "off": 30,
    "url": "https://solakaka.sjv.io/c/8059330/4088125/59170?prodsku=10921453912367&u=https%3A%2F%2Fsolakaka.com%2Fproducts%2Fsolakaka-a99-pro-mechanical-keyboard&intsrc=APIG_37975",
    "img": "https://cdn.shopify.com/s/files/1/0910/3661/4959/files/a99-pro-zhutu-brown.jpg?v=1792651068"
+  },
+  {
+   "brand": "SOLAKAKA",
+   "name": "SOLAKAKA Ki75 Wireless Mechanical Keyboard",
+   "price": 69.99,
+   "was": 100.0,
+   "off": 30,
+   "url": "https://solakaka.sjv.io/c/8059330/4088125/59170?prodsku=10464499859759&u=https%3A%2F%2Fsolakaka.com%2Fproducts%2Fsolakaka-ki75-gaming-keyboard&intsrc=APIG_37975",
+   "img": "https://cdn.shopify.com/s/files/1/0910/3661/4959/files/Ki75WirelessKeyboard.png?v=1792119354"
   },
   {
    "brand": "SOLAKAKA",
@@ -185,6 +185,14 @@
    "img": "https://cdn.loaded.com/500x706/media/catalog/product/1/1/111-1119967_cyberpunk-2077-yellow-plain-background-wallpaper-cyberpunk-2077_4.jpg"
   },
   {
+   "name": "HELLDIVERS 2 Super Citizen Edition PC",
+   "price": 35.49,
+   "was": 59.99,
+   "off": 41,
+   "url": "https://go.loaded.com/c/8059330/1625317/18216?prodsku=HLDV2SEPC&u=https%3A%2F%2Fwww.loaded.com%2Fhelldivers-2-super-citizen-edition-pc-steam%3F__currency%3Dusd&intsrc=APIG_12134",
+   "img": "https://cdn.loaded.com/500x706/media/catalog/product/n/e/new_project_-_2023-10-02t111721.509_1.jpg"
+  },
+  {
    "name": "Black Myth: Wukong PC",
    "price": 38.69,
    "was": 59.99,
@@ -287,6 +295,14 @@
    "off": 61,
    "url": "https://go.loaded.com/c/8059330/1625317/18216?prodsku=FINALFANT13PC&u=https%3A%2F%2Fwww.loaded.com%2Ffinal-fantasy-xiii-pc-steam%3F__currency%3Dusd&intsrc=APIG_12134",
    "img": "https://cdn.loaded.com/500x706/media/catalog/product/f/i/final_fantasy_xiii_pc.jpg"
+  },
+  {
+   "name": "FINAL FANTASY VIII PC",
+   "price": 5.49,
+   "was": 11.59,
+   "off": 53,
+   "url": "https://go.loaded.com/c/8059330/1625317/18216?prodsku=FINALFANT8PC&u=https%3A%2F%2Fwww.loaded.com%2Ffinal-fantasy-viii-pc-steam%3F__currency%3Dusd&intsrc=APIG_12134",
+   "img": "https://cdn.loaded.com/500x706/media/catalog/product/f/i/final-fantasy-viii-pc-steam.jpg"
   }
  ],
  "cards": [
@@ -339,7 +355,7 @@
    "card": "PlayStation Store",
    "face": 75,
    "store": "Kinguin",
-   "usd": 69.1,
+   "usd": 69.19,
    "approx": true,
    "off": 8,
    "url": "https://kinguin.sjv.io/c/8059330/3856237/50048?prodsku=41259&u=https%3A%2F%2Fwww.kinguin.net%2Fen%2Fcategory%2F41259%2Fplaystation-network-card-usd-75-gift-card-us%3Fnosalesbooster%3D1%26currency%3DUSD&intsrc=APIG_32658&subId1=site-bf-card-psn75-kinguin"
