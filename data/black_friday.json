@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-20T12:27:46Z",
+ "updated": "2026-12-20T19:23:23Z",
  "gear": [
   {
    "brand": "Satechi",
@@ -217,6 +217,22 @@
    "img": "https://cdn.loaded.com/500x706/media/catalog/product/n/e/new_project_-_2023-01-31t162306.683_1_1.jpg"
   },
   {
+   "name": "The Sims 4 - Snowy Escape PC",
+   "price": 10.99,
+   "was": 45.09,
+   "off": 76,
+   "url": "https://go.loaded.com/c/8059330/1625317/18216?prodsku=TS4SNWEPC&u=https%3A%2F%2Fwww.loaded.com%2Fthe-sims-4-snowy-escape-pc-origin%3F__currency%3Dusd&intsrc=APIG_12134",
+   "img": "https://cdn.loaded.com/500x706/media/catalog/product/s/i/sims4swe.jpg"
+  },
+  {
+   "name": "The Sims 4 - Eco Lifestyle PC",
+   "price": 11.59,
+   "was": 45.09,
+   "off": 74,
+   "url": "https://go.loaded.com/c/8059330/1625317/18216?prodsku=TS4ECOLSTPC&u=https%3A%2F%2Fwww.loaded.com%2Fthe-sims-4-eco-lifestyle-origin-pc%3F__currency%3Dusd&intsrc=APIG_12134",
+   "img": "https://cdn.loaded.com/500x706/media/catalog/product/s/i/sims4els.jpg"
+  },
+  {
    "name": "The Sims 4 - Cottage Living PC",
    "price": 12.19,
    "was": 45.09,
@@ -255,14 +271,6 @@
    "off": 60,
    "url": "https://go.loaded.com/c/8059330/1625317/18216?prodsku=MNCJBEPC_WW&u=https%3A%2F%2Fwww.loaded.com%2Fminecraft-java-bedrock-edition-pc-ww%3F__currency%3Dusd&intsrc=APIG_12134",
    "img": "https://cdn.loaded.com/500x706/media/catalog/product/n/e/new_project_88__2_1.jpg"
-  },
-  {
-   "name": "DOOM VFR PC",
-   "price": 3.89,
-   "was": 25.79,
-   "off": 85,
-   "url": "https://go.loaded.com/c/8059330/1625317/18216?prodsku=DOOMVRPC&u=https%3A%2F%2Fwww.loaded.com%2Fdoom-vfr-pc-steam-cd-key%3F__currency%3Dusd&intsrc=APIG_12134",
-   "img": "https://cdn.loaded.com/500x706/media/catalog/product/d/o/doom_vfr_pc.jpg"
   },
   {
    "name": "Silent Hill Homecoming PC",
