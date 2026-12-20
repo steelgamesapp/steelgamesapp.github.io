@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-20T05:11:06Z",
+ "updated": "2026-12-20T12:27:46Z",
  "gear": [
   {
    "brand": "Satechi",
@@ -48,21 +48,21 @@
   },
   {
    "brand": "SOLAKAKA",
-   "name": "SOLAKAKA A99 Pro Mechanical Keyboard",
-   "price": 69.99,
-   "was": 99.99,
-   "off": 30,
-   "url": "https://solakaka.sjv.io/c/8059330/4088125/59170?prodsku=10921453912367&u=https%3A%2F%2Fsolakaka.com%2Fproducts%2Fsolakaka-a99-pro-mechanical-keyboard&intsrc=APIG_37975",
-   "img": "https://cdn.shopify.com/s/files/1/0910/3661/4959/files/a99-pro-zhutu-brown.jpg?v=1792651068"
-  },
-  {
-   "brand": "SOLAKAKA",
    "name": "SOLAKAKA Ki75 Wireless Mechanical Keyboard",
    "price": 69.99,
    "was": 100.0,
    "off": 30,
    "url": "https://solakaka.sjv.io/c/8059330/4088125/59170?prodsku=10464499859759&u=https%3A%2F%2Fsolakaka.com%2Fproducts%2Fsolakaka-ki75-gaming-keyboard&intsrc=APIG_37975",
    "img": "https://cdn.shopify.com/s/files/1/0910/3661/4959/files/Ki75WirelessKeyboard.png?v=1792119354"
+  },
+  {
+   "brand": "SOLAKAKA",
+   "name": "SOLAKAKA A99 Pro Mechanical Keyboard",
+   "price": 69.99,
+   "was": 99.99,
+   "off": 30,
+   "url": "https://solakaka.sjv.io/c/8059330/4088125/59170?prodsku=10921453912367&u=https%3A%2F%2Fsolakaka.com%2Fproducts%2Fsolakaka-a99-pro-mechanical-keyboard&intsrc=APIG_37975",
+   "img": "https://cdn.shopify.com/s/files/1/0910/3661/4959/files/a99-pro-zhutu-brown.jpg?v=1792651068"
   },
   {
    "brand": "SOLAKAKA",
@@ -217,22 +217,6 @@
    "img": "https://cdn.loaded.com/500x706/media/catalog/product/n/e/new_project_-_2023-01-31t162306.683_1_1.jpg"
   },
   {
-   "name": "The Sims 4 - Snowy Escape PC",
-   "price": 10.99,
-   "was": 45.09,
-   "off": 76,
-   "url": "https://go.loaded.com/c/8059330/1625317/18216?prodsku=TS4SNWEPC&u=https%3A%2F%2Fwww.loaded.com%2Fthe-sims-4-snowy-escape-pc-origin%3F__currency%3Dusd&intsrc=APIG_12134",
-   "img": "https://cdn.loaded.com/500x706/media/catalog/product/s/i/sims4swe.jpg"
-  },
-  {
-   "name": "The Sims 4 - Eco Lifestyle PC",
-   "price": 11.59,
-   "was": 45.09,
-   "off": 74,
-   "url": "https://go.loaded.com/c/8059330/1625317/18216?prodsku=TS4ECOLSTPC&u=https%3A%2F%2Fwww.loaded.com%2Fthe-sims-4-eco-lifestyle-origin-pc%3F__currency%3Dusd&intsrc=APIG_12134",
-   "img": "https://cdn.loaded.com/500x706/media/catalog/product/s/i/sims4els.jpg"
-  },
-  {
    "name": "The Sims 4 - Cottage Living PC",
    "price": 12.19,
    "was": 45.09,
@@ -265,6 +249,22 @@
    "img": "https://cdn.loaded.com/500x706/media/catalog/product/u/n/untitled_design.png"
   },
   {
+   "name": "Minecraft: Java & Bedrock Edition PC (WW)",
+   "price": 12.89,
+   "was": 32.19,
+   "off": 60,
+   "url": "https://go.loaded.com/c/8059330/1625317/18216?prodsku=MNCJBEPC_WW&u=https%3A%2F%2Fwww.loaded.com%2Fminecraft-java-bedrock-edition-pc-ww%3F__currency%3Dusd&intsrc=APIG_12134",
+   "img": "https://cdn.loaded.com/500x706/media/catalog/product/n/e/new_project_88__2_1.jpg"
+  },
+  {
+   "name": "DOOM VFR PC",
+   "price": 3.89,
+   "was": 25.79,
+   "off": 85,
+   "url": "https://go.loaded.com/c/8059330/1625317/18216?prodsku=DOOMVRPC&u=https%3A%2F%2Fwww.loaded.com%2Fdoom-vfr-pc-steam-cd-key%3F__currency%3Dusd&intsrc=APIG_12134",
+   "img": "https://cdn.loaded.com/500x706/media/catalog/product/d/o/doom_vfr_pc.jpg"
+  },
+  {
    "name": "Silent Hill Homecoming PC",
    "price": 5.19,
    "was": 23.19,
@@ -281,28 +281,12 @@
    "img": "https://cdn.loaded.com/500x706/media/catalog/product/n/e/new_project_7__2.jpg"
   },
   {
-   "name": "Assassin's Creed Brotherhood (PC)",
-   "price": 3.59,
-   "was": 16.09,
-   "off": 78,
-   "url": "https://go.loaded.com/c/8059330/1625317/18216?prodsku=3307217926909&u=https%3A%2F%2Fwww.loaded.com%2Fassassin-s-creed-brotherhood-pc%3F__currency%3Dusd&intsrc=APIG_12134",
-   "img": "https://cdn.loaded.com/500x706/media/catalog/product/a/s/assassin_s_creed_brotherhood_pc.png"
-  },
-  {
-   "name": "Assassin's Creed Revelations PC",
-   "price": 4.59,
-   "was": 16.09,
-   "off": 71,
-   "url": "https://go.loaded.com/c/8059330/1625317/18216?prodsku=3307215588277&u=https%3A%2F%2Fwww.loaded.com%2Fassassin-s-creed-revelations-pc%3F__currency%3Dusd&intsrc=APIG_12134",
-   "img": "https://cdn.loaded.com/500x706/media/catalog/product/a/s/assassin_s_creed_revelations_pc.png"
-  },
-  {
-   "name": "Final Fantasy XIII PC",
-   "price": 5.49,
-   "was": 14.19,
-   "off": 61,
-   "url": "https://go.loaded.com/c/8059330/1625317/18216?prodsku=FINALFANT13PC&u=https%3A%2F%2Fwww.loaded.com%2Ffinal-fantasy-xiii-pc-steam%3F__currency%3Dusd&intsrc=APIG_12134",
-   "img": "https://cdn.loaded.com/500x706/media/catalog/product/f/i/final_fantasy_xiii_pc.jpg"
+   "name": "Assassin's Creed 2 PC",
+   "price": 3.19,
+   "was": 12.89,
+   "off": 75,
+   "url": "https://go.loaded.com/c/8059330/1625317/18216?prodsku=ASSNSCR2PC&u=https%3A%2F%2Fwww.loaded.com%2Fassassins-creed-2-uplay-pc%3F__currency%3Dusd&intsrc=APIG_12134",
+   "img": "https://cdn.loaded.com/500x706/media/catalog/product/a/s/assassins-creed-2-pc-cover-cdkeys.jpg"
   },
   {
    "name": "FINAL FANTASY VIII PC",
@@ -326,11 +310,11 @@
   {
    "card": "Nintendo eShop",
    "face": 10,
-   "store": "Gameseal",
-   "usd": 8.65,
-   "approx": false,
+   "store": "Kinguin",
+   "usd": 8.68,
+   "approx": true,
    "off": 13,
-   "url": "https://impact.gameseal.com/c/8059330/3035464/25825?prodsku=1002&u=https%3A%2F%2Fgameseal.com%2Fnintendo-eshop-card-10-usd-key-united-states%3Fcurrency%3DUSD&intsrc=APIG_24509&subId1=site-bf-card-nintendo10-gameseal"
+   "url": "https://kinguin.sjv.io/c/8059330/3856237/50048?prodsku=3926&u=https%3A%2F%2Fwww.kinguin.net%2Fen%2Fcategory%2F3926%2Fnintendo-eshop-prepaid-card-usd-10-us-key%3Fnosalesbooster%3D1%26currency%3DUSD&intsrc=APIG_32658&subId1=site-bf-card-nintendo10-kinguin"
   },
   {
    "card": "Xbox",
@@ -342,6 +326,15 @@
    "url": "https://kinguin.sjv.io/c/8059330/3856237/50048?prodsku=19173&u=https%3A%2F%2Fwww.kinguin.net%2Fen%2Fcategory%2F19173%2Fxbox-live-usd-100-prepaid-card-us%3Fnosalesbooster%3D1%26currency%3DUSD&intsrc=APIG_32658&subId1=site-bf-card-xbox100-kinguin"
   },
   {
+   "card": "Nintendo eShop",
+   "face": 70,
+   "store": "Gameseal",
+   "usd": 62.29,
+   "approx": true,
+   "off": 11,
+   "url": "https://impact.gameseal.com/c/8059330/3722709/25825?prodsku=31772&u=https%3A%2F%2Fgameseal.com%2Fnintendo-eshop-card-70-usd-key-united-states%3Fcurrency%3DUSD&intsrc=APIG_29769&subId1=site-bf-card-nintendo70-gameseal"
+  },
+  {
    "card": "PlayStation Store",
    "face": 25,
    "store": "Kinguin",
@@ -349,15 +342,6 @@
    "approx": true,
    "off": 10,
    "url": "https://kinguin.sjv.io/c/8059330/3856237/50048?prodsku=51810&u=https%3A%2F%2Fwww.kinguin.net%2Fen%2Fcategory%2F51810%2Fplaystation-network-card-usd-25-gift-card-us%3Fnosalesbooster%3D1%26currency%3DUSD&intsrc=APIG_32658&subId1=site-bf-card-psn25-kinguin"
-  },
-  {
-   "card": "Nintendo eShop",
-   "face": 35,
-   "store": "Gameseal",
-   "usd": 31.71,
-   "approx": true,
-   "off": 9,
-   "url": "https://impact.gameseal.com/c/8059330/3722709/25825?prodsku=1004&u=https%3A%2F%2Fgameseal.com%2Fnintendo-eshop-card-35-usd-key-united-states%3Fcurrency%3DUSD&intsrc=APIG_29769&subId1=site-bf-card-nintendo35-gameseal"
   },
   {
    "card": "Roblox",
