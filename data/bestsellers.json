@@ -1,5 +1,5 @@
 {
-"updated": "2026-12-20T00:55:15Z",
+"updated": "2026-12-20T08:05:46Z",
 "source": "Amazon Best Sellers: PC Games & Accessories",
 "items": [
 {
@@ -121,15 +121,6 @@
 },
 {
 "rank": 17,
-"asin": "B07TVK8WJP",
-"name": "Gaming Keyboard and Mouse and Mouse pad and Gaming Headset, Wired LED RGB Backlight Bundle for PC Gamers and Xbox and PS4 Use",
-"short": "Gaming Keyboard and Mouse and Mouse pad and Gaming Headset",
-"img": "https://images-na.ssl-images-amazon.com/images/I/71S-pQNQyIL._AC_SL400_.jpg",
-"url": "https://www.amazon.com/dp/B07TVK8WJP?tag=steelgames-20",
-"kind": "pad"
-},
-{
-"rank": 18,
 "asin": "B09C13PZX7",
 "name": "Razer Basilisk V3 Customizable RGB Wired Ergonomic Gaming Mouse, Black | Fastest Gaming Mouse Switch, Chroma RGB Lighting, 26",
 "short": "Razer Basilisk V3 Customizable RGB Wired Ergonomic Gaming",
@@ -138,13 +129,22 @@
 "kind": "mouse"
 },
 {
-"rank": 19,
+"rank": 18,
 "asin": "B0FX3TJ5RX",
 "name": "8Bitdo Ultimate 2C Wireless Controller for Windows PC and Android, with 1000 Hz Polling Rate, Hall Effect Joysticks and Trigg",
 "short": "8Bitdo Ultimate 2C Wireless Controller for Windows PC and",
 "img": "https://images-na.ssl-images-amazon.com/images/I/61t8-7jBzGL._AC_SL400_.jpg",
 "url": "https://www.amazon.com/dp/B0FX3TJ5RX?tag=steelgames-20",
 "kind": "controller"
+},
+{
+"rank": 19,
+"asin": "B07TVK8WJP",
+"name": "Gaming Keyboard and Mouse and Mouse pad and Gaming Headset, Wired LED RGB Backlight Bundle for PC Gamers and Xbox and PS4 Use",
+"short": "Gaming Keyboard and Mouse and Mouse pad and Gaming Headset",
+"img": "https://images-na.ssl-images-amazon.com/images/I/71S-pQNQyIL._AC_SL400_.jpg",
+"url": "https://www.amazon.com/dp/B07TVK8WJP?tag=steelgames-20",
+"kind": "pad"
 },
 {
 "rank": 20,
@@ -157,21 +157,21 @@
 },
 {
 "rank": 21,
-"asin": "B07NSSPV9S",
-"name": "Logitech G703 LIGHTSPEED Wireless Gaming Mouse, Hero 25K Sensor - Black | Lightweight gaming mouse, PowerPlay compatible, Lig",
-"short": "Logitech G703 LIGHTSPEED Wireless Gaming Mouse",
-"img": "https://images-na.ssl-images-amazon.com/images/I/61-jAartdjL._AC_SL400_.jpg",
-"url": "https://www.amazon.com/dp/B07NSSPV9S?tag=steelgames-20",
-"kind": "mouse"
-},
-{
-"rank": 22,
 "asin": "B0DR8V899R",
 "name": "8Bitdo Ultimate 2 Wireless Controller for PC, Apple, Steam & Android, Black | TMR Joysticks, Hall/Tactile Triggers, 8Speed 2.",
 "short": "8Bitdo Ultimate 2 Wireless Controller for PC",
 "img": "https://images-na.ssl-images-amazon.com/images/I/718TLhNbG-L._AC_SL400_.jpg",
 "url": "https://www.amazon.com/dp/B0DR8V899R?tag=steelgames-20",
 "kind": "controller"
+},
+{
+"rank": 22,
+"asin": "B07NSSPV9S",
+"name": "Logitech G703 LIGHTSPEED Wireless Gaming Mouse, Hero 25K Sensor - Black | Lightweight gaming mouse, PowerPlay compatible, Lig",
+"short": "Logitech G703 LIGHTSPEED Wireless Gaming Mouse",
+"img": "https://images-na.ssl-images-amazon.com/images/I/61-jAartdjL._AC_SL400_.jpg",
+"url": "https://www.amazon.com/dp/B07NSSPV9S?tag=steelgames-20",
+"kind": "mouse"
 },
 {
 "rank": 23,
@@ -183,7 +183,16 @@
 "kind": "headset"
 },
 {
-"rank": 25,
+"rank": 24,
+"asin": "B0CSY8PD63",
+"name": "BOBOVR S3 Pro Battery Strap Accessories,Head Air Cooling System and 10000mah Hot-swappable Battery Pack,Compatible with Meta",
+"short": "BOBOVR S3 Pro Battery Strap Accessories,Head Air Cooling",
+"img": "https://images-na.ssl-images-amazon.com/images/I/71WIeOVkQyL._AC_SL400_.jpg",
+"url": "https://www.amazon.com/dp/B0CSY8PD63?tag=steelgames-20",
+"kind": "gear"
+},
+{
+"rank": 26,
 "asin": "B092CRH1RX",
 "name": "Logitech G502 X Lightspeed Wireless Gaming Mouse for PC/MacOS - Black | Wireless mouse with optical switches, 13 buttons, <14",
 "short": "Logitech G502 X Lightspeed Wireless Gaming Mouse for",
@@ -192,22 +201,13 @@
 "kind": "mouse"
 },
 {
-"rank": 26,
+"rank": 27,
 "asin": "B0DB7ZW7J4",
 "name": "Logitech G Astro A50 Multi-Platform Wireless Gaming Headset - Black | for PS5, Xbox, PC: PLAYSYNC Audio Switcher, <16 bit/48k",
 "short": "Logitech G Astro A50 Multi-Platform Wireless Gaming Headset",
 "img": "https://images-na.ssl-images-amazon.com/images/I/71IT1Tx3OWL._AC_SL400_.jpg",
 "url": "https://www.amazon.com/dp/B0DB7ZW7J4?tag=steelgames-20",
 "kind": "headset"
-},
-{
-"rank": 27,
-"asin": "B0CSY8PD63",
-"name": "BOBOVR S3 Pro Battery Strap Accessories,Head Air Cooling System and 10000mah Hot-swappable Battery Pack,Compatible with Meta",
-"short": "BOBOVR S3 Pro Battery Strap Accessories,Head Air Cooling",
-"img": "https://images-na.ssl-images-amazon.com/images/I/71WIeOVkQyL._AC_SL400_.jpg",
-"url": "https://www.amazon.com/dp/B0CSY8PD63?tag=steelgames-20",
-"kind": "gear"
 },
 {
 "rank": 28,
