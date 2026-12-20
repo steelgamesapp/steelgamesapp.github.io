@@ -774,6 +774,20 @@ def main():
         normalize_footer()
     except Exception as ex:
         print("footer update failed", ex, file=sys.stderr)
+    # Game pages that rotated out of today's tracked list are still live pages: keep them in the sitemap,
+    # along with a few hand-made pages, so Google keeps finding them.
+    try:
+        gbase = os.path.join(ROOT, "game")
+        for n in sorted(os.listdir(gbase)):
+            if os.path.exists(os.path.join(gbase, n, "index.html")):
+                urls.append(f"{SITE}/game/{n}/")
+        for extra, path in (("/privacy.html", "privacy.html"), ("/terms.html", "terms.html"), ("/press/", "press/index.html"),
+                            ("/shop/", "shop/index.html"), ("/black-friday/", "black-friday/index.html")):
+            if os.path.exists(os.path.join(ROOT, path)):
+                urls.append(SITE + extra)
+        urls = list(dict.fromkeys(urls))
+    except Exception as ex:
+        print("sitemap extras skipped", ex, file=sys.stderr)
     iso = datetime.now(timezone.utc).strftime("%Y-%m-%d")
     open(os.path.join(ROOT, "sitemap.xml"), "w").write(
         '<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n'
