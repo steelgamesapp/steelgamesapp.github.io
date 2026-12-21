@@ -1,5 +1,5 @@
 {
-"updated": "2026-12-20T23:31:15Z",
+"updated": "2026-12-21T05:34:21Z",
 "source": "Amazon Best Sellers: PC Games & Accessories",
 "items": [
 {
@@ -103,24 +103,6 @@
 },
 {
 "rank": 15,
-"asin": "B09C13PZX7",
-"name": "Razer Basilisk V3 Customizable RGB Wired Ergonomic Gaming Mouse, Black | Fastest Gaming Mouse Switch, Chroma RGB Lighting, 26",
-"short": "Razer Basilisk V3 Customizable RGB Wired Ergonomic Gaming",
-"img": "https://images-na.ssl-images-amazon.com/images/I/61AcT0ZuO3L._AC_SL400_.jpg",
-"url": "https://www.amazon.com/dp/B09C13PZX7?tag=steelgames-20",
-"kind": "mouse"
-},
-{
-"rank": 16,
-"asin": "B0DR8V899R",
-"name": "8Bitdo Ultimate 2 Wireless Controller for PC, Apple, Steam & Android, Black | TMR Joysticks, Hall/Tactile Triggers, 8Speed 2.",
-"short": "8Bitdo Ultimate 2 Wireless Controller for PC",
-"img": "https://images-na.ssl-images-amazon.com/images/I/718TLhNbG-L._AC_SL400_.jpg",
-"url": "https://www.amazon.com/dp/B0DR8V899R?tag=steelgames-20",
-"kind": "controller"
-},
-{
-"rank": 17,
 "asin": "B0D14N2QZF",
 "name": "AULA F75 Pro Wireless Mechanical Keyboard,75% Hot Swappable Custom Keyboard with Knob,RGB Backlit,Pre-lubed Reaper Switches,S",
 "short": "AULA F75 Pro Wireless Mechanical Keyboard,75% Hot Swappable",
@@ -129,22 +111,40 @@
 "kind": "keyboard"
 },
 {
-"rank": 18,
-"asin": "B0G12HGHGM",
-"name": "Logitech G PRO X2 SUPERSTRIKE Wireless Gaming Mouse - Black/White | Customizable Rapid Trigger Magnetic Analog Switches, Adju",
-"short": "Logitech G PRO X2 SUPERSTRIKE Wireless Gaming Mouse",
-"img": "https://images-na.ssl-images-amazon.com/images/I/51+51Ur4jzL._AC_SL400_.jpg",
-"url": "https://www.amazon.com/dp/B0G12HGHGM?tag=steelgames-20",
+"rank": 16,
+"asin": "B09C13PZX7",
+"name": "Razer Basilisk V3 Customizable RGB Wired Ergonomic Gaming Mouse, Black | Fastest Gaming Mouse Switch, Chroma RGB Lighting, 26",
+"short": "Razer Basilisk V3 Customizable RGB Wired Ergonomic Gaming",
+"img": "https://images-na.ssl-images-amazon.com/images/I/61AcT0ZuO3L._AC_SL400_.jpg",
+"url": "https://www.amazon.com/dp/B09C13PZX7?tag=steelgames-20",
 "kind": "mouse"
 },
 {
-"rank": 19,
+"rank": 17,
+"asin": "B0DR8V899R",
+"name": "8Bitdo Ultimate 2 Wireless Controller for PC, Apple, Steam & Android, Black | TMR Joysticks, Hall/Tactile Triggers, 8Speed 2.",
+"short": "8Bitdo Ultimate 2 Wireless Controller for PC",
+"img": "https://images-na.ssl-images-amazon.com/images/I/718TLhNbG-L._AC_SL400_.jpg",
+"url": "https://www.amazon.com/dp/B0DR8V899R?tag=steelgames-20",
+"kind": "controller"
+},
+{
+"rank": 18,
 "asin": "B0C1GTXY5S",
 "name": "IMYB A36 Gaming Headset with Mic Stereo Headphones for Pc PS5, Xbox | RGB Wired Over-Ear Noise Cancelling for Xbox Series X/S",
 "short": "IMYB A36 Gaming Headset with Mic Stereo Headphones for Pc",
 "img": "https://images-na.ssl-images-amazon.com/images/I/61n3DWmBUTL._AC_SL400_.jpg",
 "url": "https://www.amazon.com/dp/B0C1GTXY5S?tag=steelgames-20",
 "kind": "headset"
+},
+{
+"rank": 19,
+"asin": "B0G12HGHGM",
+"name": "Logitech G PRO X2 SUPERSTRIKE Wireless Gaming Mouse - Black/White | Customizable Rapid Trigger Magnetic Analog Switches, Adju",
+"short": "Logitech G PRO X2 SUPERSTRIKE Wireless Gaming Mouse",
+"img": "https://images-na.ssl-images-amazon.com/images/I/51+51Ur4jzL._AC_SL400_.jpg",
+"url": "https://www.amazon.com/dp/B0G12HGHGM?tag=steelgames-20",
+"kind": "mouse"
 },
 {
 "rank": 20,
@@ -165,7 +165,7 @@
 "kind": "gear"
 },
 {
-"rank": 23,
+"rank": 22,
 "asin": "B0F6NZWPTC",
 "name": "HyperX Cloud III S Wireless Gaming Headset | Multi-Platform Compatibility | Wireless Headphones | 2.4GHz + Bluetooth | 120-Ho",
 "short": "HyperX Cloud III S Wireless Gaming Headset",
@@ -174,7 +174,16 @@
 "kind": "headset"
 },
 {
-"rank": 24,
+"rank": 23,
+"asin": "B0CSY8PD63",
+"name": "BOBOVR S3 Pro Battery Strap Accessories,Head Air Cooling System and 10000mah Hot-swappable Battery Pack,Compatible with Meta",
+"short": "BOBOVR S3 Pro Battery Strap Accessories,Head Air Cooling",
+"img": "https://images-na.ssl-images-amazon.com/images/I/71WIeOVkQyL._AC_SL400_.jpg",
+"url": "https://www.amazon.com/dp/B0CSY8PD63?tag=steelgames-20",
+"kind": "gear"
+},
+{
+"rank": 25,
 "asin": "B07NSSPV9S",
 "name": "Logitech G703 LIGHTSPEED Wireless Gaming Mouse, Hero 25K Sensor - Black | Lightweight gaming mouse, PowerPlay compatible, Lig",
 "short": "Logitech G703 LIGHTSPEED Wireless Gaming Mouse",
@@ -183,7 +192,7 @@
 "kind": "mouse"
 },
 {
-"rank": 25,
+"rank": 26,
 "asin": "B09738CV2G",
 "name": "Elgato Stream Deck MK.2 Studio Controller, 15 Macro Keys | Trigger actions in OBS, Twitch, YouTube and more, Visual feedback,",
 "short": "Elgato Stream Deck MK.2 Studio Controller",
@@ -192,21 +201,12 @@
 "kind": "controller"
 },
 {
-"rank": 26,
+"rank": 27,
 "asin": "B08PQCW529",
 "name": "sarlar Hard Carrying Case for Meta Quest 3S/3/2, Steam Frame, Vision Pro | Odor-Free Felt Case for Quest Original/Elite Strap",
 "short": "sarlar Hard Carrying Case for Meta Quest 3S/3/2",
 "img": "https://images-na.ssl-images-amazon.com/images/I/71c-cFO6TLL._AC_SL400_.jpg",
 "url": "https://www.amazon.com/dp/B08PQCW529?tag=steelgames-20",
-"kind": "gear"
-},
-{
-"rank": 27,
-"asin": "B0CSY8PD63",
-"name": "BOBOVR S3 Pro Battery Strap Accessories,Head Air Cooling System and 10000mah Hot-swappable Battery Pack,Compatible with Meta",
-"short": "BOBOVR S3 Pro Battery Strap Accessories,Head Air Cooling",
-"img": "https://images-na.ssl-images-amazon.com/images/I/71WIeOVkQyL._AC_SL400_.jpg",
-"url": "https://www.amazon.com/dp/B0CSY8PD63?tag=steelgames-20",
 "kind": "gear"
 },
 {
