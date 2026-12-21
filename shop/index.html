@@ -45,6 +45,7 @@
 <span class="sh-bf">VIDEO PICKS &middot; BEST SELLERS REFRESHED EVERY 2 HOURS</span>
 <h1>The SteelGames Gear Shop</h1>
 <p class="lede">Matched to our Best Settings Shorts, plus Amazon's top-selling PC gaming gear, refreshed every 2 hours. <a href="/guides/christmas-gaming-gift-guide-2026/" style="color:#FFB020;font-weight:700">Christmas 2026 Gift Guide &rarr;</a></p>
+<p style="margin:12px 0 0;padding:10px 14px;background:#1B1245;border:1px solid #FF7A1A;border-radius:10px;font-size:14px;color:#E8E3FF"><strong style="color:#FFB020">Instant Digital Gifts:</strong> Compare live US <strong>PlayStation, Xbox &amp; Nintendo eShop</strong> gift cards under face value &mdash; <a href="/gift-cards/" data-sg-event="giftcards/shop-banner" style="color:#7CF0A8;font-weight:700;text-decoration:underline">Compare Gift Cards &rarr;</a></p>
 <p class="sh-note" id="sh-updated"></p>
 </section>
 
@@ -52,6 +53,17 @@
 <p class="fine">Pick the video you watched and we show the gear that goes with it.</p>
 <div class="sh-chips" id="sh-topics" role="group" aria-label="Filter by video topic"></div>
 <div class="sh-grid" id="sh-picks"></div>
+
+<section style="margin-top:26px;padding:16px 18px;background:#140D33;border:1px solid #2C2160;border-radius:14px">
+<h2 style="margin:0 0 6px;font-size:18px">Direct brand partner stores</h2>
+<p class="fine" style="margin:0 0 12px">Official brand stores with direct deals on keyboards, mice, portable monitors, and chairs.</p>
+<div style="display:flex;flex-wrap:wrap;gap:10px">
+<a href="https://redragonshop.com/?aff=7360" target="_blank" rel="sponsored nofollow noopener" data-sg-event="partner/shop/redragon" style="padding:9px 14px;border-radius:8px;background:#261B5C;border:1px solid #3A2C7A;color:#fff;font-weight:600;text-decoration:none;font-size:14px">Redragon Keyboards &amp; Mice &#8599;</a>
+<a href="https://uperfect.sjv.io/1GBBGg" target="_blank" rel="sponsored nofollow noopener" data-sg-event="partner/shop/uperfect" style="padding:9px 14px;border-radius:8px;background:#261B5C;border:1px solid #3A2C7A;color:#fff;font-weight:600;text-decoration:none;font-size:14px">UPERFECT Portable Monitors &#8599;</a>
+<a href="https://go.sjv.io/k4EE4M" target="_blank" rel="sponsored nofollow noopener" data-sg-event="partner/shop/autofull" style="padding:9px 14px;border-radius:8px;background:#261B5C;border:1px solid #3A2C7A;color:#fff;font-weight:600;text-decoration:none;font-size:14px">AutoFull Gaming Chairs &#8599;</a>
+<a href="/gear.html#jlab" data-sg-event="partner/shop/jlab-guide" style="padding:9px 14px;border-radius:8px;background:#FF7A1A;color:#140D33;font-weight:700;text-decoration:none;font-size:14px">JLab &amp; All 500+ Gear Deals &rarr;</a>
+</div>
+</section>
 
 <h2 style="margin-top:34px">Amazon best sellers right now</h2>
 <div class="sh-chips" id="sh-chips" role="group" aria-label="Filter by category"></div>
@@ -103,6 +115,8 @@ var PICKS=[
  {t:'controller',asin:'B0DR8V899R',name:'8BitDo Ultimate 2 Wireless Controller',why:'Back paddles, charging dock & fast triggers',badge:'Pro Controller'},
  {t:'controller',asin:'B01LPZM7VI',name:'Xbox Wireless Controller',why:'Plug-and-play standard for PC & Xbox',badge:'Classic Pick'},
  {t:'controller',asin:'B0BSYFB99D',name:'PlayStation DualSense Edge',why:'Swappable stick modules & back paddles for PS5/PC',badge:'PS5 Pro Pick'},
+ {t:'fps',asin:'B07HC782D5',name:'ARCTIC P12 PWM PST Case Fans (5-Pack)',why:'Drop GPU & case temps to stop thermal throttling',badge:'GPU Cooling Fix'},
+ {t:'fps',asin:'B00A128S24',name:'TP-Link 5-Port Gigabit Ethernet Switch',why:'Wired low-ping fix for PC & competitive games',badge:'Low-Ping Fix'},
  {t:'fps',asin:'B0D1T1HZCC',name:'SteelSeries QcK XXL Mousepad',why:'Wide low-friction pad for MW4, Valorant & CS2',badge:'Under $30 Pick'},
  {t:'fps',asin:'B07CMS5Q6P',name:'Logitech G305 LIGHTSPEED Wireless',why:'Affordable lag-free wireless mouse for FPS',badge:'Budget Wireless'},
  {t:'fps',asin:'B09NBWL8J5',name:'Logitech PRO X Superlight 2',why:'60g esports mouse for low-sens flicks',badge:'Pro FPS Mouse'},
@@ -132,6 +146,10 @@ document.addEventListener('click',function(e){
  var a=e.target.closest('a.sh-card[data-asin]');
  if(a&&window.goatcounter&&window.goatcounter.count){
   window.goatcounter.count({path:'amazon/shop/'+a.dataset.asin,title:a.dataset.sgName||a.dataset.asin,event:true});
+ }
+ var p=e.target.closest('a[data-sg-event]');
+ if(p&&window.goatcounter&&window.goatcounter.count){
+  window.goatcounter.count({path:p.dataset.sgEvent,title:p.textContent.trim(),event:true});
  }
 });
 (function(){
