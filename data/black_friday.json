@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-20T19:23:23Z",
+ "updated": "2026-12-21T00:26:50Z",
  "gear": [
   {
    "brand": "Satechi",
@@ -265,14 +265,6 @@
    "img": "https://cdn.loaded.com/500x706/media/catalog/product/u/n/untitled_design.png"
   },
   {
-   "name": "Minecraft: Java & Bedrock Edition PC (WW)",
-   "price": 12.89,
-   "was": 32.19,
-   "off": 60,
-   "url": "https://go.loaded.com/c/8059330/1625317/18216?prodsku=MNCJBEPC_WW&u=https%3A%2F%2Fwww.loaded.com%2Fminecraft-java-bedrock-edition-pc-ww%3F__currency%3Dusd&intsrc=APIG_12134",
-   "img": "https://cdn.loaded.com/500x706/media/catalog/product/n/e/new_project_88__2_1.jpg"
-  },
-  {
    "name": "Silent Hill Homecoming PC",
    "price": 5.19,
    "was": 23.19,
@@ -287,6 +279,14 @@
    "off": 81,
    "url": "https://go.loaded.com/c/8059330/1625317/18216?prodsku=5050013388898&u=https%3A%2F%2Fwww.loaded.com%2Fdoom-pc-cd-key-steam%3F__currency%3Dusd&intsrc=APIG_12134",
    "img": "https://cdn.loaded.com/500x706/media/catalog/product/n/e/new_project_7__2.jpg"
+  },
+  {
+   "name": "Assassin's Creed Brotherhood (PC)",
+   "price": 3.59,
+   "was": 16.09,
+   "off": 78,
+   "url": "https://go.loaded.com/c/8059330/1625317/18216?prodsku=3307217926909&u=https%3A%2F%2Fwww.loaded.com%2Fassassin-s-creed-brotherhood-pc%3F__currency%3Dusd&intsrc=APIG_12134",
+   "img": "https://cdn.loaded.com/500x706/media/catalog/product/a/s/assassin_s_creed_brotherhood_pc.png"
   },
   {
    "name": "Assassin's Creed 2 PC",
