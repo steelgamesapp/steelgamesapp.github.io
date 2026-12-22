@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-22T05:01:51Z",
+ "updated": "2026-12-22T10:22:27Z",
  "gear": [
   {
    "brand": "Satechi",
@@ -129,6 +129,14 @@
    "img": "https://cdn.loaded.com/500x706/media/catalog/product/b/o/borderlands_4_de_cdkeys.png"
   },
   {
+   "name": "Red Dead Redemption 2 PC - Rockstar Games Launcher",
+   "price": 12.89,
+   "was": 77.39,
+   "off": 83,
+   "url": "https://go.loaded.com/c/8059330/1625317/18216?prodsku=RDDDR2PC_2&u=https%3A%2F%2Fwww.loaded.com%2Fred-dead-redemption-2-pc-rockstar-cd-key%3F__currency%3Dusd&intsrc=APIG_12134",
+   "img": "https://cdn.loaded.com/500x706/media/catalog/product/f/i/fifa-22-pc-game-origin-cover_4_.jpg"
+  },
+  {
    "name": "SILENT HILL 2 PC",
    "price": 18.09,
    "was": 77.39,
@@ -143,14 +151,6 @@
    "off": 67,
    "url": "https://go.loaded.com/c/8059330/1625317/18216?prodsku=MSTHWPC_NA&u=https%3A%2F%2Fwww.loaded.com%2Fmonster-hunter-wilds-pc-na-steam%3F__currency%3Dusd&intsrc=APIG_12134",
    "img": "https://cdn.loaded.com/500x706/media/catalog/product/m/o/monster_hunter_wilds_1.png"
-  },
-  {
-   "name": "Cyberpunk 2077: Ultimate Edition PC (GOG)",
-   "price": 27.09,
-   "was": 77.39,
-   "off": 65,
-   "url": "https://go.loaded.com/c/8059330/1625317/18216?prodsku=CPK77UEPC_GOG&u=https%3A%2F%2Fwww.loaded.com%2Fcyberpunk-2077-ultimate-edition-pc-gog%3F__currency%3Dusd&intsrc=APIG_12134",
-   "img": "https://cdn.loaded.com/500x706/media/catalog/product/c/y/cyberpunk_gog.png"
   },
   {
    "name": "Borderlands 4 PC",
@@ -225,6 +225,14 @@
    "img": "https://cdn.loaded.com/500x706/media/catalog/product/s/i/sims4swe.jpg"
   },
   {
+   "name": "The Sims 4 - Eco Lifestyle PC",
+   "price": 11.59,
+   "was": 45.09,
+   "off": 74,
+   "url": "https://go.loaded.com/c/8059330/1625317/18216?prodsku=TS4ECOLSTPC&u=https%3A%2F%2Fwww.loaded.com%2Fthe-sims-4-eco-lifestyle-origin-pc%3F__currency%3Dusd&intsrc=APIG_12134",
+   "img": "https://cdn.loaded.com/500x706/media/catalog/product/s/i/sims4els.jpg"
+  },
+  {
    "name": "The Sims 4 - Cottage Living PC",
    "price": 12.19,
    "was": 45.09,
@@ -281,28 +289,12 @@
    "img": "https://cdn.loaded.com/500x706/media/catalog/product/a/s/assassin_s_creed_brotherhood_pc.png"
   },
   {
-   "name": "Assassin's Creed Revelations PC",
-   "price": 4.59,
-   "was": 16.09,
-   "off": 71,
-   "url": "https://go.loaded.com/c/8059330/1625317/18216?prodsku=3307215588277&u=https%3A%2F%2Fwww.loaded.com%2Fassassin-s-creed-revelations-pc%3F__currency%3Dusd&intsrc=APIG_12134",
-   "img": "https://cdn.loaded.com/500x706/media/catalog/product/a/s/assassin_s_creed_revelations_pc.png"
-  },
-  {
    "name": "Assassin's Creed 2 PC",
    "price": 3.19,
    "was": 12.89,
    "off": 75,
    "url": "https://go.loaded.com/c/8059330/1625317/18216?prodsku=ASSNSCR2PC&u=https%3A%2F%2Fwww.loaded.com%2Fassassins-creed-2-uplay-pc%3F__currency%3Dusd&intsrc=APIG_12134",
    "img": "https://cdn.loaded.com/500x706/media/catalog/product/a/s/assassins-creed-2-pc-cover-cdkeys.jpg"
-  },
-  {
-   "name": "Final Fantasy VII PC",
-   "price": 5.49,
-   "was": 12.89,
-   "off": 57,
-   "url": "https://go.loaded.com/c/8059330/1625317/18216?prodsku=FINALFAN7PC&u=https%3A%2F%2Fwww.loaded.com%2Ffinal-fantasy-vii-pc-steam%3F__currency%3Dusd&intsrc=APIG_12134",
-   "img": "https://cdn.loaded.com/500x706/media/catalog/product/f/i/final_fantasy_vii.png"
   },
   {
    "name": "FINAL FANTASY VIII PC",
@@ -342,15 +334,6 @@
    "url": "https://kinguin.sjv.io/c/8059330/3856237/50048?prodsku=19173&u=https%3A%2F%2Fwww.kinguin.net%2Fen%2Fcategory%2F19173%2Fxbox-live-usd-100-prepaid-card-us%3Fnosalesbooster%3D1%26currency%3DUSD&intsrc=APIG_32658&subId1=site-bf-card-xbox100-kinguin"
   },
   {
-   "card": "Nintendo eShop",
-   "face": 70,
-   "store": "Gameseal",
-   "usd": 62.24,
-   "approx": true,
-   "off": 11,
-   "url": "https://impact.gameseal.com/c/8059330/3722709/25825?prodsku=31772&u=https%3A%2F%2Fgameseal.com%2Fnintendo-eshop-card-70-usd-key-united-states%3Fcurrency%3DUSD&intsrc=APIG_29769&subId1=site-bf-card-nintendo70-gameseal"
-  },
-  {
    "card": "PlayStation Store",
    "face": 25,
    "store": "Kinguin",
@@ -372,7 +355,7 @@
    "card": "Roblox",
    "face": 50,
    "store": "Gameseal",
-   "usd": 45.72,
+   "usd": 45.68,
    "approx": true,
    "off": 9,
    "url": "https://impact.gameseal.com/c/8059330/3722709/25825?prodsku=48597&u=https%3A%2F%2Fgameseal.com%2Froblox-card-50-usd-key-united-states%3Fcurrency%3DUSD&intsrc=APIG_29769&subId1=site-bf-card-roblox50-gameseal"
@@ -385,6 +368,15 @@
    "approx": true,
    "off": 8,
    "url": "https://kinguin.sjv.io/c/8059330/3856237/50048?prodsku=41259&u=https%3A%2F%2Fwww.kinguin.net%2Fen%2Fcategory%2F41259%2Fplaystation-network-card-usd-75-gift-card-us%3Fnosalesbooster%3D1%26currency%3DUSD&intsrc=APIG_32658&subId1=site-bf-card-psn75-kinguin"
+  },
+  {
+   "card": "Xbox",
+   "face": 10,
+   "store": "Kinguin",
+   "usd": 9.19,
+   "approx": true,
+   "off": 8,
+   "url": "https://kinguin.sjv.io/c/8059330/3856237/50048?prodsku=11097&u=https%3A%2F%2Fwww.kinguin.net%2Fen%2Fcategory%2F11097%2Fxbox-live-us-10-usd-prepaid%3Fnosalesbooster%3D1%26currency%3DUSD&intsrc=APIG_32658&subId1=site-bf-card-xbox10-kinguin"
   }
  ]
 }
