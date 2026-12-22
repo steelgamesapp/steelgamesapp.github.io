@@ -117,7 +117,7 @@ def face_block(card, face, offers, stores):
     official = (f'<div class="gk-row gk-official"><div class="gk-store"><b>{e(off_name)}</b><small>Official store</small>'
                 f'<span class="gk-pn">Face value, no third-party seller</span></div><div class="gk-price"><strong>{money(face)}</strong></div>'
                 f'<a class="gk-buy alt" href="{e(off_url)}" target="_blank" rel="noopener">Official &#8599;</a></div>')
-    return f'<details class="gk-card" id="{card}-{face}"{" open" if face in (50, 100) else ""}><summary>{head}</summary>{rows}{official}</details>'
+    return f'<details class="gk-card" id="{card}-{face}"{" open" if (face in (50, 100) and best is not None and best < face) else ""}><summary>{head}</summary>{rows}{official}</details>'
 
 
 CSS = """<style>

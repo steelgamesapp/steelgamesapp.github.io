@@ -265,3 +265,41 @@
 
 /* Site-wide LIVE RAM scrolling ticker (see /assets/ram-ticker.js). */
 (() => { if (window.__sgRamTicker || document.querySelector('script[src*="ram-ticker.js"]')) return; const s = document.createElement('script'); s.src = '/assets/ram-ticker.js'; s.defer = true; document.head.appendChild(s); })();
+
+/* Site-wide affiliate click telemetry + PSDeals-style gift-card & shop conversion bar. */
+(() => {
+  if (window.__sgConvLab) return;
+  window.__sgConvLab = true;
+  document.addEventListener('click', (e) => {
+    const a = e.target.closest('a[href]');
+    if (!a || !window.goatcounter || !window.goatcounter.count) return;
+    const h = a.getAttribute('href') || '';
+    if (a.dataset.sgEvent) { window.goatcounter.count({ path: a.dataset.sgEvent, title: a.textContent.trim().slice(0, 60), event: true }); return; }
+    if (h.includes('steelgames-20')) {
+      const m = h.match(/\/dp\/([A-Z0-9]{10})/i);
+      window.goatcounter.count({ path: 'aff/amazon/' + (m ? m[1] : 'link'), title: (a.textContent || 'Amazon').trim().slice(0, 60), event: true });
+    } else if (/sjv\.io|redragonshop\.com|loaded\.com|gameseal\.com|awin1\.com/i.test(h)) {
+      const host = (h.match(/^https?:\/\/([^/]+)/i) || ['', 'partner'])[1].replace(/^www\./, '');
+      window.goatcounter.count({ path: 'aff/partner/' + host, title: (a.textContent || host).trim().slice(0, 60), event: true });
+    } else if (h.startsWith('/gift-cards')) {
+      window.goatcounter.count({ path: 'funnel/gift-cards-click', title: location.pathname, event: true });
+    } else if (h.startsWith('/shop')) {
+      window.goatcounter.count({ path: 'funnel/shop-click', title: location.pathname, event: true });
+    }
+  });
+  const injectBar = () => {
+    const p = location.pathname || '/';
+    if (p.startsWith('/gift-cards') || p.startsWith('/shop') || document.getElementById('sg-double-dip-bar')) return;
+    const main = document.querySelector('main');
+    if (!main) return;
+    const bar = document.createElement('section');
+    bar.id = 'sg-double-dip-bar';
+    bar.style.cssText = 'max-width:1120px;margin:24px auto;padding:16px 20px;border-radius:14px;background:linear-gradient(135deg,#1B1245 0%,#261B5C 65%,#35288A 100%);border:1px solid #FF8A1A;display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:14px;color:#fff';
+    bar.innerHTML = '<div style="max-width:680px"><strong style="color:#FFB020;font-family:var(--display,Space Grotesk,sans-serif);font-size:15px;letter-spacing:.3px">STACK EXTRA SAVINGS (PSDEALS TRICK)</strong><p style="margin:4px 0 0;font-size:14px;color:#DAD4F7">Buying on PlayStation, Xbox, or Nintendo eShop? Grab a discounted US digital gift card before checkout to stack on top of store sales.</p></div>' +
+      '<div style="display:flex;flex-wrap:wrap;gap:10px">' +
+      '<a href="/gift-cards/" data-sg-event="double-dip/gift-cards" style="padding:10px 16px;border-radius:9px;background:#FF8A1A;color:#140D33;font-weight:700;text-decoration:none;font-size:14px;white-space:nowrap">Compare Gift Cards &rarr;</a>' +
+      '<a href="/shop/" data-sg-event="double-dip/shop" style="padding:10px 16px;border-radius:9px;background:#140D33;border:1px solid #4A37A8;color:#fff;font-weight:600;text-decoration:none;font-size:14px;white-space:nowrap">Gear From Our Videos &rarr;</a></div>';
+    main.appendChild(bar);
+  };
+  if (document.readyState === 'loading') document.addEventListener('DOMContentLoaded', injectBar); else injectBar();
+})();

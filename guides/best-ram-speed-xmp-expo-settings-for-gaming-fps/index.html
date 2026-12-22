@@ -1,0 +1,118 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Best RAM Speed, XMP &amp; EXPO Settings for Gaming FPS (2026) | SteelGames</title>
+<meta name="description" content="Stop leaving free FPS on the table: verify your real RAM speed in Windows Task Manager, enable XMP or EXPO in BIOS, and confirm dual-channel slots A2/B2.">
+<link rel="canonical" href="https://steelgamesapp.com/guides/best-ram-speed-xmp-expo-settings-for-gaming-fps/">
+<meta property="og:title" content="Best RAM Speed, XMP &amp; EXPO Settings for Gaming FPS (2026) | SteelGames"><meta property="og:description" content="Stop leaving free FPS on the table: verify your real RAM speed in Windows Task Manager, enable XMP or EXPO in BIOS, and confirm dual-channel slots A2/B2."><meta property="og:url" content="https://steelgamesapp.com/guides/best-ram-speed-xmp-expo-settings-for-gaming-fps/">
+<meta property="og:site_name" content="SteelGames"><meta property="og:image" content="https://steelgamesapp.com/assets/og-steelgames.png"><meta property="og:image:width" content="1200"><meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image"><meta name="twitter:image" content="https://steelgamesapp.com/assets/og-steelgames.png">
+<link rel="icon" href="/favicon.ico" sizes="any"><link rel="icon" type="image/svg+xml" href="/favicon.svg"><link rel="apple-touch-icon" href="/apple-touch-icon.png"><meta name="theme-color" content="#0F0A24">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Space+Grotesk:wght@500;600;700&display=swap">
+<link rel="stylesheet" href="/assets/pages.css">
+<meta name="google-adsense-account" content="ca-pub-3613204296597380">
+<script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-3613204296597380" crossorigin="anonymous"></script>
+<script data-goatcounter="https://steelgames.goatcounter.com/count" async src="//gc.zgo.at/count.js"></script>
+<script src="/assets/shop.js" defer></script>
+<script src="/assets/ram-ticker.js" defer></script>
+<style>
+.sg-set{max-width:960px;margin:0 auto;padding:24px 0 48px}
+.sg-set-hero{background:linear-gradient(135deg,#1F1650 0%,#261B5C 60%,#35288A 100%);border:1px solid var(--line-strong);border-radius:18px;padding:24px;margin:12px 0 22px}
+.sg-set-hero h1{margin:8px 0 10px;font-size:clamp(28px,4.5vw,42px)}
+.sg-box{background:var(--surface);border:1px solid var(--line-strong);border-radius:16px;padding:18px 20px;margin:18px 0}
+.sg-box h2{font-size:clamp(20px,3vw,26px);margin:0 0 12px;color:#fff}
+.sg-tbl{width:100%;border-collapse:collapse;font-size:15px}
+.sg-tbl th,.sg-tbl td{padding:10px 12px;border-bottom:1px solid var(--line);text-align:left;vertical-align:top}
+.sg-tbl th{color:#FFB020;font:600 12px var(--display);text-transform:uppercase;letter-spacing:.7px}
+.sg-tbl tr:last-child td{border-bottom:0}
+.sg-ggrid{display:grid;grid-template-columns:repeat(auto-fill,minmax(220px,1fr));gap:14px;margin-top:14px}
+.sg-gcard{display:flex;flex-direction:column;background:var(--raised);border:1px solid var(--line-strong);border-radius:14px;overflow:hidden;color:#fff;text-decoration:none;transition:border-color .15s,transform .15s}
+.sg-gcard:hover{border-color:#FF8A1A;transform:translateY(-2px);color:#fff}
+.sg-gimg{background:#fff;height:150px;display:flex;align-items:center;justify-content:center;padding:12px}
+.sg-gimg img{max-width:100%;max-height:100%;object-fit:contain}
+.sg-gbody{padding:12px 14px 14px;display:flex;flex-direction:column;gap:5px;flex:1}
+.sg-gtag{font:700 11px/1 var(--display);text-transform:uppercase;letter-spacing:.7px;color:#FFB020}
+.sg-gbody h3{font-size:15px;line-height:1.3;margin:0}
+.sg-gbody p{font-size:13px;color:var(--muted);margin:0;flex:1}
+.sg-gcta{display:block;margin-top:8px;padding:8px 12px;border-radius:10px;background:#FF8A1A;color:#1A0E04;font:700 13px var(--display);text-align:center}
+.sg-links{display:flex;gap:10px;flex-wrap:wrap;margin-top:16px}
+.sg-links a{padding:9px 14px;border-radius:10px;background:var(--bg);border:1px solid var(--line-strong);color:#DAD4F7;text-decoration:none;font-weight:600;font-size:14px}
+.sg-links a:hover{border-color:#FF8A1A;color:#fff}
+@media (max-width:600px){.sg-tbl{font-size:14px}.sg-tbl th,.sg-tbl td{padding:8px 6px}}
+</style>
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"FAQPage","mainEntity":[{"@type":"Question","name":"Why is my RAM running slower than the speed printed on the box?","acceptedAnswer":{"@type":"Answer","text":"Motherboards boot at safe default JEDEC speeds (like 2133 MT/s on DDR4 or 4800 MT/s on DDR5) until you enable XMP, DOCP, or EXPO in BIOS."}},{"@type":"Question","name":"Which motherboard slots should I use for 2 sticks of RAM?","acceptedAnswer":{"@type":"Answer","text":"Most 4-slot motherboards require slots A2 and B2 (the 2nd and 4th slots from the CPU) for stable dual-channel speed. Check your motherboard manual to confirm."}},{"@type":"Question","name":"Is 16GB or 32GB of RAM better for gaming in 2026?","acceptedAnswer":{"@type":"Answer","text":"16GB still runs most shooters, while 32GB (2x16GB) prevents stutters in modern open-world titles and when running Discord, browser tabs, or OBS in the background."}}]}</script>
+<link rel="stylesheet" href="/assets/mobile.css"></head>
+<body><a class="skip" href="#main" onclick="var m=document.querySelector('main');if(m){m.setAttribute('tabindex','-1');m.focus();m.scrollIntoView();}return false;">Skip to content</a>
+<header class="site-header">
+  <div class="wrap">
+    <a class="brand" href="/" aria-label="SteelGames home"><svg width="30" height="30" viewBox="0 0 32 32" aria-hidden="true"><path d="M16 2 28 9v14l-12 7L4 23V9z" fill="#261B5C" stroke="#DAD4F7" stroke-width="2" stroke-linejoin="round"/><path d="M20 11h-6a2.5 2.5 0 0 0 0 5h4a2.5 2.5 0 0 1 0 5h-6" fill="none" stroke="#FF7A1A" stroke-width="2.4" stroke-linecap="round"/></svg><span>STEELGAMES</span></a>
+    <nav class="nav" aria-label="Site"><a href="/games.html">Games</a><a href="/keys.html">Keys</a><a href="/news.html">News</a><a href="/gear.html" aria-current="page">Gear</a><a href="/gifts/">Gifts</a><a href="/pros/">Pro setups</a><a href="/setups/">Setups</a><a href="/reviews.html">Reviews</a><a href="/community.html">Community</a><a href="/military.html">Veterans</a><a class="nav-cta" href="/app/#/account">Profile</a></nav>
+  </div>
+</header>
+<main id="main"><div class="wrap sg-set">
+  <p class="crumbs"><a href="/">Home</a> / <a href="/guides/">Guides</a> / Best RAM Speed, XMP &amp; EXPO Settings for Gaming FPS</p>
+  <section class="sg-set-hero">
+    <p class="eyebrow">PC FPS Checklist &bull; BIOS &amp; Memory</p>
+    <h1>Best RAM Speed, XMP &amp; EXPO Settings for Gaming FPS (2026)</h1>
+    <p class="lede">Most prebuilt and custom PCs boot with RAM locked to slow factory fallback speeds. Check your real speed in 10 seconds, toggle one BIOS profile, and smooth out 1% low frame drops in CPU-heavy games.</p>
+  </section>
+  <section class="sg-box">
+    <h2>1. 60-Second RAM Speed &amp; BIOS Checklist</h2>
+    <table class="sg-tbl">
+      <thead><tr><th>Setting</th><th>Recommended</th><th>Why</th></tr></thead>
+      <tbody>
+        <tr><td><b>Task Manager Speed Check</b></td><td>Ctrl+Shift+Esc &gt; Performance &gt; Memory</td><td>Confirms whether your sticks are running at rated speed or stuck at base JEDEC speed.</td></tr>
+        <tr><td><b>BIOS Memory Profile</b></td><td>XMP (Intel) or EXPO / DOCP (AMD) Profile 1</td><td>Applies the manufacturer's rated speed and timings automatically without manual tuning.</td></tr>
+        <tr><td><b>Physical Slot Layout</b></td><td>Slots A2 &amp; B2 (2nd and 4th from CPU)</td><td>Enables dual-channel bandwidth; single-channel cuts memory throughput in half.</td></tr>
+        <tr><td><b>Windows Game Mode</b></td><td>ON</td><td>Path: Settings &gt; Gaming &gt; Game Mode. Limits background Windows Update spikes during matches.</td></tr>
+        <tr><td><b>Startup &amp; Browser Tabs</b></td><td>Trim unused startup apps</td><td>Prevents 16GB systems from spilling into slow SSD pagefile memory mid-game.</td></tr>
+      </tbody>
+    </table>
+  </section>
+  <section class="sg-box">
+    <h2>2. DDR4 vs. DDR5 Gaming Sweet Spots</h2>
+    <table class="sg-tbl">
+      <thead><tr><th>Platform</th><th>Sweet Spot</th><th>Why</th></tr></thead>
+      <tbody>
+        <tr><td><b>DDR4 Systems</b></td><td>3200&ndash;3600 MT/s (CL16, 2 sticks)</td><td>Best stability and frame-pacing sweet spot for AM4 and older Intel boards.</td></tr>
+        <tr><td><b>DDR5 Systems</b></td><td>6000 MT/s (CL30, 2 sticks)</td><td>Reliable 1:1 memory controller sweet spot on AM5 and modern Intel platforms.</td></tr>
+        <tr><td><b>2 Sticks vs. 4 Sticks</b></td><td>Prefer 2 matched sticks (2x16GB)</td><td>Easier for the memory controller to hold high XMP/EXPO speeds without instability.</td></tr>
+        <tr><td><b>Motherboard QVL Check</b></td><td>Verify kit on board support page</td><td>Avoids boot loops and ensures your BIOS has tested timings for that exact kit.</td></tr>
+      </tbody>
+    </table>
+  </section>
+  <section class="sg-box">
+    <h2>Recommended FPS &amp; PC Performance Upgrades</h2>
+    <p class="fine">Prices change often; tap any card to see live pricing and specs on Amazon. These are curated picks, not hands-on lab tests.</p>
+    <div class="sg-ggrid">
+      <a class="sg-gcard" href="https://www.amazon.com/dp/B07HC782D5?tag=steelgames-20" target="_blank" rel="sponsored nofollow noopener"><div class="sg-gimg"><img src="https://m.media-amazon.com/images/P/B07HC782D5.01._SCLZZZZZZZ_.jpg" alt="ARCTIC P12 PWM PST Case Fans (5-Pack)" loading="lazy" width="220" height="150"></div><div class="sg-gbody"><span class="sg-gtag">Thermal Throttling Fix</span><h3>ARCTIC P12 PWM PST Case Fans (5-Pack)</h3><p>High static-pressure fans to keep CPU, VRM, and GPU temps steady.</p><span class="sg-gcta">See price on Amazon &rarr;</span></div></a>
+      <a class="sg-gcard" href="https://www.amazon.com/dp/B00A128S24?tag=steelgames-20" target="_blank" rel="sponsored nofollow noopener"><div class="sg-gimg"><img src="https://m.media-amazon.com/images/P/B00A128S24.01._SCLZZZZZZZ_.jpg" alt="TP-Link 5-Port Gigabit Ethernet Switch" loading="lazy" width="220" height="150"></div><div class="sg-gbody"><span class="sg-gtag">Low-Ping Fix</span><h3>TP-Link 5-Port Gigabit Ethernet Switch</h3><p>Simple wired Ethernet split for stable ping on PC and consoles.</p><span class="sg-gcta">See price on Amazon &rarr;</span></div></a>
+      <a class="sg-gcard" href="https://www.amazon.com/dp/B0CWCWL81G?tag=steelgames-20" target="_blank" rel="sponsored nofollow noopener"><div class="sg-gimg"><img src="https://m.media-amazon.com/images/I/71CfZv5EvpL._AC_SL400_.jpg" alt="SANSUI 27 1440p 180Hz IPS Monitor" loading="lazy" width="220" height="150"></div><div class="sg-gbody"><span class="sg-gtag">180Hz Monitor Pick</span><h3>SANSUI 27&quot; 1440p 180Hz IPS Monitor</h3><p>High-refresh 1440p clarity so your extra FPS actually shows on screen.</p><span class="sg-gcta">See price on Amazon &rarr;</span></div></a>
+      <a class="sg-gcard" href="https://www.amazon.com/dp/B0CG7BWG7J?tag=steelgames-20" target="_blank" rel="sponsored nofollow noopener"><div class="sg-gimg"><img src="https://m.media-amazon.com/images/P/B0CG7BWG7J.01._SCLZZZZZZZ_.jpg" alt="Razer Huntsman V3 Pro TKL" loading="lazy" width="220" height="150"></div><div class="sg-gbody"><span class="sg-gtag">Rapid Trigger FPS</span><h3>Razer Huntsman V3 Pro TKL</h3><p>Adjustable optical switches for faster counter-strafes in shooters.</p><span class="sg-gcta">See price on Amazon &rarr;</span></div></a>
+    </div>
+    <div class="sg-links">
+      <a href="/shop/?topic=fps">All FPS Gear in Shop &rarr;</a>
+      <a href="https://uperfect.sjv.io/1GBBGg" target="_blank" rel="sponsored nofollow noopener">UPERFECT Portable Monitors &#8599;</a>
+      <a href="/gift-cards/">Compare Discounted Gift Cards &rarr;</a>
+      <a href="/guides/best-mouse-settings-for-gaming/">Best Mouse Settings Guide &rarr;</a>
+    </div>
+  </section>
+</div></main>
+<footer class="site-footer">
+  <div class="wrap">
+    <span class="vet-badge"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="#8FB4E3" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 2l2.6 5.6 6 .7-4.5 4.1 1.2 6L12 15.4l-5.3 3 1.2-6L3.4 8.3l6-.7z"/></svg>Veteran-owned and operated</span>
+    <div class="footer-links">
+      <a href="/games.html">Games</a><a href="/game/">All game prices</a><a href="/keys.html">Key resellers</a><a href="/deals/">Deal lists</a><a href="/shop/">Shop gear</a><a href="/gift-cards/">Gift cards</a><a href="/pros/">Pro setups</a><a href="/military.html">Veteran discounts</a>
+      <a href="/about.html">About</a><a href="/privacy.html">Privacy policy</a><a href="/terms.html">Terms of use</a>
+      <a href="mailto:steelgames.app@outlook.com">Contact us</a><span>&copy; 2026 Lonestar PPS, LLC</span>
+    </div>
+    <p>As an Amazon Associate, SteelGames earns from qualifying purchases. We earn a commission from links on this site, at no extra cost to you. Prices can change at any time.</p>
+    <p>SteelGames is a product of Lonestar PPS, LLC, a veteran-owned company. Not affiliated with Valve, Epic Games, Microsoft, Sony or Nintendo.</p>
+  </div>
+</footer>
+</body>
+</html>
