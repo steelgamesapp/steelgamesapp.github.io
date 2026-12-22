@@ -1,0 +1,33 @@
+# SteelGames (steelgamesapp.com)
+> Veteran-owned PC game price comparison, console gift-card savings, gaming settings checklists, and curated gaming gear platform. Target acquired. Price destroyed.
+
+## Core Hubs
+- [Home & Live PC Game Deals](https://steelgamesapp.com/): Daily price comparisons across official PC game stores (Steam, Humble, Fanatical, Green Man Gaming, GOG, Epic, Gamesplanet).
+- [All Tracked Games (1,090+ PC Titles)](https://steelgamesapp.com/games.html): Full catalog with store price comparisons, Steam Deck status, specs, and historical lows.
+- [Curated Deal Lists](https://steelgamesapp.com/deals/): Games under $5, under $10, top-rated PC sales, Steam Deck verified deals, and free games.
+- [Discounted Console Gift Cards](https://steelgamesapp.com/gift-cards/): Compare under-face-value US PlayStation (PSN), Xbox, and Nintendo eShop gift cards to stack extra savings on digital console purchases.
+- [Curated Gaming Gear Shop](https://steelgamesapp.com/shop/): Curated mice, controllers, keyboards, headsets, monitors, and handheld accessories based on published specifications.
+- [Pro Player Settings & Setups](https://steelgamesapp.com/pros/): Verified pro FPS sensitivity, eDPI, and peripheral references.
+- [All Gaming Settings & Hardware Guides (94 Guides)](https://steelgamesapp.com/guides/): Zero-lag PC, Windows 11, PS5, Xbox Series X, ROG Ally X, and Steam Deck settings checklists.
+
+## Featured 2026 Performance & Hardware Checklists
+- [Best Mouse DPI & eDPI Settings for Competitive FPS](https://steelgamesapp.com/guides/best-mouse-dpi-edpi-settings-fps-shooters/)
+- [How to Fix Controller Input Lag on PC, PS5 & Xbox](https://steelgamesapp.com/guides/how-to-fix-controller-input-lag-pc-ps5-xbox/)
+- [Best Windows 11 Settings for Maximum Gaming FPS & Low Latency](https://steelgamesapp.com/guides/best-windows-11-settings-for-gaming-fps/)
+- [Best PS5 Pro & PS5 TV Settings for 120Hz, VRR, and HDR](https://steelgamesapp.com/guides/best-ps5-pro-tv-settings-hdr-120hz-vrr/)
+- [Best Xbox Series X|S TV & Monitor Settings for 120Hz and Low Lag](https://steelgamesapp.com/guides/best-xbox-series-x-tv-settings-120hz-vrr/)
+- [Best ROG Ally X Settings for Higher FPS & Longer Battery Life](https://steelgamesapp.com/guides/best-rog-ally-x-settings-fps-battery-life/)
+- [Best Steam Deck OLED Settings for Smooth Frame Pacing & Battery](https://steelgamesapp.com/guides/best-steam-deck-oled-settings-60fps-battery/)
+- [Best NVIDIA Control Panel & App Settings for Gaming FPS & Reflex](https://steelgamesapp.com/guides/best-nvidia-control-panel-settings-gaming-2026/)
+- [Best AMD Adrenalin Settings for Gaming FPS, Anti-Lag & FSR](https://steelgamesapp.com/guides/best-amd-adrenalin-settings-fps-anti-lag/)
+- [How to Fix Micro-Stuttering & Frame Drops in PC Games](https://steelgamesapp.com/guides/how-to-fix-micro-stuttering-pc-games-windows-11/)
+- [Best Gaming Monitor Settings: Overdrive, G-Sync & FreeSync](https://steelgamesapp.com/guides/best-gaming-monitor-settings-overdrive-freesync-gsync/)
+- [Best Gaming Headset EQ Settings to Hear Footsteps in FPS](https://steelgamesapp.com/guides/best-gaming-headset-eq-settings-footsteps-fps/)
+- [Best Hall Effect Keyboard Actuation & Rapid Trigger Settings](https://steelgamesapp.com/guides/best-hall-effect-keyboard-rapid-trigger-settings/)
+- [How to Save Extra on PS5, Xbox & Switch Games With Gift Card Stacking](https://steelgamesapp.com/guides/how-to-stack-console-gift-cards-psn-xbox-eshop/)
+- [Best High-Impact PC Upgrades for Higher FPS](https://steelgamesapp.com/guides/best-budget-pc-upgrades-for-higher-fps-2026/)
+
+## Disclosures & Contact
+- Operated by Lonestar PPS, LLC (veteran-owned). Not affiliated with Valve, Epic Games, Microsoft, Sony, or Nintendo.
+- Affiliate links (Amazon Associates, Impact, Awin) may earn a commission at no extra cost to users. Prices change frequently; verify live prices on merchant pages.
+- Contact: steelgames.app@outlook.com
