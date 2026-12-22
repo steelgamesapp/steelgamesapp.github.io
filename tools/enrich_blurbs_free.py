@@ -35,7 +35,7 @@ def call_free(key, prompt):
             {"role": "user", "content": prompt},
         ],
         "temperature": 0.4,
-        "max_tokens": 260,
+        "max_tokens": 800,
     }).encode("utf-8")
     req = urllib.request.Request(
         API_URL,
