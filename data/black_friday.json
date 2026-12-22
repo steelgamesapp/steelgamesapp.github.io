@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-21T21:08:15Z",
+ "updated": "2026-12-22T02:43:29Z",
  "gear": [
   {
    "brand": "Satechi",
@@ -143,6 +143,14 @@
    "off": 67,
    "url": "https://go.loaded.com/c/8059330/1625317/18216?prodsku=MSTHWPC_NA&u=https%3A%2F%2Fwww.loaded.com%2Fmonster-hunter-wilds-pc-na-steam%3F__currency%3Dusd&intsrc=APIG_12134",
    "img": "https://cdn.loaded.com/500x706/media/catalog/product/m/o/monster_hunter_wilds_1.png"
+  },
+  {
+   "name": "Cyberpunk 2077: Ultimate Edition PC (GOG)",
+   "price": 27.09,
+   "was": 77.39,
+   "off": 65,
+   "url": "https://go.loaded.com/c/8059330/1625317/18216?prodsku=CPK77UEPC_GOG&u=https%3A%2F%2Fwww.loaded.com%2Fcyberpunk-2077-ultimate-edition-pc-gog%3F__currency%3Dusd&intsrc=APIG_12134",
+   "img": "https://cdn.loaded.com/500x706/media/catalog/product/c/y/cyberpunk_gog.png"
   },
   {
    "name": "Borderlands 4 PC",
