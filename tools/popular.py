@@ -20,11 +20,14 @@ ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 MAP_FILE = os.path.join(ROOT, "tools", "popular_map.json")
 CURATED_FILE = os.path.join(ROOT, "tools", "popular_curated.json")
 CHARTS = "https://api.steampowered.com/ISteamChartsService/GetMostPlayedGames/v1/"
+CONCURRENT = "https://api.steampowered.com/ISteamChartsService/GetGamesByConcurrentPlayers/v1/"
+FEATURED_CATS = "https://store.steampowered.com/api/featuredcategories/?cc=us&l=english"
+FEATURED = "https://store.steampowered.com/api/featured/?cc=us&l=english"
 DETAILS = "https://store.steampowered.com/api/appdetails?appids=%s"
 UA = {"User-Agent": "SteelGames-SEO-Builder (steelgames.app@outlook.com)"}
 ADULT_ONLY = {3, 4}   # Steam content descriptors: adult-only sexual content, frequent nudity or sexual content
-PER_RUN = 20          # new games added to the tracked list per build; the rest wait for the next run
-MAX_LOOKUPS = 40      # new Steam ids resolved per build (each costs one price API call)
+PER_RUN = 45          # new games added to the tracked list per build (3x/day = up to 135/day)
+MAX_LOOKUPS = 70      # new Steam ids resolved per build (each costs one price API call)
 
 
 def _fetch(url):
@@ -41,21 +44,36 @@ def _load(path, default):
 
 
 def candidates():
-    """Steam app ids to consider, best first, no duplicates."""
+    """Steam app ids to consider, best first, no duplicates. Pulls curated list + 5 live Steam discovery feeds."""
     out, seen = [], set()
-    for row in _load(CURATED_FILE, []):
-        a = str(row[0])
-        if a not in seen:
+    def add(appid):
+        a = str(appid or "")
+        if a.isdigit() and a != "0" and a not in seen:
             seen.add(a)
             out.append(a)
+    for row in _load(CURATED_FILE, []):
+        add(row[0])
+    for url, key in ((CHARTS, "ranks"), (CONCURRENT, "ranks")):
+        try:
+            for r in (_fetch(url).get("response") or {}).get(key) or []:
+                add(r.get("appid"))
+        except Exception as ex:
+            print("steam chart unavailable:", ex)
     try:
-        for r in _fetch(CHARTS)["response"]["ranks"]:
-            a = str(r["appid"])
-            if a not in seen:
-                seen.add(a)
-                out.append(a)
+        fc = _fetch(FEATURED_CATS)
+        for sec in ("top_sellers", "new_releases", "specials", "coming_soon"):
+            for item in (fc.get(sec) or {}).get("items") or []:
+                if item.get("type") in (None, 0):
+                    add(item.get("id"))
     except Exception as ex:
-        print("steam chart unavailable:", ex)
+        print("steam featuredcategories unavailable:", ex)
+    try:
+        ft = _fetch(FEATURED)
+        for item in ft.get("featured_win") or []:
+            if item.get("type") in (None, 0):
+                add(item.get("id"))
+    except Exception as ex:
+        print("steam featured unavailable:", ex)
     return out
 
 

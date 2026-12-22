@@ -15,7 +15,7 @@ from datetime import date, datetime
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 DIR = os.path.join(ROOT, "data", "meta")
 TTL_DAYS = 14
-SCHEMA = 2  # bump to make every cached game refresh once (v2 adds trailers and more screenshots)
+SCHEMA = 3  # v3 adds GG.deals/Steam-style review summary, DLC count, achievements, DRM notice & age rating
 BUDGET = 150  # games refreshed per build, so the daily run stays quick and polite
 _used = 0
 OFFLINE = False
@@ -64,12 +64,17 @@ def _movies(raw):
     return out
 
 
-def compact(d, deck):
+def compact(d, deck, rev=None):
     plat = d.get("platforms") or {}
     pcr = d.get("pc_requirements") or {}
     pcr = pcr if isinstance(pcr, dict) else {}
     cats = [c.get("description", "") for c in d.get("categories", []) or []]
     feats = [c for c in FEATURES if c in cats]
+    rev = rev or {}
+    try:
+        age = int(str(d.get("required_age") or "0").strip().rstrip("+") or 0)
+    except Exception:
+        age = 0
     return {
         "name": d.get("name"),
         "appid": d.get("steam_appid"),
@@ -84,6 +89,11 @@ def compact(d, deck):
         "dev": d.get("developers") or [], "pub": d.get("publishers") or [],
         "released": (d.get("release_date") or {}).get("date"),
         "meta": (d.get("metacritic") or {}).get("score"),
+        "rec_total": (d.get("recommendations") or {}).get("total") or 0,
+        "dlc_cnt": len(d.get("dlc") or []),
+        "ach": (d.get("achievements") or {}).get("total") or 0,
+        "drm": _strip(d.get("drm_notice") or ""),
+        "age": age,
         "langs": [_strip(x).replace("*", "").strip() for x in re.split(r",", re.sub(r"<br\s*/?>.*", "", d.get("supported_languages") or "")) if _strip(x)][:40],
         "min": _reqs(pcr.get("minimum")), "rec": _reqs(pcr.get("recommended")),
         "deck": deck,
@@ -297,6 +307,16 @@ def details_html(m):
         rows.append(("Released", m["released"]))
     if m.get("meta"):
         rows.append(("Metacritic", f'{m["meta"]} / 100'))
+    if m.get("rec_total"):
+        rows.append(("Steam Recommendations", f'{m["rec_total"]:,} player recommendations'))
+    if m.get("ach"):
+        rows.append(("Steam Achievements", f'{m["ach"]:,} achievements'))
+    if m.get("dlc_cnt"):
+        rows.append(("DLC & Add-ons", f'{m["dlc_cnt"]} available on Steam'))
+    if m.get("drm"):
+        rows.append(("DRM / Launcher", m["drm"]))
+    if m.get("age") and int(m["age"]) >= 13:
+        rows.append(("Age Rating", f'{m["age"]}+'))
     if m.get("langs"):
         rows.append(("Languages", f'{len(m["langs"])}: ' + ", ".join(m["langs"][:6]) + (" and more" if len(m["langs"]) > 6 else "")))
     drows = "".join(f"<tr><th scope=\"row\">{_e(k)}</th><td>{_e(v)}</td></tr>" for k, v in rows)
