@@ -43,6 +43,10 @@
 "id": "196149",
 "title": "Hades"
 },
+"1149460": {
+"id": "230881",
+"title": "ICARUS"
+},
 "1158310": {
 "id": "215441",
 "title": "Crusader Kings III"
@@ -54,6 +58,10 @@
 "1172620": {
 "id": "320276",
 "title": "Sea of Thieves: 2026 Edition"
+},
+"1172710": {
+"id": "299440",
+"title": "Dune: Awakening"
 },
 "1174180": {
 "id": "206516",
@@ -151,6 +159,10 @@
 "skip": "free to play",
 "title": "eFootball\u2122"
 },
+"1675200": {
+"skip": "not a game",
+"title": "Steam Deck"
+},
 "1716740": {
 "id": "263850",
 "title": "Starfield"
@@ -158,6 +170,14 @@
 "1771300": {
 "id": "290423",
 "title": "Kingdom Come: Deliverance II"
+},
+"1782210": {
+"skip": "free to play",
+"title": "Crab Game"
+},
+"1799840": {
+"id": "336014",
+"title": "Queens Domain"
 },
 "1808500": {
 "id": "308654",
@@ -254,6 +274,10 @@
 "227300": {
 "id": "93389",
 "title": "Euro Truck Simulator 2"
+},
+"2288340": {
+"id": "323865",
+"title": "ACE COMBAT 8: WINGS OF THEVE"
 },
 "2300320": {
 "id": "288572",
@@ -383,9 +407,25 @@
 "id": "154946",
 "title": "RimWorld"
 },
+"304930": {
+"skip": "free to play",
+"title": "Unturned"
+},
 "3065800": {
 "id": "305770",
 "title": "Marathon"
+},
+"3156770": {
+"id": "265126",
+"title": "Witchfire"
+},
+"3164500": {
+"id": "299450",
+"title": "Schedule I"
+},
+"3218350": {
+"id": "337717",
+"title": "Melvor Idle 2: A RuneScape Adventure"
 },
 "322170": {
 "id": "166239",
@@ -415,6 +455,10 @@
 "skip": "free to play",
 "title": "AION 2"
 },
+"3399660": {
+"id": "343350",
+"title": "Ant Mill Inc"
+},
 "3405690": {
 "id": "305806",
 "title": "EA SPORTS FC 26"
@@ -422,6 +466,10 @@
 "3419430": {
 "skip": "free to play",
 "title": "Bongo Cat"
+},
+"346110": {
+"id": "144209",
+"title": "ARK: Survival Evolved"
 },
 "3513350": {
 "skip": "free to play",
@@ -439,6 +487,10 @@
 "skip": "free to play",
 "title": "Where Winds Meet"
 },
+"3585490": {
+"id": "342565",
+"title": "Standard Procedures"
+},
 "359550": {
 "skip": "free to play",
 "title": "Tom Clancy's Rainbow Six Siege"
@@ -446,6 +498,10 @@
 "361420": {
 "id": "164182",
 "title": "ASTRONEER"
+},
+"3651540": {
+"skip": "adult only",
+"title": "Peeping Office Worker"
 },
 "365670": {
 "skip": "free to play",
@@ -467,6 +523,10 @@
 "id": "144565",
 "title": "Dark Souls III"
 },
+"376210": {
+"id": "147269",
+"title": "The Isle"
+},
 "377160": {
 "id": "144222",
 "title": "Fallout 4"
@@ -474,6 +534,10 @@
 "381210": {
 "id": "152058",
 "title": "Dead by Daylight"
+},
+"39210": {
+"id": "239901",
+"title": "FINAL FANTASY XIV Online"
 },
 "3932890": {
 "id": "311731",
@@ -519,6 +583,18 @@
 "skip": "free to play",
 "title": "Zenless Zone Zero"
 },
+"4165870": {
+"skip": "not a game",
+"title": "Steam Controller"
+},
+"4165890": {
+"skip": "not a game",
+"title": "Steam Frame"
+},
+"4165910": {
+"skip": "not a game",
+"title": "Steam Machine"
+},
 "4262460": {
 "skip": "free to play",
 "title": "ROB RUN"
@@ -547,9 +623,21 @@
 "skip": "free to play",
 "title": "Team Fortress 2"
 },
+"4415980": {
+"skip": "free to play",
+"title": "Vessel Glitch"
+},
+"4435490": {
+"id": "324340",
+"title": "Call of Duty: Modern Warfare 4"
+},
 "4459590": {
 "id": "337268",
 "title": "Slotbound"
+},
+"4522670": {
+"id": "342941",
+"title": "PBA Pro Bowling 2027"
 },
 "4530370": {
 "id": "333920",
@@ -559,9 +647,21 @@
 "id": "160759",
 "title": "The Elder Scrolls V: Skyrim Special Edition"
 },
+"4935330": {
+"id": "343351",
+"title": "The Backrooms : Threshold"
+},
+"5099520": {
+"skip": "free to play",
+"title": "TASK BAR & DRAGONS"
+},
 "5175310": {
 "id": "336944",
 "title": "Worst Class Ever"
+},
+"5177950": {
+"skip": "not a game",
+"title": "SUMO: Supporter Pack"
 },
 "5246700": {
 "id": "342670",
@@ -571,6 +671,10 @@
 "id": "199566",
 "title": "Satisfactory"
 },
+"5275590": {
+"id": "340788",
+"title": "Dirt Town"
+},
 "5335510": {
 "id": "334599",
 "title": "Moon Sweepers"
@@ -579,9 +683,17 @@
 "id": "282765",
 "title": "Dying Light 2 Stay Human - Reloaded Edition"
 },
+"5480770": {
+"id": "342259",
+"title": "Eldvyrn - Fog of War"
+},
 "548430": {
 "id": "178632",
 "title": "Deep Rock Galactic"
+},
+"5496000": {
+"skip": "not a game",
+"title": "Sensual Adventures - Treasure Island - The Club"
 },
 "550": {
 "id": "43",
@@ -591,9 +703,29 @@
 "skip": "free to play",
 "title": "World of Warships"
 },
+"5533400": {
+"id": "342566",
+"title": "Dropnauts"
+},
 "553850": {
 "id": "268290",
 "title": "HELLDIVERS 2"
+},
+"5538640": {
+"skip": "adult only",
+"title": "Doujin Shop Simulator"
+},
+"5569420": {
+"skip": "adult only",
+"title": "Hentai Academy: The Last Summer We Lied"
+},
+"5628110": {
+"skip": "free to play",
+"title": "OneShot: The Pancake Episode"
+},
+"5656850": {
+"skip": "free to play",
+"title": "Crush Club"
 },
 "570": {
 "skip": "free to play",
@@ -603,9 +735,29 @@
 "skip": "free to play",
 "title": "PUBG: BATTLEGROUNDS"
 },
+"5780980": {
+"id": "343636",
+"title": "Draft Day Sports: College Basketball 27"
+},
+"582660": {
+"id": "231604",
+"title": "Black Desert"
+},
+"5848300": {
+"skip": "not a game",
+"title": "Afterlight: Wild Paper Autobattler Demo"
+},
+"5899740": {
+"skip": "not a game",
+"title": "Dungeons of Eternity - Nova Supporter Bundle"
+},
 "590830": {
 "skip": "free to play",
 "title": "s&box"
+},
+"5927110": {
+"skip": "not a game",
+"title": "Aresfront Demo"
 },
 "594650": {
 "id": "290324",
@@ -631,6 +783,10 @@
 "skip": "free to play",
 "title": "Aimlabs"
 },
+"720830": {
+"id": "343642",
+"title": "Subtransit Drive"
+},
 "730": {
 "skip": "free to play",
 "title": "Counter-Strike 2"
@@ -650,6 +806,10 @@
 "892970": {
 "id": "225747",
 "title": "Valheim"
+},
+"8930": {
+"id": "61",
+"title": "Sid Meier's Civilization V"
 },
 "945360": {
 "id": "195104",
