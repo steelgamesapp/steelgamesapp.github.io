@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-22T19:25:30Z",
+ "updated": "2026-12-23T01:28:17Z",
  "gear": [
   {
    "brand": "Satechi",
@@ -20,15 +20,6 @@
    "img": "https://cdn.shopify.com/s/files/1/0910/3661/4959/files/SOLAKAKASM900_9.jpg?v=1776335014"
   },
   {
-   "brand": "AutoFull",
-   "name": "AutoFull M6 Ultra 2.0 Ergonomic Gaming Chair",
-   "price": 479.99,
-   "was": 899.99,
-   "off": 47,
-   "url": "https://go.sjv.io/c/8059330/2860735/32662?prodsku=8877584843001&u=https%3A%2F%2Fwww.autofull.com%2Fproducts%2F%25F0%259F%2594%25A5hot-sale%25F0%259F%2594%25A5-autofull-m6-ultra-gaming-chair&intsrc=APIG_22782",
-   "img": "https://cdn.shopify.com/s/files/1/0303/9805/4531/files/20251008-151910.jpg?v=1759908899"
-  },
-  {
    "brand": "SOLAKAKA",
    "name": "SOLAKAKA AX68 SE Magnetic 68-key Gaming Wired Keyboard",
    "price": 39.99,
@@ -36,15 +27,6 @@
    "off": 38,
    "url": "https://solakaka.sjv.io/c/8059330/4088125/59170?prodsku=16184572641583&u=https%3A%2F%2Fsolakaka.com%2Fproducts%2Fsolakaka-ax68-se-magnetic-gaming-wired-keyboard&intsrc=APIG_37975",
    "img": "https://cdn.shopify.com/s/files/1/0910/3661/4959/files/SOLAKAKAAX68SE-black.jpg?v=1790157576"
-  },
-  {
-   "brand": "AutoFull",
-   "name": "AutoFull G7 White Ergonomic Gaming Chair",
-   "price": 455.99,
-   "was": 669.99,
-   "off": 32,
-   "url": "https://go.sjv.io/c/8059330/2860735/32662?prodsku=49026125037817&u=https%3A%2F%2Fwww.autofull.com%2Fproducts%2Fautofull-g7-ergonomic-gaming-chair-white&intsrc=APIG_22782",
-   "img": "https://cdn.shopify.com/s/files/1/0303/9805/4531/files/4_e1cc90d2-9b87-4d70-94ab-c78dbe_428b8f84-7358-49ce-ad5c-13e48cef23b5.jpg?v=1777458727"
   },
   {
    "brand": "SOLAKAKA",
@@ -83,6 +65,15 @@
    "img": "https://cdn.shopify.com/s/files/1/0910/3661/4959/files/KI99PRO-White.jpg?v=1751334751"
   },
   {
+   "brand": "AutoFull",
+   "name": "AutoFull M6 Ultra 2.0 Ergonomic Gaming Chair",
+   "price": 569.99,
+   "was": 799.99,
+   "off": 29,
+   "url": "https://go.sjv.io/c/8059330/2860735/32662?prodsku=8877584843001&u=https%3A%2F%2Fwww.autofull.com%2Fproducts%2F%25F0%259F%2594%25A5hot-sale%25F0%259F%2594%25A5-autofull-m6-ultra-gaming-chair&intsrc=APIG_22782",
+   "img": "https://cdn.shopify.com/s/files/1/0303/9805/4531/files/20251008-151910.jpg?v=1759908899"
+  },
+  {
    "brand": "SOLAKAKA",
    "name": "SOLAKAKA A75 Wireless Mechanical Keyboard",
    "price": 59.99,
@@ -117,6 +108,42 @@
    "off": 22,
    "url": "https://solakaka.sjv.io/c/8059330/4088125/59170?prodsku=10406144475439&u=https%3A%2F%2Fsolakaka.com%2Fproducts%2Fsm600-wireless-gaming-mouse&intsrc=APIG_37975",
    "img": "https://cdn.shopify.com/s/files/1/0910/3661/4959/files/SOLAKAKA_SM600_Wireless_Gaming_Mouse.png?v=1776046234"
+  },
+  {
+   "brand": "Satechi",
+   "name": "Slim EX3 Wireless Keyboard",
+   "price": 55.99,
+   "was": 69.99,
+   "off": 20,
+   "url": "https://satechi.pxf.io/c/8059330/3856653/50830?prodsku=8546727723096&u=https%3A%2F%2Fsatechi.com%2Fproducts%2Fslim-ex3-wireless-keyboard&intsrc=APIG_32670",
+   "img": "https://cdn.shopify.com/s/files/1/1520/4366/files/slim-ex3-wireless-keyboard-satechi-853405.webp?v=1766771020"
+  },
+  {
+   "brand": "Satechi",
+   "name": "Slim X3 Bluetooth Backlit Keyboard",
+   "price": 71.99,
+   "was": 89.99,
+   "off": 20,
+   "url": "https://satechi.pxf.io/c/8059330/3856653/50830?prodsku=4853038448728&u=https%3A%2F%2Fsatechi.com%2Fproducts%2Fslim-x3-bluetooth-backlit-keyboard&intsrc=APIG_32670",
+   "img": "https://cdn.shopify.com/s/files/1/1520/4366/products/slim-x3-bluetooth-backlit-keyboard-keyboards-satechi-459071.jpg?v=1762440690"
+  },
+  {
+   "brand": "Satechi",
+   "name": "Slim X1 Bluetooth Backlit Keyboard",
+   "price": 55.99,
+   "was": 69.99,
+   "off": 20,
+   "url": "https://satechi.pxf.io/c/8059330/3856653/50830?prodsku=4852959707224&u=https%3A%2F%2Fsatechi.com%2Fproducts%2Fslim-x1-bluetooth-backlit-keyboard&intsrc=APIG_32670",
+   "img": "https://cdn.shopify.com/s/files/1/1520/4366/products/slim-x1-bluetooth-backlit-keyboard-keyboards-satechi-506228.jpg?v=1762440689"
+  },
+  {
+   "brand": "AutoFull",
+   "name": "AutoFull G7 White Ergonomic Gaming Chair",
+   "price": 569.99,
+   "was": 669.99,
+   "off": 15,
+   "url": "https://go.sjv.io/c/8059330/2860735/32662?prodsku=49026125037817&u=https%3A%2F%2Fwww.autofull.com%2Fproducts%2Fautofull-g7-ergonomic-gaming-chair-white&intsrc=APIG_22782",
+   "img": "https://cdn.shopify.com/s/files/1/0303/9805/4531/files/4_e1cc90d2-9b87-4d70-94ab-c78dbe_428b8f84-7358-49ce-ad5c-13e48cef23b5.jpg?v=1777458727"
   }
  ],
  "games": [
@@ -233,14 +260,6 @@
    "img": "https://cdn.loaded.com/500x706/media/catalog/product/s/i/sims4swe.jpg"
   },
   {
-   "name": "The Sims 4 - Eco Lifestyle PC",
-   "price": 11.59,
-   "was": 45.09,
-   "off": 74,
-   "url": "https://go.loaded.com/c/8059330/1625317/18216?prodsku=TS4ECOLSTPC&u=https%3A%2F%2Fwww.loaded.com%2Fthe-sims-4-eco-lifestyle-origin-pc%3F__currency%3Dusd&intsrc=APIG_12134",
-   "img": "https://cdn.loaded.com/500x706/media/catalog/product/s/i/sims4els.jpg"
-  },
-  {
    "name": "The Sims 4 - Cottage Living PC",
    "price": 12.19,
    "was": 45.09,
@@ -289,6 +308,14 @@
    "img": "https://cdn.loaded.com/500x706/media/catalog/product/n/e/new_project_7__2.jpg"
   },
   {
+   "name": "Assassin's Creed Brotherhood (PC)",
+   "price": 3.59,
+   "was": 16.09,
+   "off": 78,
+   "url": "https://go.loaded.com/c/8059330/1625317/18216?prodsku=3307217926909&u=https%3A%2F%2Fwww.loaded.com%2Fassassin-s-creed-brotherhood-pc%3F__currency%3Dusd&intsrc=APIG_12134",
+   "img": "https://cdn.loaded.com/500x706/media/catalog/product/a/s/assassin_s_creed_brotherhood_pc.png"
+  },
+  {
    "name": "Final Fantasy XIII PC",
    "price": 5.49,
    "was": 14.19,
@@ -325,30 +352,48 @@
   },
   {
    "card": "Xbox",
+   "face": 50,
+   "store": "Kinguin",
+   "usd": 43.43,
+   "approx": true,
+   "off": 13,
+   "url": "https://kinguin.sjv.io/c/8059330/3856237/50048?prodsku=7234&u=https%3A%2F%2Fwww.kinguin.net%2Fen%2Fcategory%2F7234%2Fxbox-live-usd-50-prepaid-card-us%3Fnosalesbooster%3D1%26currency%3DUSD&intsrc=APIG_32658&subId1=site-bf-card-xbox50-kinguin"
+  },
+  {
+   "card": "Xbox",
    "face": 100,
    "store": "Kinguin",
-   "usd": 88.98,
+   "usd": 86.85,
    "approx": true,
-   "off": 11,
+   "off": 13,
    "url": "https://kinguin.sjv.io/c/8059330/3856237/50048?prodsku=19173&u=https%3A%2F%2Fwww.kinguin.net%2Fen%2Fcategory%2F19173%2Fxbox-live-usd-100-prepaid-card-us%3Fnosalesbooster%3D1%26currency%3DUSD&intsrc=APIG_32658&subId1=site-bf-card-xbox100-kinguin"
   },
   {
-   "card": "PlayStation Store",
+   "card": "Xbox",
    "face": 10,
    "store": "Kinguin",
-   "usd": 9.1,
+   "usd": 8.94,
    "approx": true,
-   "off": 9,
-   "url": "https://kinguin.sjv.io/c/8059330/3856237/50048?prodsku=3292&u=https%3A%2F%2Fwww.kinguin.net%2Fen%2Fcategory%2F3292%2Fplaystation-network-card-usd-10-gift-card-us%3Fnosalesbooster%3D1%26currency%3DUSD&intsrc=APIG_32658&subId1=site-bf-card-psn10-kinguin"
+   "off": 11,
+   "url": "https://kinguin.sjv.io/c/8059330/3856237/50048?prodsku=11097&u=https%3A%2F%2Fwww.kinguin.net%2Fen%2Fcategory%2F11097%2Fxbox-live-us-10-usd-prepaid%3Fnosalesbooster%3D1%26currency%3DUSD&intsrc=APIG_32658&subId1=site-bf-card-xbox10-kinguin"
   },
   {
    "card": "PlayStation Store",
    "face": 25,
    "store": "Kinguin",
-   "usd": 22.78,
+   "usd": 22.38,
+   "approx": true,
+   "off": 10,
+   "url": "https://kinguin.sjv.io/c/8059330/3856237/50048?prodsku=51810&u=https%3A%2F%2Fwww.kinguin.net%2Fen%2Fcategory%2F51810%2Fplaystation-network-card-usd-25-gift-card-us%3Fnosalesbooster%3D1%26currency%3DUSD&intsrc=APIG_32658&subId1=site-bf-card-psn25-kinguin"
+  },
+  {
+   "card": "Nintendo eShop",
+   "face": 35,
+   "store": "Gameseal",
+   "usd": 31.68,
    "approx": true,
    "off": 9,
-   "url": "https://kinguin.sjv.io/c/8059330/3856237/50048?prodsku=51810&u=https%3A%2F%2Fwww.kinguin.net%2Fen%2Fcategory%2F51810%2Fplaystation-network-card-usd-25-gift-card-us%3Fnosalesbooster%3D1%26currency%3DUSD&intsrc=APIG_32658&subId1=site-bf-card-psn25-kinguin"
+   "url": "https://impact.gameseal.com/c/8059330/3722709/25825?prodsku=1004&u=https%3A%2F%2Fgameseal.com%2Fnintendo-eshop-card-35-usd-key-united-states%3Fcurrency%3DUSD&intsrc=APIG_29769&subId1=site-bf-card-nintendo35-gameseal"
   },
   {
    "card": "Roblox",
@@ -360,31 +405,13 @@
    "url": "https://impact.gameseal.com/c/8059330/3722709/25825?prodsku=48597&u=https%3A%2F%2Fgameseal.com%2Froblox-card-50-usd-key-united-states%3Fcurrency%3DUSD&intsrc=APIG_29769&subId1=site-bf-card-roblox50-gameseal"
   },
   {
-   "card": "Xbox",
+   "card": "PlayStation Store",
    "face": 10,
    "store": "Kinguin",
-   "usd": 9.27,
+   "usd": 9.19,
    "approx": true,
-   "off": 7,
-   "url": "https://kinguin.sjv.io/c/8059330/3856237/50048?prodsku=11097&u=https%3A%2F%2Fwww.kinguin.net%2Fen%2Fcategory%2F11097%2Fxbox-live-us-10-usd-prepaid%3Fnosalesbooster%3D1%26currency%3DUSD&intsrc=APIG_32658&subId1=site-bf-card-xbox10-kinguin"
-  },
-  {
-   "card": "Xbox",
-   "face": 20,
-   "store": "Kinguin",
-   "usd": 18.87,
-   "approx": true,
-   "off": 6,
-   "url": "https://kinguin.sjv.io/c/8059330/3856237/50048?prodsku=4497&u=https%3A%2F%2Fwww.kinguin.net%2Fen%2Fcategory%2F4497%2Fxbox-live-usd-20-prepaid-card-us%3Fnosalesbooster%3D1%26currency%3DUSD&intsrc=APIG_32658&subId1=site-bf-card-xbox20-kinguin"
-  },
-  {
-   "card": "Xbox",
-   "face": 25,
-   "store": "Kinguin",
-   "usd": 23.55,
-   "approx": true,
-   "off": 6,
-   "url": "https://kinguin.sjv.io/c/8059330/3856237/50048?prodsku=6320&u=https%3A%2F%2Fwww.kinguin.net%2Fen%2Fcategory%2F6320%2Fxbox-live-usd-25-prepaid-card-us%3Fnosalesbooster%3D1%26currency%3DUSD&intsrc=APIG_32658&subId1=site-bf-card-xbox25-kinguin"
+   "off": 8,
+   "url": "https://kinguin.sjv.io/c/8059330/3856237/50048?prodsku=3292&u=https%3A%2F%2Fwww.kinguin.net%2Fen%2Fcategory%2F3292%2Fplaystation-network-card-usd-10-gift-card-us%3Fnosalesbooster%3D1%26currency%3DUSD&intsrc=APIG_32658&subId1=site-bf-card-psn10-kinguin"
   }
  ]
 }
