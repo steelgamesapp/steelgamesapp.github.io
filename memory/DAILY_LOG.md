@@ -1,5 +1,11 @@
 # Daily delta log (newest first, under 10 lines per entry, no secrets: repo is public)
 
+## 2026-12-23
+- Did: daily SEO guide, best Rockstar PC game deals (Dec 23)
+- Changed: guides index, sitemap
+- Decided: none
+- Open: none
+
 ## 2026-12-22
 - Did: daily SEO guide, best Bethesda PC game deals (Dec 22)
 - Changed: guides index, sitemap
