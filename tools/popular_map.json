@@ -35,6 +35,10 @@
 "id": "238634",
 "title": "Ready or Not"
 },
+"1144800": {
+"skip": "free to play",
+"title": "Drop In - VR F2P"
+},
 "1145350": {
 "id": "285827",
 "title": "Hades II"
@@ -106,6 +110,10 @@
 "1304930": {
 "id": "260874",
 "title": "The Outlast Trials"
+},
+"1325860": {
+"skip": "free to play",
+"title": "VTube Studio"
 },
 "1326470": {
 "id": "257621",
@@ -259,6 +267,10 @@
 "id": "286574",
 "title": "Warhammer 40,000: Space Marine 2"
 },
+"218620": {
+"id": "97936",
+"title": "PAYDAY 2"
+},
 "221100": {
 "id": "104077",
 "title": "DayZ"
@@ -331,6 +343,10 @@
 "id": "127266",
 "title": "The Binding of Isaac: Rebirth"
 },
+"2511760": {
+"skip": "free to play",
+"title": "Nothorian"
+},
 "251570": {
 "id": "104051",
 "title": "7 Days to Die"
@@ -378,6 +394,10 @@
 "2807960": {
 "skip": "not on the price API",
 "title": "Battlefield\u2122 6"
+},
+"281990": {
+"id": "151705",
+"title": "Stellaris"
 },
 "2835570": {
 "id": "284618",
@@ -527,6 +547,10 @@
 "id": "147269",
 "title": "The Isle"
 },
+"3764200": {
+"id": "304396",
+"title": "Resident Evil Requiem"
+},
 "377160": {
 "id": "144222",
 "title": "Fallout 4"
@@ -595,6 +619,10 @@
 "skip": "not a game",
 "title": "Steam Machine"
 },
+"4239590": {
+"skip": "free to play",
+"title": "Sword Master Story"
+},
 "4262460": {
 "skip": "free to play",
 "title": "ROB RUN"
@@ -606,6 +634,10 @@
 "431960": {
 "skip": "not on the price API",
 "title": "Wallpaper Engine"
+},
+"4327690": {
+"skip": "adult only",
+"title": "How to Train Your Spirit: The Exorcism of a Busty Ghost"
 },
 "4348910": {
 "id": "334508",
@@ -642,6 +674,14 @@
 "4530370": {
 "id": "333920",
 "title": "Football Manager 27"
+},
+"4738100": {
+"id": "342085",
+"title": "10 Million Pixels"
+},
+"4891740": {
+"skip": "free to play",
+"title": "Bunc\u0103rul"
 },
 "489830": {
 "id": "160759",
@@ -719,13 +759,29 @@
 "skip": "adult only",
 "title": "Hentai Academy: The Last Summer We Lied"
 },
+"5584140": {
+"skip": "not a game",
+"title": "Timefront Demo"
+},
 "5628110": {
 "skip": "free to play",
 "title": "OneShot: The Pancake Episode"
 },
+"5633260": {
+"skip": "free to play",
+"title": "Solitaire After Dark"
+},
+"5656840": {
+"id": "343680",
+"title": "Laruaville 18 Collectors Edition"
+},
 "5656850": {
 "skip": "free to play",
 "title": "Crush Club"
+},
+"5660630": {
+"skip": "adult only",
+"title": "AraratNight"
 },
 "570": {
 "skip": "free to play",
@@ -738,6 +794,10 @@
 "5780980": {
 "id": "343636",
 "title": "Draft Day Sports: College Basketball 27"
+},
+"582010": {
+"id": "189379",
+"title": "MONSTER HUNTER: WORLD"
 },
 "582660": {
 "id": "231604",
@@ -779,6 +839,10 @@
 "id": "175271",
 "title": "Slay the Spire"
 },
+"648800": {
+"id": "187419",
+"title": "Raft"
+},
 "714010": {
 "skip": "free to play",
 "title": "Aimlabs"
@@ -794,6 +858,14 @@
 "739630": {
 "id": "220666",
 "title": "Phasmophobia"
+},
+"766570": {
+"skip": "free to play",
+"title": "Russian Fishing 4"
+},
+"780270": {
+"id": "343359",
+"title": "Brimstone Brawlers"
 },
 "813780": {
 "skip": "not on the price API",
