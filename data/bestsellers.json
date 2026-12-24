@@ -1,5 +1,5 @@
 {
-"updated": "2026-12-23T18:58:25Z",
+"updated": "2026-12-24T00:19:08Z",
 "source": "Amazon Best Sellers: PC Games & Accessories",
 "items": [
 {
@@ -13,21 +13,21 @@
 },
 {
 "rank": 4,
-"asin": "B0F1J12R6N",
-"name": "XBOX Wireless Gaming Controller | Shock Blue | Textured triggers and bumpers, Hybrid D-pad, XBOX Wireless, Bluetooth, USB-C,",
-"short": "XBOX Wireless Gaming Controller Shock Blue",
-"img": "https://images-na.ssl-images-amazon.com/images/I/61RiSsDfveL._AC_SL400_.jpg",
-"url": "https://www.amazon.com/dp/B0F1J12R6N?tag=steelgames-20",
-"kind": "controller"
+"asin": "B0HGR4SDYC",
+"name": "AOC 2.4GHz Wireless Gaming Headset for PS5, PS4, PC, Switch, 45Hr, White | Bluetooth 6.0 Gaming Headphones with Noise Canceli",
+"short": "AOC 2.4GHz Wireless Gaming Headset for PS5",
+"img": "https://images-na.ssl-images-amazon.com/images/I/71HEIZFbBEL._AC_SL400_.jpg",
+"url": "https://www.amazon.com/dp/B0HGR4SDYC?tag=steelgames-20",
+"kind": "headset"
 },
 {
 "rank": 5,
-"asin": "B0HHLTJQCS",
-"name": "AOC 2.4GHz Wireless Gaming Headset for PS5, PS4, PC, Switch, 45Hr, Black | Bluetooth 6.0 Gaming Headphones with Noise Canceli",
-"short": "AOC 2.4GHz Wireless Gaming Headset for PS5",
-"img": "https://images-na.ssl-images-amazon.com/images/I/71-y9dbLpTL._AC_SL400_.jpg",
-"url": "https://www.amazon.com/dp/B0HHLTJQCS?tag=steelgames-20",
-"kind": "headset"
+"asin": "B0DT52LVMS",
+"name": "Xbox Wireless Gaming Controller | Deep Pink | Textured triggers and bumpers, Hybrid D-pad, XBOX Wireless, Bluetooth, USB-C, P",
+"short": "Xbox Wireless Gaming Controller Deep Pink",
+"img": "https://images-na.ssl-images-amazon.com/images/I/61GsffwIkqL._AC_SL400_.jpg",
+"url": "https://www.amazon.com/dp/B0DT52LVMS?tag=steelgames-20",
+"kind": "controller"
 },
 {
 "rank": 7,
@@ -49,21 +49,21 @@
 },
 {
 "rank": 9,
-"asin": "B081415GCS",
-"name": "Logitech G733 Lightspeed Wireless Gaming Headset - Black | Suspension Headband, Blue VO!CE Mic, PRO-G Audio, PC, PS5, PS4, Sw",
-"short": "Logitech G733 Lightspeed Wireless Gaming Headset",
-"img": "https://images-na.ssl-images-amazon.com/images/I/710MzmBFzkL._AC_SL400_.jpg",
-"url": "https://www.amazon.com/dp/B081415GCS?tag=steelgames-20",
-"kind": "headset"
-},
-{
-"rank": 10,
 "asin": "B08SJ5Z8JL",
 "name": "Redragon M612 Wired RGB Optical Gaming Mouse 8000 DPI Remapping Keys | Stable Lag-Free Connection, Redefine Keybinding Macro,",
 "short": "Redragon M612 Wired RGB Optical Gaming Mouse 8000 DPI",
 "img": "https://images-na.ssl-images-amazon.com/images/I/61vF4LdktpL._AC_SL400_.jpg",
 "url": "https://www.amazon.com/dp/B08SJ5Z8JL?tag=steelgames-20",
 "kind": "mouse"
+},
+{
+"rank": 10,
+"asin": "B0C7GW9F88",
+"name": "GameSir G7 SE Wired Controller for Xbox Series X|S, Xbox One & Windows 10/11, Plug and Play Gaming Gamepad with Hall Effect J",
+"short": "GameSir G7 SE Wired Controller for Xbox Series X|S",
+"img": "https://images-na.ssl-images-amazon.com/images/I/51iXILIT27L._AC_SL400_.jpg",
+"url": "https://www.amazon.com/dp/B0C7GW9F88?tag=steelgames-20",
+"kind": "controller"
 },
 {
 "rank": 11,
@@ -76,12 +76,12 @@
 },
 {
 "rank": 12,
-"asin": "B0C7GW9F88",
-"name": "GameSir G7 SE Wired Controller for Xbox Series X|S, Xbox One & Windows 10/11, Plug and Play Gaming Gamepad with Hall Effect J",
-"short": "GameSir G7 SE Wired Controller for Xbox Series X|S",
-"img": "https://images-na.ssl-images-amazon.com/images/I/51iXILIT27L._AC_SL400_.jpg",
-"url": "https://www.amazon.com/dp/B0C7GW9F88?tag=steelgames-20",
-"kind": "controller"
+"asin": "B00YXO5UKY",
+"name": "Turtle Beach Recon 50 Wired Multiplatform Gaming Headset for PS5,  Xbox, PC | PlayStation, PS4, Xbox Series X|S, Xbox One, Mo",
+"short": "Turtle Beach Recon 50 Wired Multiplatform Gaming Headset",
+"img": "https://images-na.ssl-images-amazon.com/images/I/71Exf0FTTjL._AC_SL400_.jpg",
+"url": "https://www.amazon.com/dp/B00YXO5UKY?tag=steelgames-20",
+"kind": "headset"
 },
 {
 "rank": 13,
@@ -94,30 +94,21 @@
 },
 {
 "rank": 14,
-"asin": "B00YXO5UKY",
-"name": "Turtle Beach Recon 50 Wired Multiplatform Gaming Headset for PS5,  Xbox, PC | PlayStation, PS4, Xbox Series X|S, Xbox One, Mo",
-"short": "Turtle Beach Recon 50 Wired Multiplatform Gaming Headset",
-"img": "https://images-na.ssl-images-amazon.com/images/I/71Exf0FTTjL._AC_SL400_.jpg",
-"url": "https://www.amazon.com/dp/B00YXO5UKY?tag=steelgames-20",
+"asin": "B081415GCS",
+"name": "Logitech G733 Lightspeed Wireless Gaming Headset - Black | Suspension Headband, Blue VO!CE Mic, PRO-G Audio, PC, PS5, PS4, Sw",
+"short": "Logitech G733 Lightspeed Wireless Gaming Headset",
+"img": "https://images-na.ssl-images-amazon.com/images/I/710MzmBFzkL._AC_SL400_.jpg",
+"url": "https://www.amazon.com/dp/B081415GCS?tag=steelgames-20",
 "kind": "headset"
 },
 {
-"rank": 15,
+"rank": 16,
 "asin": "B09C13PZX7",
 "name": "Razer Basilisk V3 Customizable RGB Wired Ergonomic Gaming Mouse, Black | Fastest Gaming Mouse Switch, Chroma RGB Lighting, 26",
 "short": "Razer Basilisk V3 Customizable RGB Wired Ergonomic Gaming",
 "img": "https://images-na.ssl-images-amazon.com/images/I/61AcT0ZuO3L._AC_SL400_.jpg",
 "url": "https://www.amazon.com/dp/B09C13PZX7?tag=steelgames-20",
 "kind": "mouse"
-},
-{
-"rank": 16,
-"asin": "B0DR8V899R",
-"name": "8Bitdo Ultimate 2 Wireless Controller for PC, Apple, Steam & Android, Black | TMR Joysticks, Hall/Tactile Triggers, 8Speed 2.",
-"short": "8Bitdo Ultimate 2 Wireless Controller for PC",
-"img": "https://images-na.ssl-images-amazon.com/images/I/718TLhNbG-L._AC_SL400_.jpg",
-"url": "https://www.amazon.com/dp/B0DR8V899R?tag=steelgames-20",
-"kind": "controller"
 },
 {
 "rank": 17,
@@ -138,16 +129,16 @@
 "kind": "mouse"
 },
 {
-"rank": 20,
-"asin": "B0C1GTXY5S",
-"name": "IMYB A36 Gaming Headset with Mic Stereo Headphones for Pc PS5, Xbox | RGB Wired Over-Ear Noise Cancelling for Xbox Series X/S",
-"short": "IMYB A36 Gaming Headset with Mic Stereo Headphones for Pc",
-"img": "https://images-na.ssl-images-amazon.com/images/I/61n3DWmBUTL._AC_SL400_.jpg",
-"url": "https://www.amazon.com/dp/B0C1GTXY5S?tag=steelgames-20",
-"kind": "headset"
+"rank": 19,
+"asin": "B0DR8V899R",
+"name": "8Bitdo Ultimate 2 Wireless Controller for PC, Apple, Steam & Android, Black | TMR Joysticks, Hall/Tactile Triggers, 8Speed 2.",
+"short": "8Bitdo Ultimate 2 Wireless Controller for PC",
+"img": "https://images-na.ssl-images-amazon.com/images/I/718TLhNbG-L._AC_SL400_.jpg",
+"url": "https://www.amazon.com/dp/B0DR8V899R?tag=steelgames-20",
+"kind": "controller"
 },
 {
-"rank": 21,
+"rank": 20,
 "asin": "B0DCBX86VD",
 "name": "Face Cushion Pad for Meta Quest 2 VR Facial Interface Replacement PU Leather Foam for Oculus Quest 2 Vr Cover",
 "short": "Face Cushion Pad for Meta Quest 2 VR Facial Interface",
@@ -156,13 +147,22 @@
 "kind": "gear"
 },
 {
+"rank": 21,
+"asin": "B0C1GTXY5S",
+"name": "IMYB A36 Gaming Headset with Mic Stereo Headphones for Pc PS5, Xbox | RGB Wired Over-Ear Noise Cancelling for Xbox Series X/S",
+"short": "IMYB A36 Gaming Headset with Mic Stereo Headphones for Pc",
+"img": "https://images-na.ssl-images-amazon.com/images/I/61n3DWmBUTL._AC_SL400_.jpg",
+"url": "https://www.amazon.com/dp/B0C1GTXY5S?tag=steelgames-20",
+"kind": "headset"
+},
+{
 "rank": 22,
-"asin": "B07TVK8WJP",
-"name": "Gaming Keyboard and Mouse and Mouse pad and Gaming Headset, Wired LED RGB Backlight Bundle for PC Gamers and Xbox and PS4 Use",
-"short": "Gaming Keyboard and Mouse and Mouse pad and Gaming Headset",
-"img": "https://images-na.ssl-images-amazon.com/images/I/71S-pQNQyIL._AC_SL400_.jpg",
-"url": "https://www.amazon.com/dp/B07TVK8WJP?tag=steelgames-20",
-"kind": "pad"
+"asin": "B092CRH1RX",
+"name": "Logitech G502 X Lightspeed Wireless Gaming Mouse for PC/MacOS - Black | Wireless mouse with optical switches, 13 buttons, <14",
+"short": "Logitech G502 X Lightspeed Wireless Gaming Mouse for",
+"img": "https://images-na.ssl-images-amazon.com/images/I/61eq3HKPzzL._AC_SL400_.jpg",
+"url": "https://www.amazon.com/dp/B092CRH1RX?tag=steelgames-20",
+"kind": "mouse"
 },
 {
 "rank": 23,
@@ -175,24 +175,6 @@
 },
 {
 "rank": 24,
-"asin": "B09738CV2G",
-"name": "Elgato Stream Deck MK.2 Studio Controller, 15 Macro Keys | Trigger actions in OBS, Twitch, YouTube and more, Visual feedback,",
-"short": "Elgato Stream Deck MK.2 Studio Controller",
-"img": "https://images-na.ssl-images-amazon.com/images/I/61gtdFnK+UL._AC_SL400_.jpg",
-"url": "https://www.amazon.com/dp/B09738CV2G?tag=steelgames-20",
-"kind": "controller"
-},
-{
-"rank": 25,
-"asin": "B092CRH1RX",
-"name": "Logitech G502 X Lightspeed Wireless Gaming Mouse for PC/MacOS - Black | Wireless mouse with optical switches, 13 buttons, <14",
-"short": "Logitech G502 X Lightspeed Wireless Gaming Mouse for",
-"img": "https://images-na.ssl-images-amazon.com/images/I/61eq3HKPzzL._AC_SL400_.jpg",
-"url": "https://www.amazon.com/dp/B092CRH1RX?tag=steelgames-20",
-"kind": "mouse"
-},
-{
-"rank": 26,
 "asin": "B07NSSPV9S",
 "name": "Logitech G703 Lightspeed Wireless Gaming Mouse, Hero 25K Sensor - Black | Lightweight Gaming Mouse, PowerPlay Compatible, Lig",
 "short": "Logitech G703 Lightspeed Wireless Gaming Mouse",
@@ -201,21 +183,39 @@
 "kind": "mouse"
 },
 {
+"rank": 25,
+"asin": "B0FMYGPSP8",
+"name": "EasySMX X05Pro Wireless Gaming Controller for PC, Switch, Android/iOS | Hall Effect Joysticks, Ultra-Quiet Buttons, 2-Stage T",
+"short": "EasySMX X05Pro Wireless Gaming Controller for PC",
+"img": "https://images-na.ssl-images-amazon.com/images/I/71mZ9BA6hpL._AC_SL400_.jpg",
+"url": "https://www.amazon.com/dp/B0FMYGPSP8?tag=steelgames-20",
+"kind": "controller"
+},
+{
+"rank": 26,
+"asin": "B09738CV2G",
+"name": "Elgato Stream Deck MK.2 Studio Controller, 15 Macro Keys | Trigger actions in OBS, Twitch, YouTube and more, Visual feedback,",
+"short": "Elgato Stream Deck MK.2 Studio Controller",
+"img": "https://images-na.ssl-images-amazon.com/images/I/61gtdFnK+UL._AC_SL400_.jpg",
+"url": "https://www.amazon.com/dp/B09738CV2G?tag=steelgames-20",
+"kind": "controller"
+},
+{
 "rank": 27,
-"asin": "B0CSY8PD63",
-"name": "BOBOVR S3 Pro Battery Strap Accessories,Head Air Cooling System and 10000mah Hot-swappable Battery Pack,Compatible with Meta",
-"short": "BOBOVR S3 Pro Battery Strap Accessories,Head Air Cooling",
-"img": "https://images-na.ssl-images-amazon.com/images/I/71WIeOVkQyL._AC_SL400_.jpg",
-"url": "https://www.amazon.com/dp/B0CSY8PD63?tag=steelgames-20",
-"kind": "gear"
+"asin": "B07TVK8WJP",
+"name": "Gaming Keyboard and Mouse and Mouse pad and Gaming Headset, Wired LED RGB Backlight Bundle for PC Gamers and Xbox and PS4 Use",
+"short": "Gaming Keyboard and Mouse and Mouse pad and Gaming Headset",
+"img": "https://images-na.ssl-images-amazon.com/images/I/71S-pQNQyIL._AC_SL400_.jpg",
+"url": "https://www.amazon.com/dp/B07TVK8WJP?tag=steelgames-20",
+"kind": "pad"
 },
 {
 "rank": 28,
-"asin": "B0DB7ZW7J4",
-"name": "Logitech G Astro A50 Multi-Platform Wireless Gaming Headset - Black | for PS5, Xbox, PC: PLAYSYNC Audio Switcher, <16 bit/48k",
-"short": "Logitech G Astro A50 Multi-Platform Wireless Gaming Headset",
-"img": "https://images-na.ssl-images-amazon.com/images/I/71IT1Tx3OWL._AC_SL400_.jpg",
-"url": "https://www.amazon.com/dp/B0DB7ZW7J4?tag=steelgames-20",
+"asin": "B0CW34HBKZ",
+"name": "Logitech G Pro X SE Wired Gaming Headset Blue VO!CE Detachable Mic - Black | Wired Headset with mic Featuring DTS 7.1, 50 mm",
+"short": "Logitech G Pro X SE Wired Gaming Headset Blue VO!CE",
+"img": "https://images-na.ssl-images-amazon.com/images/I/71IL4SsThNL._AC_SL400_.jpg",
+"url": "https://www.amazon.com/dp/B0CW34HBKZ?tag=steelgames-20",
 "kind": "headset"
 }
 ]
