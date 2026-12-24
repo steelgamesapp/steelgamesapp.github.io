@@ -1,5 +1,5 @@
 {
-"updated": "2026-12-24T08:49:02Z",
+"updated": "2026-12-24T17:15:20Z",
 "source": "Amazon Best Sellers: PC Games & Accessories",
 "items": [
 {
@@ -121,21 +121,21 @@
 },
 {
 "rank": 18,
-"asin": "B0DR8V899R",
-"name": "8Bitdo Ultimate 2 Wireless Controller for PC, Apple, Steam & Android, Black | TMR Joysticks, Hall/Tactile Triggers, 8Speed 2.",
-"short": "8Bitdo Ultimate 2 Wireless Controller for PC",
-"img": "https://images-na.ssl-images-amazon.com/images/I/718TLhNbG-L._AC_SL400_.jpg",
-"url": "https://www.amazon.com/dp/B0DR8V899R?tag=steelgames-20",
-"kind": "controller"
-},
-{
-"rank": 19,
 "asin": "B0G12HGHGM",
 "name": "Logitech G PRO X2 SUPERSTRIKE Wireless Gaming Mouse - Black/White | Customizable Rapid Trigger Magnetic Analog Switches, Adju",
 "short": "Logitech G PRO X2 SUPERSTRIKE Wireless Gaming Mouse",
 "img": "https://images-na.ssl-images-amazon.com/images/I/51+51Ur4jzL._AC_SL400_.jpg",
 "url": "https://www.amazon.com/dp/B0G12HGHGM?tag=steelgames-20",
 "kind": "mouse"
+},
+{
+"rank": 19,
+"asin": "B0DR8V899R",
+"name": "8Bitdo Ultimate 2 Wireless Controller for PC, Apple, Steam & Android, Black | TMR Joysticks, Hall/Tactile Triggers, 8Speed 2.",
+"short": "8Bitdo Ultimate 2 Wireless Controller for PC",
+"img": "https://images-na.ssl-images-amazon.com/images/I/718TLhNbG-L._AC_SL400_.jpg",
+"url": "https://www.amazon.com/dp/B0DR8V899R?tag=steelgames-20",
+"kind": "controller"
 },
 {
 "rank": 20,
