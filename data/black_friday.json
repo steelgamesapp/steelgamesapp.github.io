@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-24T01:32:04Z",
+ "updated": "2026-12-24T10:30:47Z",
  "gear": [
   {
    "brand": "Satechi",
@@ -120,21 +120,21 @@
   },
   {
    "brand": "Satechi",
-   "name": "Slim X3 Bluetooth Backlit Keyboard",
-   "price": 71.99,
-   "was": 89.99,
-   "off": 20,
-   "url": "https://satechi.pxf.io/c/8059330/3856653/50830?prodsku=4853038448728&u=https%3A%2F%2Fsatechi.com%2Fproducts%2Fslim-x3-bluetooth-backlit-keyboard&intsrc=APIG_32670",
-   "img": "https://cdn.shopify.com/s/files/1/1520/4366/products/slim-x3-bluetooth-backlit-keyboard-keyboards-satechi-459071.jpg?v=1762440690"
-  },
-  {
-   "brand": "Satechi",
    "name": "Slim X1 Bluetooth Backlit Keyboard",
    "price": 55.99,
    "was": 69.99,
    "off": 20,
    "url": "https://satechi.pxf.io/c/8059330/3856653/50830?prodsku=4852959707224&u=https%3A%2F%2Fsatechi.com%2Fproducts%2Fslim-x1-bluetooth-backlit-keyboard&intsrc=APIG_32670",
    "img": "https://cdn.shopify.com/s/files/1/1520/4366/products/slim-x1-bluetooth-backlit-keyboard-keyboards-satechi-506228.jpg?v=1762440689"
+  },
+  {
+   "brand": "Satechi",
+   "name": "Slim X3 Bluetooth Backlit Keyboard",
+   "price": 71.99,
+   "was": 89.99,
+   "off": 20,
+   "url": "https://satechi.pxf.io/c/8059330/3856653/50830?prodsku=4853038448728&u=https%3A%2F%2Fsatechi.com%2Fproducts%2Fslim-x3-bluetooth-backlit-keyboard&intsrc=APIG_32670",
+   "img": "https://cdn.shopify.com/s/files/1/1520/4366/products/slim-x3-bluetooth-backlit-keyboard-keyboards-satechi-459071.jpg?v=1762440690"
   },
   {
    "brand": "AutoFull",
@@ -276,6 +276,14 @@
    "img": "https://cdn.loaded.com/500x706/media/catalog/product/s/i/sims4swe.jpg"
   },
   {
+   "name": "The Sims 4 - Eco Lifestyle PC",
+   "price": 11.59,
+   "was": 45.09,
+   "off": 74,
+   "url": "https://go.loaded.com/c/8059330/1625317/18216?prodsku=TS4ECOLSTPC&u=https%3A%2F%2Fwww.loaded.com%2Fthe-sims-4-eco-lifestyle-origin-pc%3F__currency%3Dusd&intsrc=APIG_12134",
+   "img": "https://cdn.loaded.com/500x706/media/catalog/product/s/i/sims4els.jpg"
+  },
+  {
    "name": "The Sims 4 - Cottage Living PC",
    "price": 12.19,
    "was": 45.09,
@@ -330,14 +338,6 @@
    "off": 78,
    "url": "https://go.loaded.com/c/8059330/1625317/18216?prodsku=3307217926909&u=https%3A%2F%2Fwww.loaded.com%2Fassassin-s-creed-brotherhood-pc%3F__currency%3Dusd&intsrc=APIG_12134",
    "img": "https://cdn.loaded.com/500x706/media/catalog/product/a/s/assassin_s_creed_brotherhood_pc.png"
-  },
-  {
-   "name": "Final Fantasy III PC",
-   "price": 5.49,
-   "was": 14.19,
-   "off": 61,
-   "url": "https://go.loaded.com/c/8059330/1625317/18216?prodsku=FINALFANT3PC&u=https%3A%2F%2Fwww.loaded.com%2Ffinal-fantasy-3-pc-steam%3F__currency%3Dusd&intsrc=APIG_12134",
-   "img": "https://cdn.loaded.com/500x706/media/catalog/product/f/f/ffcover_1_.jpg"
   }
  ],
  "cards": [
@@ -345,28 +345,37 @@
    "card": "Nintendo eShop",
    "face": 10,
    "store": "Kinguin",
-   "usd": 8.35,
+   "usd": 8.41,
    "approx": true,
-   "off": 17,
+   "off": 16,
    "url": "https://kinguin.sjv.io/c/8059330/3856237/50048?prodsku=3926&u=https%3A%2F%2Fwww.kinguin.net%2Fen%2Fcategory%2F3926%2Fnintendo-eshop-prepaid-card-usd-10-us-key%3Fnosalesbooster%3D1%26currency%3DUSD&intsrc=APIG_32658&subId1=site-bf-card-nintendo10-kinguin"
   },
   {
    "card": "Xbox",
    "face": 100,
    "store": "Kinguin",
-   "usd": 86.54,
+   "usd": 88.49,
    "approx": true,
-   "off": 13,
+   "off": 12,
    "url": "https://kinguin.sjv.io/c/8059330/3856237/50048?prodsku=19173&u=https%3A%2F%2Fwww.kinguin.net%2Fen%2Fcategory%2F19173%2Fxbox-live-usd-100-prepaid-card-us%3Fnosalesbooster%3D1%26currency%3DUSD&intsrc=APIG_32658&subId1=site-bf-card-xbox100-kinguin"
   },
   {
-   "card": "PlayStation Store",
-   "face": 25,
+   "card": "Xbox",
+   "face": 50,
    "store": "Kinguin",
-   "usd": 22.21,
+   "usd": 44.36,
    "approx": true,
    "off": 11,
-   "url": "https://kinguin.sjv.io/c/8059330/3856237/50048?prodsku=51810&u=https%3A%2F%2Fwww.kinguin.net%2Fen%2Fcategory%2F51810%2Fplaystation-network-card-usd-25-gift-card-us%3Fnosalesbooster%3D1%26currency%3DUSD&intsrc=APIG_32658&subId1=site-bf-card-psn25-kinguin"
+   "url": "https://kinguin.sjv.io/c/8059330/3856237/50048?prodsku=7234&u=https%3A%2F%2Fwww.kinguin.net%2Fen%2Fcategory%2F7234%2Fxbox-live-usd-50-prepaid-card-us%3Fnosalesbooster%3D1%26currency%3DUSD&intsrc=APIG_32658&subId1=site-bf-card-xbox50-kinguin"
+  },
+  {
+   "card": "PlayStation Store",
+   "face": 10,
+   "store": "Kinguin",
+   "usd": 9.1,
+   "approx": true,
+   "off": 9,
+   "url": "https://kinguin.sjv.io/c/8059330/3856237/50048?prodsku=3292&u=https%3A%2F%2Fwww.kinguin.net%2Fen%2Fcategory%2F3292%2Fplaystation-network-card-usd-10-gift-card-us%3Fnosalesbooster%3D1%26currency%3DUSD&intsrc=APIG_32658&subId1=site-bf-card-psn10-kinguin"
   },
   {
    "card": "Xbox",
@@ -388,15 +397,6 @@
   },
   {
    "card": "PlayStation Store",
-   "face": 10,
-   "store": "Kinguin",
-   "usd": 9.19,
-   "approx": true,
-   "off": 8,
-   "url": "https://kinguin.sjv.io/c/8059330/3856237/50048?prodsku=3292&u=https%3A%2F%2Fwww.kinguin.net%2Fen%2Fcategory%2F3292%2Fplaystation-network-card-usd-10-gift-card-us%3Fnosalesbooster%3D1%26currency%3DUSD&intsrc=APIG_32658&subId1=site-bf-card-psn10-kinguin"
-  },
-  {
-   "card": "PlayStation Store",
    "face": 100,
    "store": "Kinguin",
    "usd": 92.1,
@@ -408,7 +408,7 @@
    "card": "Xbox",
    "face": 10,
    "store": "Kinguin",
-   "usd": 9.2,
+   "usd": 9.24,
    "approx": true,
    "off": 8,
    "url": "https://kinguin.sjv.io/c/8059330/3856237/50048?prodsku=11097&u=https%3A%2F%2Fwww.kinguin.net%2Fen%2Fcategory%2F11097%2Fxbox-live-us-10-usd-prepaid%3Fnosalesbooster%3D1%26currency%3DUSD&intsrc=APIG_32658&subId1=site-bf-card-xbox10-kinguin"
