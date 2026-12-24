@@ -279,6 +279,10 @@
 "id": "321091",
 "title": "DUNGEON ARTIFACT"
 },
+"216150": {
+"skip": "free to play",
+"title": "MapleStory"
+},
 "2183900": {
 "id": "286574",
 "title": "Warhammer 40,000: Space Marine 2"
@@ -487,6 +491,10 @@
 "id": "329877",
 "title": "Crimson Desert Enhanced"
 },
+"3354280": {
+"skip": "adult only",
+"title": "MonGirl Conquest"
+},
 "3393110": {
 "skip": "free to play",
 "title": "AION 2"
@@ -559,6 +567,10 @@
 "id": "144565",
 "title": "Dark Souls III"
 },
+"3751260": {
+"id": "321197",
+"title": "The Blood of Dawnwalker"
+},
 "376210": {
 "id": "147269",
 "title": "The Isle"
@@ -598,6 +610,10 @@
 "4019220": {
 "id": "331996",
 "title": "Dressmaker"
+},
+"4078430": {
+"id": "321328",
+"title": "STAR WARS: Galactic Racer"
 },
 "4080220": {
 "id": "327581",
@@ -711,6 +727,14 @@
 "skip": "free to play",
 "title": "raythm"
 },
+"4979060": {
+"skip": "free to play",
+"title": "END_LINE_65"
+},
+"5099290": {
+"id": "337951",
+"title": "Dub Night Live"
+},
 "5099520": {
 "skip": "free to play",
 "title": "TASK BAR & DRAGONS"
@@ -722,6 +746,10 @@
 "5177950": {
 "skip": "not a game",
 "title": "SUMO: Supporter Pack"
+},
+"5194380": {
+"skip": "free to play",
+"title": "FLATBED"
 },
 "5246700": {
 "id": "342670",
@@ -735,6 +763,10 @@
 "id": "340788",
 "title": "Dirt Town"
 },
+"5319540": {
+"skip": "adult only",
+"title": "Sweet Hanfu"
+},
 "5335510": {
 "id": "334599",
 "title": "Moon Sweepers"
@@ -746,6 +778,14 @@
 "5403550": {
 "skip": "free to play",
 "title": "Runemoor"
+},
+"5416430": {
+"id": "336874",
+"title": "The Heros Legacy"
+},
+"5458740": {
+"id": "342087",
+"title": "DataCenter Tycoon"
 },
 "5480770": {
 "id": "342259",
@@ -787,6 +827,14 @@
 "skip": "not a game",
 "title": "Timefront Demo"
 },
+"5602400": {
+"skip": "adult only",
+"title": "Your Lovely Legs"
+},
+"5624770": {
+"id": "343772",
+"title": "Politics Tycoon: Corrupt State"
+},
 "5628110": {
 "skip": "free to play",
 "title": "OneShot: The Pancake Episode"
@@ -811,9 +859,17 @@
 "skip": "adult only",
 "title": "AraratNight"
 },
+"5689490": {
+"skip": "adult only",
+"title": "Sexy Alchemy: Her Private Collection"
+},
 "570": {
 "skip": "free to play",
 "title": "Dota 2"
+},
+"5774950": {
+"id": "343771",
+"title": "Promise Everything"
 },
 "578080": {
 "skip": "free to play",
@@ -822,6 +878,10 @@
 "5780980": {
 "id": "343636",
 "title": "Draft Day Sports: College Basketball 27"
+},
+"5797700": {
+"skip": "free to play",
+"title": "Sigil Wright"
 },
 "582010": {
 "id": "189379",
@@ -846,6 +906,10 @@
 "5899740": {
 "skip": "not a game",
 "title": "Dungeons of Eternity - Nova Supporter Bundle"
+},
+"5901550": {
+"skip": "not a game",
+"title": "\u3059\u3070\u3089\u3057\u304d\u3053\u306e\u7570\u754c\u3078 Demo"
 },
 "590830": {
 "skip": "free to play",
