@@ -1,5 +1,5 @@
 {
-"updated": "2026-12-25T05:56:28Z",
+"updated": "2026-12-25T13:41:36Z",
 "source": "Amazon Best Sellers: PC Games & Accessories",
 "items": [
 {
@@ -58,21 +58,21 @@
 },
 {
 "rank": 11,
-"asin": "B081415GCS",
-"name": "Logitech G733 Lightspeed Wireless Gaming Headset - Black | Suspension Headband, Blue VO!CE Mic, PRO-G Audio, PC, PS5, PS4, Sw",
-"short": "Logitech G733 Lightspeed Wireless Gaming Headset",
-"img": "https://images-na.ssl-images-amazon.com/images/I/710MzmBFzkL._AC_SL400_.jpg",
-"url": "https://www.amazon.com/dp/B081415GCS?tag=steelgames-20",
-"kind": "headset"
-},
-{
-"rank": 12,
 "asin": "B08SJ5Z8JL",
 "name": "Redragon M612 Wired RGB Optical Gaming Mouse 8000 DPI Remapping Keys | Stable Lag-Free Connection, Redefine Keybinding Macro,",
 "short": "Redragon M612 Wired RGB Optical Gaming Mouse 8000 DPI",
 "img": "https://images-na.ssl-images-amazon.com/images/I/61vF4LdktpL._AC_SL400_.jpg",
 "url": "https://www.amazon.com/dp/B08SJ5Z8JL?tag=steelgames-20",
 "kind": "mouse"
+},
+{
+"rank": 12,
+"asin": "B081415GCS",
+"name": "Logitech G733 Lightspeed Wireless Gaming Headset - Black | Suspension Headband, Blue VO!CE Mic, PRO-G Audio, PC, PS5, PS4, Sw",
+"short": "Logitech G733 Lightspeed Wireless Gaming Headset",
+"img": "https://images-na.ssl-images-amazon.com/images/I/710MzmBFzkL._AC_SL400_.jpg",
+"url": "https://www.amazon.com/dp/B081415GCS?tag=steelgames-20",
+"kind": "headset"
 },
 {
 "rank": 13,
