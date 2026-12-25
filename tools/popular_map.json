@@ -779,6 +779,10 @@
 "skip": "adult only",
 "title": "BunnyGalSanta"
 },
+"5053720": {
+"skip": "adult only",
+"title": "My Naughty Nun: Forbidden Confession"
+},
 "5094770": {
 "skip": "free to play",
 "title": "Golf Orbit"
@@ -838,6 +842,10 @@
 "5416430": {
 "id": "336874",
 "title": "The Heros Legacy"
+},
+"5429600": {
+"skip": "adult only",
+"title": "Sea Adventure"
 },
 "5448380": {
 "skip": "adult only",
@@ -1007,9 +1015,17 @@
 "skip": "not a game",
 "title": "Afterlight: Wild Paper Autobattler Demo"
 },
+"5867140": {
+"skip": "not a game",
+"title": "NoBody Found Demo"
+},
 "5880660": {
 "skip": "not a game",
 "title": "OverlayBoard - Daily Flow"
+},
+"5899660": {
+"skip": "not a game",
+"title": "\u5c0f\u591c\u602a\u5947\u7269\u8bed\u8ffd\u52a0\u8089\u9e3d\u6a21\u5f0f\uff1a\u767e\u591c\u5f02\u95fb"
 },
 "5899740": {
 "skip": "not a game",
