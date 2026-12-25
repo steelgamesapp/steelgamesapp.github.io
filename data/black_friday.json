@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-25T10:42:09Z",
+ "updated": "2026-12-25T18:46:49Z",
  "gear": [
   {
    "brand": "Satechi",
@@ -236,6 +236,14 @@
    "img": "https://cdn.loaded.com/500x706/media/catalog/product/s/i/silent_hill-_townfall_pc.png"
   },
   {
+   "name": "Assassin's Creed Unity PC",
+   "price": 6.29,
+   "was": 51.59,
+   "off": 88,
+   "url": "https://go.loaded.com/c/8059330/1625317/18216?prodsku=3307215786178&u=https%3A%2F%2Fwww.loaded.com%2Fassassin-s-creed-unity-pc-cd-key-uplay%3F__currency%3Dusd&intsrc=APIG_12134",
+   "img": "https://cdn.loaded.com/500x706/media/catalog/product/3/3/3307215786178.jpg"
+  },
+  {
    "name": "Minecraft Legends PC - Windows (WW)",
    "price": 2.59,
    "was": 45.29,
@@ -276,14 +284,6 @@
    "img": "https://cdn.loaded.com/500x706/media/catalog/product/h/e/helldivers_2_wings_of_ann.png"
   },
   {
-   "name": "ELDEN RING NIGHTREIGN PC (North America)",
-   "price": 25.79,
-   "was": 39.99,
-   "off": 36,
-   "url": "https://go.loaded.com/c/8059330/1625317/18216?prodsku=ELDRNRNPC_USROW&u=https%3A%2F%2Fwww.loaded.com%2Felden-ring-nightreign-pc-us-mexico-steam%3F__currency%3Dusd&intsrc=APIG_12134",
-   "img": "https://cdn.loaded.com/500x706/media/catalog/product/e/l/elden_ring_nightreign_pc_1.png"
-  },
-  {
    "name": "ARC Raiders PC",
    "price": 29.99,
    "was": 39.99,
@@ -293,9 +293,9 @@
   },
   {
    "name": "Minecraft: Java & Bedrock Edition PC (WW)",
-   "price": 10.29,
+   "price": 11.59,
    "was": 32.19,
-   "off": 68,
+   "off": 64,
    "url": "https://go.loaded.com/c/8059330/1625317/18216?prodsku=MNCJBEPC_WW&u=https%3A%2F%2Fwww.loaded.com%2Fminecraft-java-bedrock-edition-pc-ww%3F__currency%3Dusd&intsrc=APIG_12134",
    "img": "https://cdn.loaded.com/500x706/media/catalog/product/n/e/new_project_88__2_1.jpg"
   },
@@ -344,11 +344,20 @@
   {
    "card": "Nintendo eShop",
    "face": 10,
-   "store": "Gameseal",
-   "usd": 8.74,
+   "store": "Kinguin",
+   "usd": 8.67,
    "approx": true,
    "off": 13,
-   "url": "https://impact.gameseal.com/c/8059330/3722709/25825?prodsku=1002&u=https%3A%2F%2Fgameseal.com%2Fnintendo-eshop-card-10-usd-key-united-states%3Fcurrency%3DUSD&intsrc=APIG_29769&subId1=site-bf-card-nintendo10-gameseal"
+   "url": "https://kinguin.sjv.io/c/8059330/3856237/50048?prodsku=3926&u=https%3A%2F%2Fwww.kinguin.net%2Fen%2Fcategory%2F3926%2Fnintendo-eshop-prepaid-card-usd-10-us-key%3Fnosalesbooster%3D1%26currency%3DUSD&intsrc=APIG_32658&subId1=site-bf-card-nintendo10-kinguin"
+  },
+  {
+   "card": "PlayStation Store",
+   "face": 75,
+   "store": "Kinguin",
+   "usd": 66.61,
+   "approx": true,
+   "off": 11,
+   "url": "https://kinguin.sjv.io/c/8059330/3856237/50048?prodsku=41259&u=https%3A%2F%2Fwww.kinguin.net%2Fen%2Fcategory%2F41259%2Fplaystation-network-card-usd-75-gift-card-us%3Fnosalesbooster%3D1%26currency%3DUSD&intsrc=APIG_32658&subId1=site-bf-card-psn75-kinguin"
   },
   {
    "card": "Nintendo eShop",
@@ -358,6 +367,24 @@
    "approx": true,
    "off": 11,
    "url": "https://impact.gameseal.com/c/8059330/3722709/25825?prodsku=31772&u=https%3A%2F%2Fgameseal.com%2Fnintendo-eshop-card-70-usd-key-united-states%3Fcurrency%3DUSD&intsrc=APIG_29769&subId1=site-bf-card-nintendo70-gameseal"
+  },
+  {
+   "card": "Xbox",
+   "face": 15,
+   "store": "Kinguin",
+   "usd": 13.68,
+   "approx": true,
+   "off": 9,
+   "url": "https://kinguin.sjv.io/c/8059330/3856237/50048?prodsku=6319&u=https%3A%2F%2Fwww.kinguin.net%2Fen%2Fcategory%2F6319%2Fxbox-live-usd-15-prepaid-card-us%3Fnosalesbooster%3D1%26currency%3DUSD&intsrc=APIG_32658&subId1=site-bf-card-xbox15-kinguin"
+  },
+  {
+   "card": "Xbox",
+   "face": 50,
+   "store": "Kinguin",
+   "usd": 45.58,
+   "approx": true,
+   "off": 9,
+   "url": "https://kinguin.sjv.io/c/8059330/3856237/50048?prodsku=7234&u=https%3A%2F%2Fwww.kinguin.net%2Fen%2Fcategory%2F7234%2Fxbox-live-usd-50-prepaid-card-us%3Fnosalesbooster%3D1%26currency%3DUSD&intsrc=APIG_32658&subId1=site-bf-card-xbox50-kinguin"
   },
   {
    "card": "Roblox",
@@ -370,15 +397,6 @@
   },
   {
    "card": "PlayStation Store",
-   "face": 75,
-   "store": "Kinguin",
-   "usd": 68.9,
-   "approx": true,
-   "off": 8,
-   "url": "https://kinguin.sjv.io/c/8059330/3856237/50048?prodsku=41259&u=https%3A%2F%2Fwww.kinguin.net%2Fen%2Fcategory%2F41259%2Fplaystation-network-card-usd-75-gift-card-us%3Fnosalesbooster%3D1%26currency%3DUSD&intsrc=APIG_32658&subId1=site-bf-card-psn75-kinguin"
-  },
-  {
-   "card": "PlayStation Store",
    "face": 10,
    "store": "Kinguin",
    "usd": 9.3,
@@ -387,31 +405,13 @@
    "url": "https://kinguin.sjv.io/c/8059330/3856237/50048?prodsku=3292&u=https%3A%2F%2Fwww.kinguin.net%2Fen%2Fcategory%2F3292%2Fplaystation-network-card-usd-10-gift-card-us%3Fnosalesbooster%3D1%26currency%3DUSD&intsrc=APIG_32658&subId1=site-bf-card-psn10-kinguin"
   },
   {
-   "card": "Xbox",
-   "face": 10,
-   "store": "Kinguin",
-   "usd": 9.44,
-   "approx": true,
-   "off": 6,
-   "url": "https://kinguin.sjv.io/c/8059330/3856237/50048?prodsku=11097&u=https%3A%2F%2Fwww.kinguin.net%2Fen%2Fcategory%2F11097%2Fxbox-live-us-10-usd-prepaid%3Fnosalesbooster%3D1%26currency%3DUSD&intsrc=APIG_32658&subId1=site-bf-card-xbox10-kinguin"
-  },
-  {
-   "card": "Nintendo eShop",
-   "face": 20,
-   "store": "Loaded",
-   "usd": 18.79,
-   "approx": false,
-   "off": 6,
-   "url": "https://go.loaded.com/c/8059330/1625317/18216?prodsku=NES20USD&u=https%3A%2F%2Fwww.loaded.com%2Fnintendo-eshop-card-20-usd%3F__currency%3Dusd&intsrc=APIG_12134&subId1=site-bf-card-nintendo20-loaded"
-  },
-  {
-   "card": "Nintendo eShop",
+   "card": "PlayStation Store",
    "face": 50,
-   "store": "Loaded",
-   "usd": 46.99,
-   "approx": false,
-   "off": 6,
-   "url": "https://go.loaded.com/c/8059330/1625317/18216?prodsku=NESC50USD&u=https%3A%2F%2Fwww.loaded.com%2Fnintendo-eshop-card-50-usd%3F__currency%3Dusd&intsrc=APIG_12134&subId1=site-bf-card-nintendo50-loaded"
+   "store": "Kinguin",
+   "usd": 46.56,
+   "approx": true,
+   "off": 7,
+   "url": "https://kinguin.sjv.io/c/8059330/3856237/50048?prodsku=1970&u=https%3A%2F%2Fwww.kinguin.net%2Fen%2Fcategory%2F1970%2Fplaystation-network-card-usd-50-gift-card-us%3Fnosalesbooster%3D1%26currency%3DUSD&intsrc=APIG_32658&subId1=site-bf-card-psn50-kinguin"
   }
  ]
 }
