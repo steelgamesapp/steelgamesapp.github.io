@@ -375,6 +375,10 @@
 "id": "269809",
 "title": "Call of Duty: Modern Warfare III"
 },
+"2520800": {
+"skip": "not a game",
+"title": "Mist & Steel: Origins Demo"
+},
 "252490": {
 "id": "104006",
 "title": "Rust"
@@ -382,6 +386,10 @@
 "252950": {
 "skip": "not on the price API",
 "title": "Rocket League\u00ae"
+},
+"2584990": {
+"skip": "free to play",
+"title": "Shadowverse: Worlds Beyond"
 },
 "261550": {
 "id": "212595",
@@ -563,6 +571,10 @@
 "skip": "free to play",
 "title": "TBH: Task Bar Hero"
 },
+"3734220": {
+"id": "341087",
+"title": "Guns of Eschaton"
+},
 "374320": {
 "id": "144565",
 "title": "Dark Souls III"
@@ -582,6 +594,10 @@
 "377160": {
 "id": "144222",
 "title": "Fallout 4"
+},
+"3797790": {
+"id": "341892",
+"title": "Abyssal Lapidary"
 },
 "381210": {
 "id": "152058",
@@ -711,6 +727,10 @@
 "id": "342085",
 "title": "10 Million Pixels"
 },
+"4754730": {
+"skip": "adult only",
+"title": "Cypris"
+},
 "4891740": {
 "skip": "free to play",
 "title": "Bunc\u0103rul"
@@ -718,6 +738,10 @@
 "489830": {
 "id": "160759",
 "title": "The Elder Scrolls V: Skyrim Special Edition"
+},
+"4912320": {
+"id": "334854",
+"title": "Forturia: Trade Route Pioneers"
 },
 "4935330": {
 "id": "343351",
@@ -730,6 +754,14 @@
 "4979060": {
 "skip": "free to play",
 "title": "END_LINE_65"
+},
+"5046600": {
+"skip": "adult only",
+"title": "BunnyGalSanta"
+},
+"5094770": {
+"skip": "free to play",
+"title": "Golf Orbit"
 },
 "5099290": {
 "id": "337951",
@@ -831,6 +863,14 @@
 "skip": "adult only",
 "title": "Your Lovely Legs"
 },
+"5617150": {
+"id": "343826",
+"title": "Shardfall"
+},
+"5620250": {
+"skip": "not a game",
+"title": "60 Days Adrift Demo"
+},
 "5624770": {
 "id": "343772",
 "title": "Politics Tycoon: Corrupt State"
@@ -838,6 +878,10 @@
 "5628110": {
 "skip": "free to play",
 "title": "OneShot: The Pancake Episode"
+},
+"5630760": {
+"skip": "adult only",
+"title": "Don't Trust Her"
 },
 "5633260": {
 "skip": "free to play",
@@ -867,6 +911,18 @@
 "skip": "free to play",
 "title": "Dota 2"
 },
+"5734740": {
+"skip": "not a game",
+"title": "ALL PASSENGERS BUCKLE UP Demo"
+},
+"5774800": {
+"skip": "not a game",
+"title": "DiceTop - Forge & Fortune Dice Set"
+},
+"5774810": {
+"skip": "not a game",
+"title": "DiceTop - Starfall Treasury Dice Set"
+},
 "5774950": {
 "id": "343771",
 "title": "Promise Everything"
@@ -894,6 +950,10 @@
 "5838740": {
 "skip": "not a game",
 "title": "Scawy Game - Kenguin\u2019s Cwistmas"
+},
+"5845360": {
+"skip": "not a game",
+"title": "Warface - Armed and dangereous"
 },
 "5848300": {
 "skip": "not a game",
