@@ -1,5 +1,11 @@
 # Daily delta log (newest first, under 10 lines per entry, no secrets: repo is public)
 
+## 2026-12-25
+- Did: daily SEO guide, best Sega PC game deals (Dec 25)
+- Changed: guides index, sitemap
+- Decided: none
+- Open: none
+
 ## 2026-12-24
 - Did: daily SEO guide, best Capcom PC game deals (Dec 24)
 - Changed: guides index, sitemap
