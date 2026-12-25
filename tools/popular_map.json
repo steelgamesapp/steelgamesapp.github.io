@@ -143,6 +143,10 @@
 "skip": "free to play",
 "title": "World of Tanks"
 },
+"1408080": {
+"id": "278324",
+"title": "Minigame Madness"
+},
 "1422450": {
 "skip": "not on the price API",
 "title": "Deadlock"
@@ -455,6 +459,10 @@
 "id": "154946",
 "title": "RimWorld"
 },
+"2955110": {
+"skip": "free to play",
+"title": "Power Water Rangers"
+},
 "304930": {
 "skip": "free to play",
 "title": "Unturned"
@@ -502,6 +510,10 @@
 "3354280": {
 "skip": "adult only",
 "title": "MonGirl Conquest"
+},
+"3384600": {
+"id": "337133",
+"title": "Professor Layton and the New World of Steam"
 },
 "3393110": {
 "skip": "free to play",
@@ -667,6 +679,10 @@
 "skip": "not a game",
 "title": "Steam Machine"
 },
+"4219000": {
+"id": "343860",
+"title": "World without Time"
+},
 "4239590": {
 "skip": "free to play",
 "title": "Sword Master Story"
@@ -731,6 +747,10 @@
 "skip": "adult only",
 "title": "Cypris"
 },
+"4832890": {
+"id": "343865",
+"title": "A Healers Almanac"
+},
 "4891740": {
 "skip": "free to play",
 "title": "Bunc\u0103rul"
@@ -787,6 +807,10 @@
 "id": "342670",
 "title": "Defilade"
 },
+"5258530": {
+"skip": "free to play",
+"title": "Billiards\u200c soul"
+},
 "526870": {
 "id": "199566",
 "title": "Satisfactory"
@@ -815,6 +839,10 @@
 "id": "336874",
 "title": "The Heros Legacy"
 },
+"5448380": {
+"skip": "adult only",
+"title": "MY WIFE IS A PORN STAR: TOKYO"
+},
 "5458740": {
 "id": "342087",
 "title": "DataCenter Tycoon"
@@ -834,6 +862,10 @@
 "550": {
 "id": "43",
 "title": "Left 4 Dead 2"
+},
+"5525960": {
+"id": "343861",
+"title": "Crown and Claw"
 },
 "552990": {
 "skip": "free to play",
@@ -858,6 +890,14 @@
 "5584140": {
 "skip": "not a game",
 "title": "Timefront Demo"
+},
+"5590960": {
+"id": "343863",
+"title": "Biathlon Manager 2027"
+},
+"5593770": {
+"skip": "adult only",
+"title": "NekoPonPon"
 },
 "5602400": {
 "skip": "adult only",
@@ -914,6 +954,14 @@
 "5734740": {
 "skip": "not a game",
 "title": "ALL PASSENGERS BUCKLE UP Demo"
+},
+"5768810": {
+"skip": "not a game",
+"title": "Tea Fungus Demo"
+},
+"5774740": {
+"skip": "free to play",
+"title": "DiceTop: Virtual Tabletop Dice Roller"
 },
 "5774800": {
 "skip": "not a game",
