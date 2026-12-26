@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-26T17:43:49Z",
+ "updated": "2026-12-26T21:57:05Z",
  "gear": [
   {
    "brand": "Satechi",
@@ -30,21 +30,21 @@
   },
   {
    "brand": "SOLAKAKA",
-   "name": "SOLAKAKA A99 Pro Mechanical Keyboard",
-   "price": 69.99,
-   "was": 99.99,
-   "off": 30,
-   "url": "https://solakaka.sjv.io/c/8059330/4088125/59170?prodsku=10921453912367&u=https%3A%2F%2Fsolakaka.com%2Fproducts%2Fsolakaka-a99-pro-mechanical-keyboard&intsrc=APIG_37975",
-   "img": "https://cdn.shopify.com/s/files/1/0910/3661/4959/files/a99-pro-zhutu-brown.jpg?v=1792651068"
-  },
-  {
-   "brand": "SOLAKAKA",
    "name": "SOLAKAKA Ki75 Wireless Mechanical Keyboard",
    "price": 69.99,
    "was": 100.0,
    "off": 30,
    "url": "https://solakaka.sjv.io/c/8059330/4088125/59170?prodsku=10464499859759&u=https%3A%2F%2Fsolakaka.com%2Fproducts%2Fsolakaka-ki75-gaming-keyboard&intsrc=APIG_37975",
    "img": "https://cdn.shopify.com/s/files/1/0910/3661/4959/files/Ki75WirelessKeyboard.png?v=1792119354"
+  },
+  {
+   "brand": "SOLAKAKA",
+   "name": "SOLAKAKA A99 Pro Mechanical Keyboard",
+   "price": 69.99,
+   "was": 99.99,
+   "off": 30,
+   "url": "https://solakaka.sjv.io/c/8059330/4088125/59170?prodsku=10921453912367&u=https%3A%2F%2Fsolakaka.com%2Fproducts%2Fsolakaka-a99-pro-mechanical-keyboard&intsrc=APIG_37975",
+   "img": "https://cdn.shopify.com/s/files/1/0910/3661/4959/files/a99-pro-zhutu-brown.jpg?v=1792651068"
   },
   {
    "brand": "SOLAKAKA",
@@ -178,6 +178,14 @@
    "off": 66,
    "url": "https://go.loaded.com/c/8059330/1625317/18216?prodsku=MSTHWPC_NA&u=https%3A%2F%2Fwww.loaded.com%2Fmonster-hunter-wilds-pc-na-steam%3F__currency%3Dusd&intsrc=APIG_12134",
    "img": "https://cdn.loaded.com/500x706/media/catalog/product/m/o/monster_hunter_wilds_1.png"
+  },
+  {
+   "name": "Cyberpunk 2077: Ultimate Edition PC (GOG)",
+   "price": 27.09,
+   "was": 77.39,
+   "off": 65,
+   "url": "https://go.loaded.com/c/8059330/1625317/18216?prodsku=CPK77UEPC_GOG&u=https%3A%2F%2Fwww.loaded.com%2Fcyberpunk-2077-ultimate-edition-pc-gog%3F__currency%3Dusd&intsrc=APIG_12134",
+   "img": "https://cdn.loaded.com/500x706/media/catalog/product/c/y/cyberpunk_gog.png"
   },
   {
    "name": "Borderlands 4 PC",
@@ -330,14 +338,6 @@
    "off": 78,
    "url": "https://go.loaded.com/c/8059330/1625317/18216?prodsku=3307217926909&u=https%3A%2F%2Fwww.loaded.com%2Fassassin-s-creed-brotherhood-pc%3F__currency%3Dusd&intsrc=APIG_12134",
    "img": "https://cdn.loaded.com/500x706/media/catalog/product/a/s/assassin_s_creed_brotherhood_pc.png"
-  },
-  {
-   "name": "Assassin's Creed Revelations PC",
-   "price": 4.59,
-   "was": 16.09,
-   "off": 71,
-   "url": "https://go.loaded.com/c/8059330/1625317/18216?prodsku=3307215588277&u=https%3A%2F%2Fwww.loaded.com%2Fassassin-s-creed-revelations-pc%3F__currency%3Dusd&intsrc=APIG_12134",
-   "img": "https://cdn.loaded.com/500x706/media/catalog/product/a/s/assassin_s_creed_revelations_pc.png"
   }
  ],
  "cards": [
@@ -369,22 +369,40 @@
    "url": "https://kinguin.sjv.io/c/8059330/3856237/50048?prodsku=6320&u=https%3A%2F%2Fwww.kinguin.net%2Fen%2Fcategory%2F6320%2Fxbox-live-usd-25-prepaid-card-us%3Fnosalesbooster%3D1%26currency%3DUSD&intsrc=APIG_32658&subId1=site-bf-card-xbox25-kinguin"
   },
   {
+   "card": "Xbox",
+   "face": 50,
+   "store": "Kinguin",
+   "usd": 43.38,
+   "approx": true,
+   "off": 13,
+   "url": "https://kinguin.sjv.io/c/8059330/3856237/50048?prodsku=7234&u=https%3A%2F%2Fwww.kinguin.net%2Fen%2Fcategory%2F7234%2Fxbox-live-usd-50-prepaid-card-us%3Fnosalesbooster%3D1%26currency%3DUSD&intsrc=APIG_32658&subId1=site-bf-card-xbox50-kinguin"
+  },
+  {
    "card": "Nintendo eShop",
    "face": 10,
    "store": "Kinguin",
-   "usd": 8.67,
+   "usd": 8.66,
    "approx": true,
    "off": 13,
    "url": "https://kinguin.sjv.io/c/8059330/3856237/50048?prodsku=3926&u=https%3A%2F%2Fwww.kinguin.net%2Fen%2Fcategory%2F3926%2Fnintendo-eshop-prepaid-card-usd-10-us-key%3Fnosalesbooster%3D1%26currency%3DUSD&intsrc=APIG_32658&subId1=site-bf-card-nintendo10-kinguin"
   },
   {
    "card": "Xbox",
-   "face": 20,
+   "face": 100,
    "store": "Kinguin",
-   "usd": 17.68,
+   "usd": 88.08,
    "approx": true,
    "off": 12,
-   "url": "https://kinguin.sjv.io/c/8059330/3856237/50048?prodsku=4497&u=https%3A%2F%2Fwww.kinguin.net%2Fen%2Fcategory%2F4497%2Fxbox-live-usd-20-prepaid-card-us%3Fnosalesbooster%3D1%26currency%3DUSD&intsrc=APIG_32658&subId1=site-bf-card-xbox20-kinguin"
+   "url": "https://kinguin.sjv.io/c/8059330/3856237/50048?prodsku=19173&u=https%3A%2F%2Fwww.kinguin.net%2Fen%2Fcategory%2F19173%2Fxbox-live-usd-100-prepaid-card-us%3Fnosalesbooster%3D1%26currency%3DUSD&intsrc=APIG_32658&subId1=site-bf-card-xbox100-kinguin"
+  },
+  {
+   "card": "PlayStation Store",
+   "face": 50,
+   "store": "Kinguin",
+   "usd": 44.53,
+   "approx": true,
+   "off": 11,
+   "url": "https://kinguin.sjv.io/c/8059330/3856237/50048?prodsku=1970&u=https%3A%2F%2Fwww.kinguin.net%2Fen%2Fcategory%2F1970%2Fplaystation-network-card-usd-50-gift-card-us%3Fnosalesbooster%3D1%26currency%3DUSD&intsrc=APIG_32658&subId1=site-bf-card-psn50-kinguin"
   },
   {
    "card": "PlayStation Store",
@@ -394,24 +412,6 @@
    "approx": true,
    "off": 11,
    "url": "https://kinguin.sjv.io/c/8059330/3856237/50048?prodsku=41259&u=https%3A%2F%2Fwww.kinguin.net%2Fen%2Fcategory%2F41259%2Fplaystation-network-card-usd-75-gift-card-us%3Fnosalesbooster%3D1%26currency%3DUSD&intsrc=APIG_32658&subId1=site-bf-card-psn75-kinguin"
-  },
-  {
-   "card": "Xbox",
-   "face": 100,
-   "store": "Kinguin",
-   "usd": 88.93,
-   "approx": true,
-   "off": 11,
-   "url": "https://kinguin.sjv.io/c/8059330/3856237/50048?prodsku=19173&u=https%3A%2F%2Fwww.kinguin.net%2Fen%2Fcategory%2F19173%2Fxbox-live-usd-100-prepaid-card-us%3Fnosalesbooster%3D1%26currency%3DUSD&intsrc=APIG_32658&subId1=site-bf-card-xbox100-kinguin"
-  },
-  {
-   "card": "Xbox",
-   "face": 50,
-   "store": "Kinguin",
-   "usd": 45.71,
-   "approx": true,
-   "off": 9,
-   "url": "https://kinguin.sjv.io/c/8059330/3856237/50048?prodsku=7234&u=https%3A%2F%2Fwww.kinguin.net%2Fen%2Fcategory%2F7234%2Fxbox-live-usd-50-prepaid-card-us%3Fnosalesbooster%3D1%26currency%3DUSD&intsrc=APIG_32658&subId1=site-bf-card-xbox50-kinguin"
   }
  ]
 }
