@@ -116,6 +116,28 @@ def card(url, img, name, blurb, chips, label, top=False, price=None, price_note=
             f'        </article>')
 
 
+# Keychron affiliate store links (5% program), added under the Amazon button on matching cards.
+KEYCHRON_REF = "cjtqlejf"
+KEYCHRON = {
+    "Keychron K8 Pro": "keychron-k8-pro-qmk-via-wireless-mechanical-keyboard",
+    "Keychron K3 Version 2": "keychron-k3-wireless-mechanical-keyboard",
+    "Keychron C3 Pro": "keychron-c3-pro-qmk-via-wired-mechanical-keyboard",
+}
+
+
+def add_keychron(h):
+    def fix(m):
+        c = m.group(0)
+        title = re.search(r"<h4>(.*?)</h4>", c)
+        slug = KEYCHRON.get(title.group(1)) if title else None
+        if not slug or "keychron.com/" in c:
+            return c
+        url = f"https://www.keychron.com/products/{slug}?ref={KEYCHRON_REF}"
+        link = f'          <a class="buy" href="{url}" {REL}>See it at the Keychron store</a>\n        </article>'
+        return re.sub(r"[ \t]*</article>$", lambda _: link, c)
+    return re.sub(r'<article class="item"(?:(?!</article>).)*</article>', fix, h, flags=re.S)
+
+
 def amazon_card(it, brand=None, price=None, price_note=""):
     # "img" is the photo id from the product's Amazon listing (images/I/<id>), for ASINs whose Associates photo is blank.
     img = f'https://m.media-amazon.com/images/I/{it["img"]}._AC_SL400_.jpg' if it.get("img") else amazon_img(it["asin"])
@@ -509,7 +531,7 @@ def build(h):
                r"\1SteelGames gear guide: JLab audio and gaming gear, brand-partner picks and top Amazon finds for PC parts, desk setups, streaming and console accessories, with every commission link clearly labeled.\2",
                h, count=1)
     h = re.sub(r"\n(?:[ \t]*\n){2,}", "\n\n", h)  # keep re-runs from piling up blank lines
-    return h, total
+    return add_keychron(h), total
 
 
 ICONS = {

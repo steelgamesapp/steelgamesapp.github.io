@@ -1,5 +1,9 @@
 # Daily delta log (newest first, under 10 lines per entry, no secrets: repo is public)
 
+## 2026-12-27
+- Did: joined Keychron affiliate program; added Keychron store buttons to 3 keyboard cards on gear.html (add_keychron in tools/gear_shop.py).
+- Open: confirm Keychron clicks show in affiliate dashboard.
+
 ## 2026-12-26
 - Did: daily SEO guide, best Square Enix PC game deals (Dec 26)
 - Changed: guides index, sitemap
