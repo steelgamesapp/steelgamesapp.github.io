@@ -1,5 +1,5 @@
 {
-"updated": "2026-12-27T05:40:26Z",
+"updated": "2026-12-27T13:10:58Z",
 "source": "Amazon Best Sellers: PC Games & Accessories",
 "items": [
 {
@@ -31,21 +31,21 @@
 },
 {
 "rank": 8,
-"asin": "B07GBZ4Q68",
-"name": "Logitech G502 Hero Wired Gaming Mouse, Hero 25K Sensor for PC/Mac | High Performance, 25,600 DPI, RGB, Adjustable Weights, 11",
-"short": "Logitech G502 Hero Wired Gaming Mouse",
-"img": "https://images-na.ssl-images-amazon.com/images/I/61A2SEGdV2L._AC_SL400_.jpg",
-"url": "https://www.amazon.com/dp/B07GBZ4Q68?tag=steelgames-20",
-"kind": "mouse"
-},
-{
-"rank": 9,
 "asin": "B0C3BV19Q3",
 "name": "HyperX Cloud III Wired Gaming Headset for PC, PS5, PS4, Xbox Series X | S | USB-C + USB-A + 3.5mm Connectivity | Memory Foam",
 "short": "HyperX Cloud III Wired Gaming Headset for PC",
 "img": "https://images-na.ssl-images-amazon.com/images/I/71pz2njkNRL._AC_SL400_.jpg",
 "url": "https://www.amazon.com/dp/B0C3BV19Q3?tag=steelgames-20",
 "kind": "headset"
+},
+{
+"rank": 9,
+"asin": "B07GBZ4Q68",
+"name": "Logitech G502 Hero Wired Gaming Mouse, Hero 25K Sensor for PC/Mac | High Performance, 25,600 DPI, RGB, Adjustable Weights, 11",
+"short": "Logitech G502 Hero Wired Gaming Mouse",
+"img": "https://images-na.ssl-images-amazon.com/images/I/61A2SEGdV2L._AC_SL400_.jpg",
+"url": "https://www.amazon.com/dp/B07GBZ4Q68?tag=steelgames-20",
+"kind": "mouse"
 },
 {
 "rank": 10,
@@ -165,7 +165,7 @@
 "kind": "controller"
 },
 {
-"rank": 24,
+"rank": 23,
 "asin": "B09C13PZX7",
 "name": "Razer Basilisk V3 Customizable RGB Wired Ergonomic Gaming Mouse, Black | Fastest Gaming Mouse Switch, Chroma RGB Lighting, 26",
 "short": "Razer Basilisk V3 Customizable RGB Wired Ergonomic Gaming",
