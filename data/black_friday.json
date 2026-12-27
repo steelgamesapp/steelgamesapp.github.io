@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-27T13:27:50Z",
+ "updated": "2026-12-27T19:52:09Z",
  "gear": [
   {
    "brand": "Satechi",
@@ -138,12 +138,12 @@
   },
   {
    "brand": "Satechi",
-   "name": "Slim X2 Bluetooth Backlit Keyboard",
-   "price": 63.99,
-   "was": 79.99,
+   "name": "Slim X1 Bluetooth Backlit Keyboard",
+   "price": 55.99,
+   "was": 69.99,
    "off": 20,
-   "url": "https://satechi.pxf.io/c/8059330/3856653/50830?prodsku=39389025173592&u=https%3A%2F%2Fsatechi.com%2Fproducts%2Fslim-x2-bluetooth-backlit-keyboard&intsrc=APIG_32670",
-   "img": "https://cdn.shopify.com/s/files/1/1520/4366/products/slim-x2-bluetooth-backlit-keyboard-keyboards-satechi-501663.jpg?v=1762440827"
+   "url": "https://satechi.pxf.io/c/8059330/3856653/50830?prodsku=4852959707224&u=https%3A%2F%2Fsatechi.com%2Fproducts%2Fslim-x1-bluetooth-backlit-keyboard&intsrc=APIG_32670",
+   "img": "https://cdn.shopify.com/s/files/1/1520/4366/products/slim-x1-bluetooth-backlit-keyboard-keyboards-satechi-506228.jpg?v=1762440689"
   }
  ],
  "games": [
@@ -260,6 +260,14 @@
    "img": "https://cdn.loaded.com/500x706/media/catalog/product/s/i/silent_hill-_townfall_pc.png"
   },
   {
+   "name": "Assassin's Creed Unity PC",
+   "price": 6.29,
+   "was": 51.59,
+   "off": 88,
+   "url": "https://go.loaded.com/c/8059330/1625317/18216?prodsku=3307215786178&u=https%3A%2F%2Fwww.loaded.com%2Fassassin-s-creed-unity-pc-cd-key-uplay%3F__currency%3Dusd&intsrc=APIG_12134",
+   "img": "https://cdn.loaded.com/500x706/media/catalog/product/3/3/3307215786178.jpg"
+  },
+  {
    "name": "Minecraft Legends PC - Windows (WW)",
    "price": 2.59,
    "was": 45.29,
@@ -330,33 +338,16 @@
    "off": 80,
    "url": "https://go.loaded.com/c/8059330/1625317/18216?prodsku=5050013388898&u=https%3A%2F%2Fwww.loaded.com%2Fdoom-pc-cd-key-steam%3F__currency%3Dusd&intsrc=APIG_12134",
    "img": "https://cdn.loaded.com/500x706/media/catalog/product/n/e/new_project_7__2.jpg"
-  },
-  {
-   "name": "Assassin's Creed Brotherhood (PC)",
-   "price": 3.59,
-   "was": 16.09,
-   "off": 78,
-   "url": "https://go.loaded.com/c/8059330/1625317/18216?prodsku=3307217926909&u=https%3A%2F%2Fwww.loaded.com%2Fassassin-s-creed-brotherhood-pc%3F__currency%3Dusd&intsrc=APIG_12134",
-   "img": "https://cdn.loaded.com/500x706/media/catalog/product/a/s/assassin_s_creed_brotherhood_pc.png"
   }
  ],
  "cards": [
   {
-   "card": "Xbox",
-   "face": 10,
-   "store": "Kinguin",
-   "usd": 7.08,
-   "approx": true,
-   "off": 29,
-   "url": "https://kinguin.sjv.io/c/8059330/3856237/50048?prodsku=11097&u=https%3A%2F%2Fwww.kinguin.net%2Fen%2Fcategory%2F11097%2Fxbox-live-us-10-usd-prepaid%3Fnosalesbooster%3D1%26currency%3DUSD&intsrc=APIG_32658&subId1=site-bf-card-xbox10-kinguin"
-  },
-  {
    "card": "Nintendo eShop",
    "face": 10,
    "store": "Kinguin",
-   "usd": 8.66,
+   "usd": 8.56,
    "approx": true,
-   "off": 13,
+   "off": 14,
    "url": "https://kinguin.sjv.io/c/8059330/3856237/50048?prodsku=3926&u=https%3A%2F%2Fwww.kinguin.net%2Fen%2Fcategory%2F3926%2Fnintendo-eshop-prepaid-card-usd-10-us-key%3Fnosalesbooster%3D1%26currency%3DUSD&intsrc=APIG_32658&subId1=site-bf-card-nintendo10-kinguin"
   },
   {
@@ -370,9 +361,18 @@
   },
   {
    "card": "Xbox",
+   "face": 10,
+   "store": "Kinguin",
+   "usd": 8.9,
+   "approx": true,
+   "off": 11,
+   "url": "https://kinguin.sjv.io/c/8059330/3856237/50048?prodsku=11097&u=https%3A%2F%2Fwww.kinguin.net%2Fen%2Fcategory%2F11097%2Fxbox-live-us-10-usd-prepaid%3Fnosalesbooster%3D1%26currency%3DUSD&intsrc=APIG_32658&subId1=site-bf-card-xbox10-kinguin"
+  },
+  {
+   "card": "Xbox",
    "face": 100,
    "store": "Kinguin",
-   "usd": 88.7,
+   "usd": 88.68,
    "approx": true,
    "off": 11,
    "url": "https://kinguin.sjv.io/c/8059330/3856237/50048?prodsku=19173&u=https%3A%2F%2Fwww.kinguin.net%2Fen%2Fcategory%2F19173%2Fxbox-live-usd-100-prepaid-card-us%3Fnosalesbooster%3D1%26currency%3DUSD&intsrc=APIG_32658&subId1=site-bf-card-xbox100-kinguin"
@@ -405,13 +405,13 @@
    "url": "https://kinguin.sjv.io/c/8059330/3856237/50048?prodsku=38378&u=https%3A%2F%2Fwww.kinguin.net%2Fen%2Fcategory%2F38378%2Fplaystation-network-card-usd-100-gift-card-us%3Fnosalesbooster%3D1%26currency%3DUSD&intsrc=APIG_32658&subId1=site-bf-card-psn100-kinguin"
   },
   {
-   "card": "PlayStation Store",
-   "face": 50,
+   "card": "Xbox",
+   "face": 20,
    "store": "Kinguin",
-   "usd": 46.58,
+   "usd": 18.8,
    "approx": true,
-   "off": 7,
-   "url": "https://kinguin.sjv.io/c/8059330/3856237/50048?prodsku=1970&u=https%3A%2F%2Fwww.kinguin.net%2Fen%2Fcategory%2F1970%2Fplaystation-network-card-usd-50-gift-card-us%3Fnosalesbooster%3D1%26currency%3DUSD&intsrc=APIG_32658&subId1=site-bf-card-psn50-kinguin"
+   "off": 6,
+   "url": "https://kinguin.sjv.io/c/8059330/3856237/50048?prodsku=4497&u=https%3A%2F%2Fwww.kinguin.net%2Fen%2Fcategory%2F4497%2Fxbox-live-usd-20-prepaid-card-us%3Fnosalesbooster%3D1%26currency%3DUSD&intsrc=APIG_32658&subId1=site-bf-card-xbox20-kinguin"
   }
  ]
 }
