@@ -1,9 +1,9 @@
 {
-"updated": "2026-12-27T18:51:52Z",
+"updated": "2026-12-27T23:49:27Z",
 "source": "Amazon Best Sellers: PC Games & Accessories",
 "items": [
 {
-"rank": 4,
+"rank": 3,
 "asin": "B07CMS5Q6P",
 "name": "Logitech G305 Lightspeed Wireless Gaming Mouse, Hero 12K Sensor - Black | 12,000 DPI, Lightweight, 6 programmable Buttons, 25",
 "short": "Logitech G305 Lightspeed Wireless Gaming Mouse",
@@ -31,15 +31,6 @@
 },
 {
 "rank": 8,
-"asin": "B0C3BV19Q3",
-"name": "HyperX Cloud III Wired Gaming Headset for PC, PS5, PS4, Xbox Series X | S | USB-C + USB-A + 3.5mm Connectivity | Memory Foam",
-"short": "HyperX Cloud III Wired Gaming Headset for PC",
-"img": "https://images-na.ssl-images-amazon.com/images/I/71pz2njkNRL._AC_SL400_.jpg",
-"url": "https://www.amazon.com/dp/B0C3BV19Q3?tag=steelgames-20",
-"kind": "headset"
-},
-{
-"rank": 9,
 "asin": "B07GBZ4Q68",
 "name": "Logitech G502 Hero Wired Gaming Mouse, Hero 25K Sensor for PC/Mac | High Performance, 25,600 DPI, RGB, Adjustable Weights, 11",
 "short": "Logitech G502 Hero Wired Gaming Mouse",
@@ -48,25 +39,16 @@
 "kind": "mouse"
 },
 {
-"rank": 10,
-"asin": "B00YXO5U40",
-"name": "Turtle Beach Recon 50 Wired  Multiplatform Gaming Headset for Xbox, PS5, PC | Xbox Series X|S, Xbox One, PlayStation, PS4, Mo",
-"short": "Turtle Beach Recon 50 Wired  Multiplatform Gaming Headset",
-"img": "https://images-na.ssl-images-amazon.com/images/I/617IVT65RxL._AC_SL400_.jpg",
-"url": "https://www.amazon.com/dp/B00YXO5U40?tag=steelgames-20",
+"rank": 9,
+"asin": "B0C3BV19Q3",
+"name": "HyperX Cloud III Wired Gaming Headset for PC, PS5, PS4, Xbox Series X | S | USB-C + USB-A + 3.5mm Connectivity | Memory Foam",
+"short": "HyperX Cloud III Wired Gaming Headset for PC",
+"img": "https://images-na.ssl-images-amazon.com/images/I/71pz2njkNRL._AC_SL400_.jpg",
+"url": "https://www.amazon.com/dp/B0C3BV19Q3?tag=steelgames-20",
 "kind": "headset"
 },
 {
-"rank": 11,
-"asin": "B0C7GW9F88",
-"name": "GameSir G7 SE Wired Controller for Xbox Series X|S, Xbox One & Windows 10/11, Plug and Play Gaming Gamepad with Hall Effect J",
-"short": "GameSir G7 SE Wired Controller for Xbox Series X|S",
-"img": "https://images-na.ssl-images-amazon.com/images/I/51iXILIT27L._AC_SL400_.jpg",
-"url": "https://www.amazon.com/dp/B0C7GW9F88?tag=steelgames-20",
-"kind": "controller"
-},
-{
-"rank": 12,
+"rank": 10,
 "asin": "B0CSY8PD63",
 "name": "BOBOVR S3 Pro Battery Strap Accessories,Head Air Cooling System and 10000mah Hot-swappable Battery Pack,Compatible with Meta",
 "short": "BOBOVR S3 Pro Battery Strap Accessories,Head Air Cooling",
@@ -75,13 +57,31 @@
 "kind": "gear"
 },
 {
-"rank": 13,
-"asin": "B081415GCS",
-"name": "Logitech G733 Lightspeed Wireless Gaming Headset - Black | Suspension Headband, Blue VO!CE Mic, PRO-G Audio, PC, PS5, PS4, Sw",
-"short": "Logitech G733 Lightspeed Wireless Gaming Headset",
-"img": "https://images-na.ssl-images-amazon.com/images/I/710MzmBFzkL._AC_SL400_.jpg",
-"url": "https://www.amazon.com/dp/B081415GCS?tag=steelgames-20",
+"rank": 11,
+"asin": "B00YXO5U40",
+"name": "Turtle Beach Recon 50 Wired  Multiplatform Gaming Headset for Xbox, PS5, PC | Xbox Series X|S, Xbox One, PlayStation, PS4, Mo",
+"short": "Turtle Beach Recon 50 Wired  Multiplatform Gaming Headset",
+"img": "https://images-na.ssl-images-amazon.com/images/I/617IVT65RxL._AC_SL400_.jpg",
+"url": "https://www.amazon.com/dp/B00YXO5U40?tag=steelgames-20",
 "kind": "headset"
+},
+{
+"rank": 12,
+"asin": "B0FX3TJ5RX",
+"name": "8Bitdo Ultimate 2C Wireless Controller for Windows PC and Android, with 1000 Hz Polling Rate, Hall Effect Joysticks and Trigg",
+"short": "8Bitdo Ultimate 2C Wireless Controller for Windows PC and",
+"img": "https://images-na.ssl-images-amazon.com/images/I/61t8-7jBzGL._AC_SL400_.jpg",
+"url": "https://www.amazon.com/dp/B0FX3TJ5RX?tag=steelgames-20",
+"kind": "controller"
+},
+{
+"rank": 13,
+"asin": "B0DCBX86VD",
+"name": "Face Cushion Pad for Meta Quest 2 VR Facial Interface Replacement PU Leather Foam for Oculus Quest 2 Vr Cover",
+"short": "Face Cushion Pad for Meta Quest 2 VR Facial Interface",
+"img": "https://images-na.ssl-images-amazon.com/images/I/71PlczXFc8L._AC_SL400_.jpg",
+"url": "https://www.amazon.com/dp/B0DCBX86VD?tag=steelgames-20",
+"kind": "gear"
 },
 {
 "rank": 14,
@@ -94,6 +94,15 @@
 },
 {
 "rank": 15,
+"asin": "B081415GCS",
+"name": "Logitech G733 Lightspeed Wireless Gaming Headset - Black | Suspension Headband, Blue VO!CE Mic, PRO-G Audio, PC, PS5, PS4, Sw",
+"short": "Logitech G733 Lightspeed Wireless Gaming Headset",
+"img": "https://images-na.ssl-images-amazon.com/images/I/710MzmBFzkL._AC_SL400_.jpg",
+"url": "https://www.amazon.com/dp/B081415GCS?tag=steelgames-20",
+"kind": "headset"
+},
+{
+"rank": 16,
 "asin": "B0D14N2QZF",
 "name": "AULA F75 Pro Wireless Mechanical Keyboard,75% Hot Swappable Custom Keyboard with Knob,RGB Backlit,Pre-lubed Reaper Switches,S",
 "short": "AULA F75 Pro Wireless Mechanical Keyboard,75% Hot Swappable",
@@ -102,7 +111,7 @@
 "kind": "keyboard"
 },
 {
-"rank": 16,
+"rank": 17,
 "asin": "B08SJ5Z8JL",
 "name": "Redragon M612 Wired RGB Optical Gaming Mouse 8000 DPI Remapping Keys | Stable Lag-Free Connection, Redefine Keybinding Macro,",
 "short": "Redragon M612 Wired RGB Optical Gaming Mouse 8000 DPI",
@@ -111,25 +120,7 @@
 "kind": "mouse"
 },
 {
-"rank": 17,
-"asin": "B0DCBX86VD",
-"name": "Face Cushion Pad for Meta Quest 2 VR Facial Interface Replacement PU Leather Foam for Oculus Quest 2 Vr Cover",
-"short": "Face Cushion Pad for Meta Quest 2 VR Facial Interface",
-"img": "https://images-na.ssl-images-amazon.com/images/I/71PlczXFc8L._AC_SL400_.jpg",
-"url": "https://www.amazon.com/dp/B0DCBX86VD?tag=steelgames-20",
-"kind": "gear"
-},
-{
 "rank": 18,
-"asin": "B0FX3TJ5RX",
-"name": "8Bitdo Ultimate 2C Wireless Controller for Windows PC and Android, with 1000 Hz Polling Rate, Hall Effect Joysticks and Trigg",
-"short": "8Bitdo Ultimate 2C Wireless Controller for Windows PC and",
-"img": "https://images-na.ssl-images-amazon.com/images/I/61t8-7jBzGL._AC_SL400_.jpg",
-"url": "https://www.amazon.com/dp/B0FX3TJ5RX?tag=steelgames-20",
-"kind": "controller"
-},
-{
-"rank": 19,
 "asin": "B086PKMZ21",
 "name": "Razer BlackShark V2 X Wired Gaming Headset with Mic for PC and PS5, Black | Triforce Titanium 50 mm Drivers, HyperClear Cardi",
 "short": "Razer BlackShark V2 X Wired Gaming Headset with Mic for PC",
@@ -138,16 +129,16 @@
 "kind": "headset"
 },
 {
-"rank": 20,
-"asin": "B0F4R7N9CQ",
-"name": "HeadStrap Compatible with Oculus Meta Quest 3/Quest 3S/Quest 2,VR Headset Strap Quest 3S Replacement Enhanced Comfort",
-"short": "HeadStrap Compatible with Oculus Meta Quest 3/Quest",
-"img": "https://images-na.ssl-images-amazon.com/images/I/81PNtyG6aRL._AC_SL400_.jpg",
-"url": "https://www.amazon.com/dp/B0F4R7N9CQ?tag=steelgames-20",
-"kind": "headset"
+"rank": 19,
+"asin": "B0C7GW9F88",
+"name": "GameSir G7 SE Wired Controller for Xbox Series X|S, Xbox One & Windows 10/11, Plug and Play Gaming Gamepad with Hall Effect J",
+"short": "GameSir G7 SE Wired Controller for Xbox Series X|S",
+"img": "https://images-na.ssl-images-amazon.com/images/I/51iXILIT27L._AC_SL400_.jpg",
+"url": "https://www.amazon.com/dp/B0C7GW9F88?tag=steelgames-20",
+"kind": "controller"
 },
 {
-"rank": 21,
+"rank": 20,
 "asin": "B0CJ2PWSWP",
 "name": "AMZDM Controller Grip for Meta Quest 3S Oculus Quest 3 VR Accessories Grips Cover for VR Touch Controllers Straps Silicone Co",
 "short": "AMZDM Controller Grip for Meta Quest 3S Oculus Quest 3 VR",
@@ -156,7 +147,7 @@
 "kind": "controller"
 },
 {
-"rank": 22,
+"rank": 21,
 "asin": "B0DR8V899R",
 "name": "8Bitdo Ultimate 2 Wireless Controller for PC, Apple, Steam & Android, Black | TMR Joysticks, Hall/Tactile Triggers, 8Speed 2.",
 "short": "8Bitdo Ultimate 2 Wireless Controller for PC",
@@ -165,16 +156,7 @@
 "kind": "controller"
 },
 {
-"rank": 23,
-"asin": "B09C13PZX7",
-"name": "Razer Basilisk V3 Customizable RGB Wired Ergonomic Gaming Mouse, Black | Fastest Gaming Mouse Switch, Chroma RGB Lighting, 26",
-"short": "Razer Basilisk V3 Customizable RGB Wired Ergonomic Gaming",
-"img": "https://images-na.ssl-images-amazon.com/images/I/61AcT0ZuO3L._AC_SL400_.jpg",
-"url": "https://www.amazon.com/dp/B09C13PZX7?tag=steelgames-20",
-"kind": "mouse"
-},
-{
-"rank": 27,
+"rank": 22,
 "asin": "B08PQCW529",
 "name": "sarlar Hard Carrying Case for Meta Quest 3S/3/2, Steam Frame, Vision Pro | Odor-Free Felt Case for Quest Original/Elite Strap",
 "short": "sarlar Hard Carrying Case for Meta Quest 3S/3/2",
@@ -183,7 +165,7 @@
 "kind": "gear"
 },
 {
-"rank": 28,
+"rank": 24,
 "asin": "B092CRH1RX",
 "name": "Logitech G502 X Lightspeed Wireless Gaming Mouse for PC/MacOS - Black | Wireless mouse with optical switches, 13 buttons, <14",
 "short": "Logitech G502 X Lightspeed Wireless Gaming Mouse for",
@@ -192,7 +174,16 @@
 "kind": "mouse"
 },
 {
-"rank": 29,
+"rank": 25,
+"asin": "B09C13PZX7",
+"name": "Razer Basilisk V3 Customizable RGB Wired Ergonomic Gaming Mouse, Black | Fastest Gaming Mouse Switch, Chroma RGB Lighting, 26",
+"short": "Razer Basilisk V3 Customizable RGB Wired Ergonomic Gaming",
+"img": "https://images-na.ssl-images-amazon.com/images/I/61AcT0ZuO3L._AC_SL400_.jpg",
+"url": "https://www.amazon.com/dp/B09C13PZX7?tag=steelgames-20",
+"kind": "mouse"
+},
+{
+"rank": 26,
 "asin": "B0FMYGPSP8",
 "name": "EasySMX X05Pro Wireless Gaming Controller for PC, Switch, Android/iOS | Hall Effect Joysticks, Ultra-Quiet Buttons, 2-Stage T",
 "short": "EasySMX X05Pro Wireless Gaming Controller for PC",
@@ -201,13 +192,22 @@
 "kind": "controller"
 },
 {
-"rank": 30,
+"rank": 27,
 "asin": "B0DB7ZW7J4",
 "name": "Logitech G Astro A50 Multi-Platform Wireless Gaming Headset - Black | for PS5, Xbox, PC: PLAYSYNC Audio Switcher, <16 bit/48k",
 "short": "Logitech G Astro A50 Multi-Platform Wireless Gaming Headset",
 "img": "https://images-na.ssl-images-amazon.com/images/I/71IT1Tx3OWL._AC_SL400_.jpg",
 "url": "https://www.amazon.com/dp/B0DB7ZW7J4?tag=steelgames-20",
 "kind": "headset"
+},
+{
+"rank": 29,
+"asin": "B0D3TGPT5F",
+"name": "KIWI design K4 Head Strap for Quest 3/3S, Adjustable & Comfort & No Battery | Upgraded Dial for Snug Fit, Weight-Balanced Des",
+"short": "KIWI design K4 Head Strap for Quest 3/3S",
+"img": "https://images-na.ssl-images-amazon.com/images/I/61Ggq3-nAjL._AC_SL400_.jpg",
+"url": "https://www.amazon.com/dp/B0D3TGPT5F?tag=steelgames-20",
+"kind": "gear"
 }
 ]
 }
