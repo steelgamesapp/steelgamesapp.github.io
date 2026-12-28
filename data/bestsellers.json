@@ -1,5 +1,5 @@
 {
-"updated": "2026-12-28T06:21:37Z",
+"updated": "2026-12-28T18:59:02Z",
 "source": "Amazon Best Sellers: PC Games & Accessories",
 "items": [
 {
@@ -157,21 +157,21 @@
 },
 {
 "rank": 22,
-"asin": "B08PQCW529",
-"name": "sarlar Hard Carrying Case for Meta Quest 3S/3/2, Steam Frame, Vision Pro | Odor-Free Felt Case for Quest Original/Elite Strap",
-"short": "sarlar Hard Carrying Case for Meta Quest 3S/3/2",
-"img": "https://images-na.ssl-images-amazon.com/images/I/71c-cFO6TLL._AC_SL400_.jpg",
-"url": "https://www.amazon.com/dp/B08PQCW529?tag=steelgames-20",
-"kind": "gear"
-},
-{
-"rank": 23,
 "asin": "B09C13PZX7",
 "name": "Razer Basilisk V3 Customizable RGB Wired Ergonomic Gaming Mouse, Black | Fastest Gaming Mouse Switch, Chroma RGB Lighting, 26",
 "short": "Razer Basilisk V3 Customizable RGB Wired Ergonomic Gaming",
 "img": "https://images-na.ssl-images-amazon.com/images/I/61AcT0ZuO3L._AC_SL400_.jpg",
 "url": "https://www.amazon.com/dp/B09C13PZX7?tag=steelgames-20",
 "kind": "mouse"
+},
+{
+"rank": 23,
+"asin": "B08PQCW529",
+"name": "sarlar Hard Carrying Case for Meta Quest 3S/3/2, Steam Frame, Vision Pro | Odor-Free Felt Case for Quest Original/Elite Strap",
+"short": "sarlar Hard Carrying Case for Meta Quest 3S/3/2",
+"img": "https://images-na.ssl-images-amazon.com/images/I/71c-cFO6TLL._AC_SL400_.jpg",
+"url": "https://www.amazon.com/dp/B08PQCW529?tag=steelgames-20",
+"kind": "gear"
 },
 {
 "rank": 24,
@@ -184,21 +184,21 @@
 },
 {
 "rank": 26,
-"asin": "B0FMYGPSP8",
-"name": "EasySMX X05Pro Wireless Gaming Controller for PC, Switch, Android/iOS | Hall Effect Joysticks, Ultra-Quiet Buttons, 2-Stage T",
-"short": "EasySMX X05Pro Wireless Gaming Controller for PC",
-"img": "https://images-na.ssl-images-amazon.com/images/I/71mZ9BA6hpL._AC_SL400_.jpg",
-"url": "https://www.amazon.com/dp/B0FMYGPSP8?tag=steelgames-20",
-"kind": "controller"
-},
-{
-"rank": 27,
 "asin": "B0DB7ZW7J4",
 "name": "Logitech G Astro A50 Multi-Platform Wireless Gaming Headset - Black | for PS5, Xbox, PC: PLAYSYNC Audio Switcher, <16 bit/48k",
 "short": "Logitech G Astro A50 Multi-Platform Wireless Gaming Headset",
 "img": "https://images-na.ssl-images-amazon.com/images/I/71IT1Tx3OWL._AC_SL400_.jpg",
 "url": "https://www.amazon.com/dp/B0DB7ZW7J4?tag=steelgames-20",
 "kind": "headset"
+},
+{
+"rank": 27,
+"asin": "B0FMYGPSP8",
+"name": "EasySMX X05Pro Wireless Gaming Controller for PC, Switch, Android/iOS | Hall Effect Joysticks, Ultra-Quiet Buttons, 2-Stage T",
+"short": "EasySMX X05Pro Wireless Gaming Controller for PC",
+"img": "https://images-na.ssl-images-amazon.com/images/I/71mZ9BA6hpL._AC_SL400_.jpg",
+"url": "https://www.amazon.com/dp/B0FMYGPSP8?tag=steelgames-20",
+"kind": "controller"
 },
 {
 "rank": 28,
@@ -210,7 +210,7 @@
 "kind": "mouse"
 },
 {
-"rank": 30,
+"rank": 29,
 "asin": "B07NSSPV9S",
 "name": "Logitech G703 Lightspeed Wireless Gaming Mouse, Hero 25K Sensor - Black | Lightweight Gaming Mouse, PowerPlay Compatible, Lig",
 "short": "Logitech G703 Lightspeed Wireless Gaming Mouse",
