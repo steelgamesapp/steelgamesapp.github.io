@@ -1,5 +1,5 @@
 {
-"updated": "2026-12-27T23:49:27Z",
+"updated": "2026-12-28T06:21:37Z",
 "source": "Amazon Best Sellers: PC Games & Accessories",
 "items": [
 {
@@ -30,7 +30,7 @@
 "kind": "headset"
 },
 {
-"rank": 8,
+"rank": 7,
 "asin": "B07GBZ4Q68",
 "name": "Logitech G502 Hero Wired Gaming Mouse, Hero 25K Sensor for PC/Mac | High Performance, 25,600 DPI, RGB, Adjustable Weights, 11",
 "short": "Logitech G502 Hero Wired Gaming Mouse",
@@ -39,7 +39,7 @@
 "kind": "mouse"
 },
 {
-"rank": 9,
+"rank": 8,
 "asin": "B0C3BV19Q3",
 "name": "HyperX Cloud III Wired Gaming Headset for PC, PS5, PS4, Xbox Series X | S | USB-C + USB-A + 3.5mm Connectivity | Memory Foam",
 "short": "HyperX Cloud III Wired Gaming Headset for PC",
@@ -76,12 +76,12 @@
 },
 {
 "rank": 13,
-"asin": "B0DCBX86VD",
-"name": "Face Cushion Pad for Meta Quest 2 VR Facial Interface Replacement PU Leather Foam for Oculus Quest 2 Vr Cover",
-"short": "Face Cushion Pad for Meta Quest 2 VR Facial Interface",
-"img": "https://images-na.ssl-images-amazon.com/images/I/71PlczXFc8L._AC_SL400_.jpg",
-"url": "https://www.amazon.com/dp/B0DCBX86VD?tag=steelgames-20",
-"kind": "gear"
+"asin": "B081415GCS",
+"name": "Logitech G733 Lightspeed Wireless Gaming Headset - Black | Suspension Headband, Blue VO!CE Mic, PRO-G Audio, PC, PS5, PS4, Sw",
+"short": "Logitech G733 Lightspeed Wireless Gaming Headset",
+"img": "https://images-na.ssl-images-amazon.com/images/I/710MzmBFzkL._AC_SL400_.jpg",
+"url": "https://www.amazon.com/dp/B081415GCS?tag=steelgames-20",
+"kind": "headset"
 },
 {
 "rank": 14,
@@ -94,12 +94,12 @@
 },
 {
 "rank": 15,
-"asin": "B081415GCS",
-"name": "Logitech G733 Lightspeed Wireless Gaming Headset - Black | Suspension Headband, Blue VO!CE Mic, PRO-G Audio, PC, PS5, PS4, Sw",
-"short": "Logitech G733 Lightspeed Wireless Gaming Headset",
-"img": "https://images-na.ssl-images-amazon.com/images/I/710MzmBFzkL._AC_SL400_.jpg",
-"url": "https://www.amazon.com/dp/B081415GCS?tag=steelgames-20",
-"kind": "headset"
+"asin": "B0DCBX86VD",
+"name": "Face Cushion Pad for Meta Quest 2 VR Facial Interface Replacement PU Leather Foam for Oculus Quest 2 Vr Cover",
+"short": "Face Cushion Pad for Meta Quest 2 VR Facial Interface",
+"img": "https://images-na.ssl-images-amazon.com/images/I/71PlczXFc8L._AC_SL400_.jpg",
+"url": "https://www.amazon.com/dp/B0DCBX86VD?tag=steelgames-20",
+"kind": "gear"
 },
 {
 "rank": 16,
@@ -165,21 +165,21 @@
 "kind": "gear"
 },
 {
+"rank": 23,
+"asin": "B09C13PZX7",
+"name": "Razer Basilisk V3 Customizable RGB Wired Ergonomic Gaming Mouse, Black | Fastest Gaming Mouse Switch, Chroma RGB Lighting, 26",
+"short": "Razer Basilisk V3 Customizable RGB Wired Ergonomic Gaming",
+"img": "https://images-na.ssl-images-amazon.com/images/I/61AcT0ZuO3L._AC_SL400_.jpg",
+"url": "https://www.amazon.com/dp/B09C13PZX7?tag=steelgames-20",
+"kind": "mouse"
+},
+{
 "rank": 24,
 "asin": "B092CRH1RX",
 "name": "Logitech G502 X Lightspeed Wireless Gaming Mouse for PC/MacOS - Black | Wireless mouse with optical switches, 13 buttons, <14",
 "short": "Logitech G502 X Lightspeed Wireless Gaming Mouse for",
 "img": "https://images-na.ssl-images-amazon.com/images/I/61eq3HKPzzL._AC_SL400_.jpg",
 "url": "https://www.amazon.com/dp/B092CRH1RX?tag=steelgames-20",
-"kind": "mouse"
-},
-{
-"rank": 25,
-"asin": "B09C13PZX7",
-"name": "Razer Basilisk V3 Customizable RGB Wired Ergonomic Gaming Mouse, Black | Fastest Gaming Mouse Switch, Chroma RGB Lighting, 26",
-"short": "Razer Basilisk V3 Customizable RGB Wired Ergonomic Gaming",
-"img": "https://images-na.ssl-images-amazon.com/images/I/61AcT0ZuO3L._AC_SL400_.jpg",
-"url": "https://www.amazon.com/dp/B09C13PZX7?tag=steelgames-20",
 "kind": "mouse"
 },
 {
@@ -201,13 +201,22 @@
 "kind": "headset"
 },
 {
-"rank": 29,
-"asin": "B0D3TGPT5F",
-"name": "KIWI design K4 Head Strap for Quest 3/3S, Adjustable & Comfort & No Battery | Upgraded Dial for Snug Fit, Weight-Balanced Des",
-"short": "KIWI design K4 Head Strap for Quest 3/3S",
-"img": "https://images-na.ssl-images-amazon.com/images/I/61Ggq3-nAjL._AC_SL400_.jpg",
-"url": "https://www.amazon.com/dp/B0D3TGPT5F?tag=steelgames-20",
-"kind": "gear"
+"rank": 28,
+"asin": "B0BXBC26X8",
+"name": "Razer Basilisk V3 X HyperSpeed Customizable Wireless Gaming Mouse, Black | Mechanical Switches Gen-2, 5G Advanced 18K Optical",
+"short": "Razer Basilisk V3 X HyperSpeed Customizable Wireless Gaming",
+"img": "https://images-na.ssl-images-amazon.com/images/I/71jvxQ6NoqL._AC_SL400_.jpg",
+"url": "https://www.amazon.com/dp/B0BXBC26X8?tag=steelgames-20",
+"kind": "mouse"
+},
+{
+"rank": 30,
+"asin": "B07NSSPV9S",
+"name": "Logitech G703 Lightspeed Wireless Gaming Mouse, Hero 25K Sensor - Black | Lightweight Gaming Mouse, PowerPlay Compatible, Lig",
+"short": "Logitech G703 Lightspeed Wireless Gaming Mouse",
+"img": "https://images-na.ssl-images-amazon.com/images/I/61-jAartdjL._AC_SL400_.jpg",
+"url": "https://www.amazon.com/dp/B07NSSPV9S?tag=steelgames-20",
+"kind": "mouse"
 }
 ]
 }
