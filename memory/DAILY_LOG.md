@@ -1,5 +1,11 @@
 # Daily delta log (newest first, under 10 lines per entry, no secrets: repo is public)
 
+## 2026-12-28
+- Did: daily SEO guide, best Warner Bros PC game deals (Dec 28)
+- Changed: guides index, sitemap
+- Decided: skip full build_seo locally (slow, rewrites many pages); CI rebuilds
+- Open: none
+
 ## 2026-12-27
 - Did: daily SEO guide, best Bandai Namco PC game deals (Dec 27)
 - Changed: guides index, sitemap
