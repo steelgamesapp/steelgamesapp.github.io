@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-28T11:40:46Z",
+ "updated": "2026-12-28T22:34:24Z",
  "gear": [
   {
    "brand": "Satechi",
@@ -48,30 +48,12 @@
   },
   {
    "brand": "SOLAKAKA",
-   "name": "SOLAKAKA A75 and SM822 Keyboard and Mouse Combo",
-   "price": 80.99,
-   "was": 115.99,
-   "off": 30,
-   "url": "https://solakaka.sjv.io/c/8059330/4088125/59170?prodsku=16050768544047&u=https%3A%2F%2Fsolakaka.com%2Fproducts%2Fsolakaka-a75-and-sm822-wireless-keyboard-and-mouse-combo&intsrc=APIG_37975",
-   "img": "https://cdn.shopify.com/s/files/1/0910/3661/4959/files/A75-SM822-purple-keyboard.png?v=1793687109"
-  },
-  {
-   "brand": "SOLAKAKA",
    "name": "SOLAKAKA KI99 Pro Wireless Mechanical Keyboard Non-Silent Version",
    "price": 66.99,
    "was": 95.99,
    "off": 30,
    "url": "https://solakaka.sjv.io/c/8059330/4088125/59170?prodsku=10669495189807&u=https%3A%2F%2Fsolakaka.com%2Fproducts%2Fsolakaka-ki99pro-wireless-mechanical-keyboard&intsrc=APIG_37975",
    "img": "https://cdn.shopify.com/s/files/1/0910/3661/4959/files/KI99PRO-White.jpg?v=1751334751"
-  },
-  {
-   "brand": "AutoFull",
-   "name": "AutoFull G7 White Ergonomic Gaming Chair",
-   "price": 569.99,
-   "was": 799.99,
-   "off": 29,
-   "url": "https://go.sjv.io/c/8059330/2860735/32662?prodsku=47372056330489&u=https%3A%2F%2Fwww.autofull.com%2Fproducts%2Fautofull-g7-white-ergonomic-gaming-chair&intsrc=APIG_22782",
-   "img": "https://cdn.shopify.com/s/files/1/0303/9805/4531/files/4_e1cc90d2-9b87-4d70-94ab-c78dbe_428b8f84-7358-49ce-ad5c-13e48cef23b5.jpg?v=1777458727"
   },
   {
    "brand": "AutoFull",
@@ -119,6 +101,15 @@
    "img": "https://cdn.shopify.com/s/files/1/0910/3661/4959/files/SOLAKAKA_SM600_Wireless_Gaming_Mouse.png?v=1776046234"
   },
   {
+   "brand": "SOLAKAKA",
+   "name": "SOLAKAKA KI99 Pro and SM822 Mouse ,Wireless Keyboard and Mouse Combo",
+   "price": 75.99,
+   "was": 95.99,
+   "off": 21,
+   "url": "https://solakaka.sjv.io/c/8059330/4088125/59170?prodsku=16042394747183&u=https%3A%2F%2Fsolakaka.com%2Fproducts%2Fsolakaka-ki99-pro-and-sm822-wireless-keyboard-and-mouse-combo&intsrc=APIG_37975",
+   "img": "https://cdn.shopify.com/s/files/1/0910/3661/4959/files/KI99Pro-SM822.png?v=1783058464"
+  },
+  {
    "brand": "Satechi",
    "name": "Slim EX3 Wireless Keyboard",
    "price": 55.99,
@@ -144,6 +135,15 @@
    "off": 20,
    "url": "https://satechi.pxf.io/c/8059330/3856653/50830?prodsku=4852959707224&u=https%3A%2F%2Fsatechi.com%2Fproducts%2Fslim-x1-bluetooth-backlit-keyboard&intsrc=APIG_32670",
    "img": "https://cdn.shopify.com/s/files/1/1520/4366/products/slim-x1-bluetooth-backlit-keyboard-keyboards-satechi-506228.jpg?v=1762440689"
+  },
+  {
+   "brand": "AutoFull",
+   "name": "AutoFull G7 White Ergonomic Gaming Chair",
+   "price": 569.99,
+   "was": 669.99,
+   "off": 15,
+   "url": "https://go.sjv.io/c/8059330/2860735/32662?prodsku=49026125037817&u=https%3A%2F%2Fwww.autofull.com%2Fproducts%2Fautofull-g7-ergonomic-gaming-chair-white&intsrc=APIG_22782",
+   "img": "https://cdn.shopify.com/s/files/1/0303/9805/4531/files/4_e1cc90d2-9b87-4d70-94ab-c78dbe_428b8f84-7358-49ce-ad5c-13e48cef23b5.jpg?v=1777458727"
   }
  ],
  "games": [
@@ -228,14 +228,6 @@
    "img": "https://cdn.loaded.com/500x706/media/catalog/product/1/1/111-1119967_cyberpunk-2077-yellow-plain-background-wallpaper-cyberpunk-2077_4.jpg"
   },
   {
-   "name": "HELLDIVERS 2 Super Citizen Edition PC",
-   "price": 35.49,
-   "was": 59.99,
-   "off": 41,
-   "url": "https://go.loaded.com/c/8059330/1625317/18216?prodsku=HLDV2SEPC&u=https%3A%2F%2Fwww.loaded.com%2Fhelldivers-2-super-citizen-edition-pc-steam%3F__currency%3Dusd&intsrc=APIG_12134",
-   "img": "https://cdn.loaded.com/500x706/media/catalog/product/n/e/new_project_-_2023-10-02t111721.509_1.jpg"
-  },
-  {
    "name": "Black Myth: Wukong PC",
    "price": 38.69,
    "was": 59.99,
@@ -292,14 +284,6 @@
    "img": "https://cdn.loaded.com/500x706/media/catalog/product/s/i/sims4cl.jpg"
   },
   {
-   "name": "The Sims 4 - Get Together PC",
-   "price": 10.99,
-   "was": 39.99,
-   "off": 73,
-   "url": "https://go.loaded.com/c/8059330/1625317/18216?prodsku=5035224112753&u=https%3A%2F%2Fwww.loaded.com%2Fthe-sims-4-get-together-pc-cd-key-origin%3F__currency%3Dusd&intsrc=APIG_12134",
-   "img": "https://cdn.loaded.com/500x706/media/catalog/product/s/i/sims4gte.jpg"
-  },
-  {
    "name": "HELLDIVERS 2 PC",
    "price": 23.19,
    "was": 39.99,
@@ -332,32 +316,48 @@
    "img": "https://cdn.loaded.com/500x706/media/catalog/product/n/e/new_project_7__2.jpg"
   },
   {
-   "name": "Assassin's Creed Brotherhood (PC)",
-   "price": 3.59,
+   "name": "Assassin's Creed Revelations PC",
+   "price": 4.59,
    "was": 16.09,
-   "off": 78,
-   "url": "https://go.loaded.com/c/8059330/1625317/18216?prodsku=3307217926909&u=https%3A%2F%2Fwww.loaded.com%2Fassassin-s-creed-brotherhood-pc%3F__currency%3Dusd&intsrc=APIG_12134",
-   "img": "https://cdn.loaded.com/500x706/media/catalog/product/a/s/assassin_s_creed_brotherhood_pc.png"
+   "off": 71,
+   "url": "https://go.loaded.com/c/8059330/1625317/18216?prodsku=3307215588277&u=https%3A%2F%2Fwww.loaded.com%2Fassassin-s-creed-revelations-pc%3F__currency%3Dusd&intsrc=APIG_12134",
+   "img": "https://cdn.loaded.com/500x706/media/catalog/product/a/s/assassin_s_creed_revelations_pc.png"
+  },
+  {
+   "name": "Final Fantasy XIII PC",
+   "price": 5.49,
+   "was": 14.19,
+   "off": 61,
+   "url": "https://go.loaded.com/c/8059330/1625317/18216?prodsku=FINALFANT13PC&u=https%3A%2F%2Fwww.loaded.com%2Ffinal-fantasy-xiii-pc-steam%3F__currency%3Dusd&intsrc=APIG_12134",
+   "img": "https://cdn.loaded.com/500x706/media/catalog/product/f/i/final_fantasy_xiii_pc.jpg"
+  },
+  {
+   "name": "Assassin's Creed 2 PC",
+   "price": 3.19,
+   "was": 12.89,
+   "off": 75,
+   "url": "https://go.loaded.com/c/8059330/1625317/18216?prodsku=ASSNSCR2PC&u=https%3A%2F%2Fwww.loaded.com%2Fassassins-creed-2-uplay-pc%3F__currency%3Dusd&intsrc=APIG_12134",
+   "img": "https://cdn.loaded.com/500x706/media/catalog/product/a/s/assassins-creed-2-pc-cover-cdkeys.jpg"
   }
  ],
  "cards": [
   {
-   "card": "Nintendo eShop",
-   "face": 10,
-   "store": "Kinguin",
-   "usd": 8.56,
-   "approx": true,
-   "off": 14,
-   "url": "https://kinguin.sjv.io/c/8059330/3856237/50048?prodsku=3926&u=https%3A%2F%2Fwww.kinguin.net%2Fen%2Fcategory%2F3926%2Fnintendo-eshop-prepaid-card-usd-10-us-key%3Fnosalesbooster%3D1%26currency%3DUSD&intsrc=APIG_32658&subId1=site-bf-card-nintendo10-kinguin"
-  },
-  {
    "card": "Xbox",
    "face": 10,
    "store": "Kinguin",
-   "usd": 8.79,
+   "usd": 8.67,
    "approx": true,
-   "off": 12,
+   "off": 13,
    "url": "https://kinguin.sjv.io/c/8059330/3856237/50048?prodsku=11097&u=https%3A%2F%2Fwww.kinguin.net%2Fen%2Fcategory%2F11097%2Fxbox-live-us-10-usd-prepaid%3Fnosalesbooster%3D1%26currency%3DUSD&intsrc=APIG_32658&subId1=site-bf-card-xbox10-kinguin"
+  },
+  {
+   "card": "Nintendo eShop",
+   "face": 10,
+   "store": "Kinguin",
+   "usd": 8.65,
+   "approx": true,
+   "off": 13,
+   "url": "https://kinguin.sjv.io/c/8059330/3856237/50048?prodsku=3926&u=https%3A%2F%2Fwww.kinguin.net%2Fen%2Fcategory%2F3926%2Fnintendo-eshop-prepaid-card-usd-10-us-key%3Fnosalesbooster%3D1%26currency%3DUSD&intsrc=APIG_32658&subId1=site-bf-card-nintendo10-kinguin"
   },
   {
    "card": "PlayStation Store",
@@ -372,37 +372,19 @@
    "card": "Xbox",
    "face": 100,
    "store": "Kinguin",
-   "usd": 88.68,
+   "usd": 88.74,
    "approx": true,
    "off": 11,
    "url": "https://kinguin.sjv.io/c/8059330/3856237/50048?prodsku=19173&u=https%3A%2F%2Fwww.kinguin.net%2Fen%2Fcategory%2F19173%2Fxbox-live-usd-100-prepaid-card-us%3Fnosalesbooster%3D1%26currency%3DUSD&intsrc=APIG_32658&subId1=site-bf-card-xbox100-kinguin"
   },
   {
-   "card": "PlayStation Store",
-   "face": 100,
-   "store": "Kinguin",
-   "usd": 91.29,
-   "approx": true,
-   "off": 9,
-   "url": "https://kinguin.sjv.io/c/8059330/3856237/50048?prodsku=38378&u=https%3A%2F%2Fwww.kinguin.net%2Fen%2Fcategory%2F38378%2Fplaystation-network-card-usd-100-gift-card-us%3Fnosalesbooster%3D1%26currency%3DUSD&intsrc=APIG_32658&subId1=site-bf-card-psn100-kinguin"
-  },
-  {
    "card": "Xbox",
    "face": 50,
    "store": "Kinguin",
-   "usd": 45.68,
+   "usd": 45.73,
    "approx": true,
    "off": 9,
    "url": "https://kinguin.sjv.io/c/8059330/3856237/50048?prodsku=7234&u=https%3A%2F%2Fwww.kinguin.net%2Fen%2Fcategory%2F7234%2Fxbox-live-usd-50-prepaid-card-us%3Fnosalesbooster%3D1%26currency%3DUSD&intsrc=APIG_32658&subId1=site-bf-card-xbox50-kinguin"
-  },
-  {
-   "card": "PlayStation Store",
-   "face": 50,
-   "store": "Kinguin",
-   "usd": 46.49,
-   "approx": true,
-   "off": 7,
-   "url": "https://kinguin.sjv.io/c/8059330/3856237/50048?prodsku=1970&u=https%3A%2F%2Fwww.kinguin.net%2Fen%2Fcategory%2F1970%2Fplaystation-network-card-usd-50-gift-card-us%3Fnosalesbooster%3D1%26currency%3DUSD&intsrc=APIG_32658&subId1=site-bf-card-psn50-kinguin"
   },
   {
    "card": "Nintendo eShop",
@@ -412,6 +394,24 @@
    "approx": false,
    "off": 7,
    "url": "https://impact.gameseal.com/c/8059330/3035464/25825?prodsku=1003&u=https%3A%2F%2Fgameseal.com%2Fnintendo-eshop-card-20-usd-key-united-states%3Fcurrency%3DUSD&intsrc=APIG_24509&subId1=site-bf-card-nintendo20-gameseal"
+  },
+  {
+   "card": "Nintendo eShop",
+   "face": 35,
+   "store": "Gameseal",
+   "usd": 32.48,
+   "approx": false,
+   "off": 7,
+   "url": "https://impact.gameseal.com/c/8059330/3035464/25825?prodsku=1004&u=https%3A%2F%2Fgameseal.com%2Fnintendo-eshop-card-35-usd-key-united-states%3Fcurrency%3DUSD&intsrc=APIG_24509&subId1=site-bf-card-nintendo35-gameseal"
+  },
+  {
+   "card": "PlayStation Store",
+   "face": 100,
+   "store": "Kinguin",
+   "usd": 93.54,
+   "approx": true,
+   "off": 6,
+   "url": "https://kinguin.sjv.io/c/8059330/3856237/50048?prodsku=38378&u=https%3A%2F%2Fwww.kinguin.net%2Fen%2Fcategory%2F38378%2Fplaystation-network-card-usd-100-gift-card-us%3Fnosalesbooster%3D1%26currency%3DUSD&intsrc=APIG_32658&subId1=site-bf-card-psn100-kinguin"
   }
  ]
 }
