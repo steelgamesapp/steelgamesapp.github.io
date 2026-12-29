@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-29T07:17:24Z",
+ "updated": "2026-12-29T17:21:06Z",
  "gear": [
   {
    "brand": "Satechi",
@@ -45,6 +45,15 @@
    "off": 30,
    "url": "https://solakaka.sjv.io/c/8059330/4088125/59170?prodsku=10464499859759&u=https%3A%2F%2Fsolakaka.com%2Fproducts%2Fsolakaka-ki75-gaming-keyboard&intsrc=APIG_37975",
    "img": "https://cdn.shopify.com/s/files/1/0910/3661/4959/files/Ki75WirelessKeyboard.png?v=1792119354"
+  },
+  {
+   "brand": "SOLAKAKA",
+   "name": "SOLAKAKA A75 and SM822 Keyboard and Mouse Combo",
+   "price": 80.99,
+   "was": 115.99,
+   "off": 30,
+   "url": "https://solakaka.sjv.io/c/8059330/4088125/59170?prodsku=16050768544047&u=https%3A%2F%2Fsolakaka.com%2Fproducts%2Fsolakaka-a75-and-sm822-wireless-keyboard-and-mouse-combo&intsrc=APIG_37975",
+   "img": "https://cdn.shopify.com/s/files/1/0910/3661/4959/files/A75-SM822-purple-keyboard.png?v=1793687109"
   },
   {
    "brand": "SOLAKAKA",
@@ -101,15 +110,6 @@
    "img": "https://cdn.shopify.com/s/files/1/0910/3661/4959/files/SOLAKAKA_SM600_Wireless_Gaming_Mouse.png?v=1776046234"
   },
   {
-   "brand": "SOLAKAKA",
-   "name": "SOLAKAKA KI99 Pro and SM822 Mouse ,Wireless Keyboard and Mouse Combo",
-   "price": 75.99,
-   "was": 95.99,
-   "off": 21,
-   "url": "https://solakaka.sjv.io/c/8059330/4088125/59170?prodsku=16042394747183&u=https%3A%2F%2Fsolakaka.com%2Fproducts%2Fsolakaka-ki99-pro-and-sm822-wireless-keyboard-and-mouse-combo&intsrc=APIG_37975",
-   "img": "https://cdn.shopify.com/s/files/1/0910/3661/4959/files/KI99Pro-SM822.png?v=1783058464"
-  },
-  {
    "brand": "Satechi",
    "name": "Slim EX3 Wireless Keyboard",
    "price": 55.99,
@@ -129,12 +129,12 @@
   },
   {
    "brand": "Satechi",
-   "name": "Slim X1 Bluetooth Backlit Keyboard",
-   "price": 55.99,
-   "was": 69.99,
+   "name": "Slim X2 Bluetooth Backlit Keyboard",
+   "price": 63.99,
+   "was": 79.99,
    "off": 20,
-   "url": "https://satechi.pxf.io/c/8059330/3856653/50830?prodsku=4852959707224&u=https%3A%2F%2Fsatechi.com%2Fproducts%2Fslim-x1-bluetooth-backlit-keyboard&intsrc=APIG_32670",
-   "img": "https://cdn.shopify.com/s/files/1/1520/4366/products/slim-x1-bluetooth-backlit-keyboard-keyboards-satechi-506228.jpg?v=1762440689"
+   "url": "https://satechi.pxf.io/c/8059330/3856653/50830?prodsku=39389025173592&u=https%3A%2F%2Fsatechi.com%2Fproducts%2Fslim-x2-bluetooth-backlit-keyboard&intsrc=APIG_32670",
+   "img": "https://cdn.shopify.com/s/files/1/1520/4366/products/slim-x2-bluetooth-backlit-keyboard-keyboards-satechi-501663.jpg?v=1762440827"
   },
   {
    "brand": "AutoFull",
@@ -156,10 +156,18 @@
    "img": "https://cdn.loaded.com/500x706/media/catalog/product/b/o/borderlands_4_de_cdkeys.png"
   },
   {
-   "name": "SILENT HILL 2 PC",
-   "price": 18.09,
+   "name": "Red Dead Redemption 2 PC - Rockstar Games Launcher",
+   "price": 12.89,
    "was": 77.39,
-   "off": 77,
+   "off": 83,
+   "url": "https://go.loaded.com/c/8059330/1625317/18216?prodsku=RDDDR2PC_2&u=https%3A%2F%2Fwww.loaded.com%2Fred-dead-redemption-2-pc-rockstar-cd-key%3F__currency%3Dusd&intsrc=APIG_12134",
+   "img": "https://cdn.loaded.com/500x706/media/catalog/product/f/i/fifa-22-pc-game-origin-cover_4_.jpg"
+  },
+  {
+   "name": "SILENT HILL 2 PC",
+   "price": 18.69,
+   "was": 77.39,
+   "off": 76,
    "url": "https://go.loaded.com/c/8059330/1625317/18216?prodsku=SLHL2PC&u=https%3A%2F%2Fwww.loaded.com%2Fsilent-hill-2-pc-steam%3F__currency%3Dusd&intsrc=APIG_12134",
    "img": "https://cdn.loaded.com/500x706/media/catalog/product/s/i/silent_hill_2.jpg"
   },
@@ -170,14 +178,6 @@
    "off": 66,
    "url": "https://go.loaded.com/c/8059330/1625317/18216?prodsku=MSTHWPC_NA&u=https%3A%2F%2Fwww.loaded.com%2Fmonster-hunter-wilds-pc-na-steam%3F__currency%3Dusd&intsrc=APIG_12134",
    "img": "https://cdn.loaded.com/500x706/media/catalog/product/m/o/monster_hunter_wilds_1.png"
-  },
-  {
-   "name": "Cyberpunk 2077: Ultimate Edition PC (GOG)",
-   "price": 27.09,
-   "was": 77.39,
-   "off": 65,
-   "url": "https://go.loaded.com/c/8059330/1625317/18216?prodsku=CPK77UEPC_GOG&u=https%3A%2F%2Fwww.loaded.com%2Fcyberpunk-2077-ultimate-edition-pc-gog%3F__currency%3Dusd&intsrc=APIG_12134",
-   "img": "https://cdn.loaded.com/500x706/media/catalog/product/c/y/cyberpunk_gog.png"
   },
   {
    "name": "Borderlands 4 PC",
@@ -194,14 +194,6 @@
    "off": 50,
    "url": "https://go.loaded.com/c/8059330/1625317/18216?prodsku=BF6EAPC&u=https%3A%2F%2Fwww.loaded.com%2Fbattlefield-6-pc-eaapp%3F__currency%3Dusd&intsrc=APIG_12134",
    "img": "https://cdn.loaded.com/500x706/media/catalog/product/b/a/battlefield_6_pc_cdkeys_1.png"
-  },
-  {
-   "name": "Black Myth: Wukong Digital Deluxe Edition PC",
-   "price": 43.19,
-   "was": 69.99,
-   "off": 38,
-   "url": "https://go.loaded.com/c/8059330/1625317/18216?prodsku=BCKMWGDEPC&u=https%3A%2F%2Fwww.loaded.com%2Fblack-myth-wukong-digital-deluxe-edition-pc-steam%3F__currency%3Dusd&intsrc=APIG_12134",
-   "img": "https://cdn.loaded.com/500x706/media/catalog/product/b/l/black_myth_wukong_de.jpg"
   },
   {
    "name": "Hogwarts Legacy PC",
@@ -234,14 +226,6 @@
    "off": 36,
    "url": "https://go.loaded.com/c/8059330/1625317/18216?prodsku=BCKMWGPC&u=https%3A%2F%2Fwww.loaded.com%2Fblack-myth-wukong-pc-steam%3F__currency%3Dusd&intsrc=APIG_12134",
    "img": "https://cdn.loaded.com/500x706/media/catalog/product/b/l/black-myth-wukong-steam.jpg"
-  },
-  {
-   "name": "FINAL FANTASY XVI PC",
-   "price": 18.99,
-   "was": 57.99,
-   "off": 67,
-   "url": "https://go.loaded.com/c/8059330/1625317/18216?prodsku=FLFYXVIPC&u=https%3A%2F%2Fwww.loaded.com%2Ffinal-fantasy-xvi-pc-steam%3F__currency%3Dusd&intsrc=APIG_12134",
-   "img": "https://cdn.loaded.com/500x706/media/catalog/product/f/i/final_fantasy_xvi_.png"
   },
   {
    "name": "SILENT HILL: Townfall PC",
@@ -285,9 +269,9 @@
   },
   {
    "name": "The Sims 4 - Cottage Living PC",
-   "price": 12.19,
+   "price": 12.89,
    "was": 45.09,
-   "off": 73,
+   "off": 71,
    "url": "https://go.loaded.com/c/8059330/1625317/18216?prodsku=TS4CTLVPC&u=https%3A%2F%2Fwww.loaded.com%2Fthe-sims-4-cottage-living-pc-origin%3F__currency%3Dusd&intsrc=APIG_12134",
    "img": "https://cdn.loaded.com/500x706/media/catalog/product/s/i/sims4cl.jpg"
   },
@@ -316,6 +300,14 @@
    "img": "https://cdn.loaded.com/500x706/media/catalog/product/u/n/untitled_design.png"
   },
   {
+   "name": "Minecraft: Java & Bedrock Edition PC (WW)",
+   "price": 11.59,
+   "was": 32.19,
+   "off": 64,
+   "url": "https://go.loaded.com/c/8059330/1625317/18216?prodsku=MNCJBEPC_WW&u=https%3A%2F%2Fwww.loaded.com%2Fminecraft-java-bedrock-edition-pc-ww%3F__currency%3Dusd&intsrc=APIG_12134",
+   "img": "https://cdn.loaded.com/500x706/media/catalog/product/n/e/new_project_88__2_1.jpg"
+  },
+  {
    "name": "Silent Hill Homecoming PC",
    "price": 2.79,
    "was": 23.19,
@@ -332,12 +324,20 @@
    "img": "https://cdn.loaded.com/500x706/media/catalog/product/n/e/new_project_7__2.jpg"
   },
   {
-   "name": "Assassin's Creed Brotherhood (PC)",
-   "price": 3.59,
+   "name": "Assassin's Creed Revelations PC",
+   "price": 4.59,
    "was": 16.09,
-   "off": 78,
-   "url": "https://go.loaded.com/c/8059330/1625317/18216?prodsku=3307217926909&u=https%3A%2F%2Fwww.loaded.com%2Fassassin-s-creed-brotherhood-pc%3F__currency%3Dusd&intsrc=APIG_12134",
-   "img": "https://cdn.loaded.com/500x706/media/catalog/product/a/s/assassin_s_creed_brotherhood_pc.png"
+   "off": 71,
+   "url": "https://go.loaded.com/c/8059330/1625317/18216?prodsku=3307215588277&u=https%3A%2F%2Fwww.loaded.com%2Fassassin-s-creed-revelations-pc%3F__currency%3Dusd&intsrc=APIG_12134",
+   "img": "https://cdn.loaded.com/500x706/media/catalog/product/a/s/assassin_s_creed_revelations_pc.png"
+  },
+  {
+   "name": "Final Fantasy XIII PC",
+   "price": 5.49,
+   "was": 14.19,
+   "off": 61,
+   "url": "https://go.loaded.com/c/8059330/1625317/18216?prodsku=FINALFANT13PC&u=https%3A%2F%2Fwww.loaded.com%2Ffinal-fantasy-xiii-pc-steam%3F__currency%3Dusd&intsrc=APIG_12134",
+   "img": "https://cdn.loaded.com/500x706/media/catalog/product/f/i/final_fantasy_xiii_pc.jpg"
   }
  ],
  "cards": [
@@ -345,45 +345,36 @@
    "card": "Xbox",
    "face": 10,
    "store": "Kinguin",
-   "usd": 8.67,
+   "usd": 8.64,
    "approx": true,
-   "off": 13,
+   "off": 14,
    "url": "https://kinguin.sjv.io/c/8059330/3856237/50048?prodsku=11097&u=https%3A%2F%2Fwww.kinguin.net%2Fen%2Fcategory%2F11097%2Fxbox-live-us-10-usd-prepaid%3Fnosalesbooster%3D1%26currency%3DUSD&intsrc=APIG_32658&subId1=site-bf-card-xbox10-kinguin"
-  },
-  {
-   "card": "Xbox",
-   "face": 100,
-   "store": "Kinguin",
-   "usd": 86.71,
-   "approx": true,
-   "off": 13,
-   "url": "https://kinguin.sjv.io/c/8059330/3856237/50048?prodsku=19173&u=https%3A%2F%2Fwww.kinguin.net%2Fen%2Fcategory%2F19173%2Fxbox-live-usd-100-prepaid-card-us%3Fnosalesbooster%3D1%26currency%3DUSD&intsrc=APIG_32658&subId1=site-bf-card-xbox100-kinguin"
   },
   {
    "card": "Nintendo eShop",
    "face": 10,
    "store": "Kinguin",
-   "usd": 8.68,
+   "usd": 8.65,
    "approx": true,
    "off": 13,
    "url": "https://kinguin.sjv.io/c/8059330/3856237/50048?prodsku=3926&u=https%3A%2F%2Fwww.kinguin.net%2Fen%2Fcategory%2F3926%2Fnintendo-eshop-prepaid-card-usd-10-us-key%3Fnosalesbooster%3D1%26currency%3DUSD&intsrc=APIG_32658&subId1=site-bf-card-nintendo10-kinguin"
   },
   {
-   "card": "PlayStation Store",
-   "face": 75,
+   "card": "Xbox",
+   "face": 100,
    "store": "Kinguin",
-   "usd": 66.74,
+   "usd": 88.36,
    "approx": true,
-   "off": 11,
-   "url": "https://kinguin.sjv.io/c/8059330/3856237/50048?prodsku=41259&u=https%3A%2F%2Fwww.kinguin.net%2Fen%2Fcategory%2F41259%2Fplaystation-network-card-usd-75-gift-card-us%3Fnosalesbooster%3D1%26currency%3DUSD&intsrc=APIG_32658&subId1=site-bf-card-psn75-kinguin"
+   "off": 12,
+   "url": "https://kinguin.sjv.io/c/8059330/3856237/50048?prodsku=19173&u=https%3A%2F%2Fwww.kinguin.net%2Fen%2Fcategory%2F19173%2Fxbox-live-usd-100-prepaid-card-us%3Fnosalesbooster%3D1%26currency%3DUSD&intsrc=APIG_32658&subId1=site-bf-card-xbox100-kinguin"
   },
   {
    "card": "Xbox",
    "face": 50,
    "store": "Kinguin",
-   "usd": 44.31,
+   "usd": 44.95,
    "approx": true,
-   "off": 11,
+   "off": 10,
    "url": "https://kinguin.sjv.io/c/8059330/3856237/50048?prodsku=7234&u=https%3A%2F%2Fwww.kinguin.net%2Fen%2Fcategory%2F7234%2Fxbox-live-usd-50-prepaid-card-us%3Fnosalesbooster%3D1%26currency%3DUSD&intsrc=APIG_32658&subId1=site-bf-card-xbox50-kinguin"
   },
   {
@@ -396,13 +387,13 @@
    "url": "https://impact.gameseal.com/c/8059330/3035464/25825?prodsku=1004&u=https%3A%2F%2Fgameseal.com%2Fnintendo-eshop-card-35-usd-key-united-states%3Fcurrency%3DUSD&intsrc=APIG_24509&subId1=site-bf-card-nintendo35-gameseal"
   },
   {
-   "card": "Xbox",
-   "face": 15,
+   "card": "PlayStation Store",
+   "face": 100,
    "store": "Kinguin",
-   "usd": 13.98,
+   "usd": 92.96,
    "approx": true,
    "off": 7,
-   "url": "https://kinguin.sjv.io/c/8059330/3856237/50048?prodsku=6319&u=https%3A%2F%2Fwww.kinguin.net%2Fen%2Fcategory%2F6319%2Fxbox-live-usd-15-prepaid-card-us%3Fnosalesbooster%3D1%26currency%3DUSD&intsrc=APIG_32658&subId1=site-bf-card-xbox15-kinguin"
+   "url": "https://kinguin.sjv.io/c/8059330/3856237/50048?prodsku=38378&u=https%3A%2F%2Fwww.kinguin.net%2Fen%2Fcategory%2F38378%2Fplaystation-network-card-usd-100-gift-card-us%3Fnosalesbooster%3D1%26currency%3DUSD&intsrc=APIG_32658&subId1=site-bf-card-psn100-kinguin"
   },
   {
    "card": "Nintendo eShop",
@@ -412,6 +403,15 @@
    "approx": false,
    "off": 7,
    "url": "https://impact.gameseal.com/c/8059330/3035464/25825?prodsku=1003&u=https%3A%2F%2Fgameseal.com%2Fnintendo-eshop-card-20-usd-key-united-states%3Fcurrency%3DUSD&intsrc=APIG_24509&subId1=site-bf-card-nintendo20-gameseal"
+  },
+  {
+   "card": "Nintendo eShop",
+   "face": 50,
+   "store": "Gameseal",
+   "usd": 46.4,
+   "approx": true,
+   "off": 7,
+   "url": "https://impact.gameseal.com/c/8059330/3722709/25825?prodsku=1005&u=https%3A%2F%2Fgameseal.com%2Fnintendo-eshop-card-50-usd-key-united-states%3Fcurrency%3DUSD&intsrc=APIG_29769&subId1=site-bf-card-nintendo50-gameseal"
   }
  ]
 }
