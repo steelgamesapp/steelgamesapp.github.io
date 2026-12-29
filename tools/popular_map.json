@@ -603,6 +603,10 @@
 "skip": "free to play",
 "title": "TBH: Task Bar Hero"
 },
+"3705840": {
+"skip": "free to play",
+"title": "My Desktop Friend"
+},
 "3734220": {
 "id": "341087",
 "title": "Guns of Eschaton"
@@ -622,6 +626,10 @@
 "3764200": {
 "id": "304396",
 "title": "Resident Evil Requiem"
+},
+"3768760": {
+"id": "307902",
+"title": "007 First Light"
 },
 "377160": {
 "id": "144222",
@@ -698,6 +706,10 @@
 "4165910": {
 "skip": "not a game",
 "title": "Steam Machine"
+},
+"4179320": {
+"skip": "free to play",
+"title": "Reflex Blitz"
 },
 "4219000": {
 "id": "343860",
@@ -814,6 +826,10 @@
 "4954960": {
 "skip": "free to play",
 "title": "Train Trek"
+},
+"4955600": {
+"id": "338368",
+"title": "Capy of Gods"
 },
 "4969020": {
 "skip": "free to play",
@@ -975,6 +991,10 @@
 "skip": "adult only",
 "title": "Doujin Shop Simulator"
 },
+"5550490": {
+"skip": "adult only",
+"title": "Goods to Declare"
+},
 "5554130": {
 "skip": "free to play",
 "title": "TACTICTOE"
@@ -1035,6 +1055,10 @@
 "skip": "not a game",
 "title": "ZJ the Ball Challenge (Level 4C)"
 },
+"5652210": {
+"skip": "free to play",
+"title": "Fishaster"
+},
 "5656570": {
 "skip": "free to play",
 "title": "T-Shot"
@@ -1071,6 +1095,10 @@
 "skip": "adult only",
 "title": "Sexy Alchemy: Her Private Collection"
 },
+"5695780": {
+"skip": "not a game",
+"title": "Backrooms Demo"
+},
 "570": {
 "skip": "free to play",
 "title": "Dota 2"
@@ -1090,6 +1118,10 @@
 "5768810": {
 "skip": "not a game",
 "title": "Tea Fungus Demo"
+},
+"5773890": {
+"skip": "free to play",
+"title": "ABNORMAL HOSPITALITY"
 },
 "5774740": {
 "skip": "free to play",
@@ -1119,6 +1151,14 @@
 "skip": "free to play",
 "title": "Sigil Wright"
 },
+"5808580": {
+"skip": "free to play",
+"title": "Count Your Sheep"
+},
+"5817250": {
+"skip": "free to play",
+"title": "Aidacra"
+},
 "582010": {
 "id": "189379",
 "title": "MONSTER HUNTER: WORLD"
@@ -1142,6 +1182,10 @@
 "5848300": {
 "skip": "not a game",
 "title": "Afterlight: Wild Paper Autobattler Demo"
+},
+"5860730": {
+"skip": "not a game",
+"title": "Gubble II Demo"
 },
 "5867140": {
 "skip": "not a game",
