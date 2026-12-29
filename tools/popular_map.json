@@ -463,6 +463,10 @@
 "id": "332562",
 "title": "The Witcher 3: Wild Hunt  Remastered"
 },
+"2923300": {
+"skip": "free to play",
+"title": "Banana"
+},
 "294100": {
 "id": "154946",
 "title": "RimWorld"
@@ -775,9 +779,17 @@
 "skip": "free to play",
 "title": "Phemx"
 },
+"4824220": {
+"id": "342045",
+"title": "Meltdown Crew"
+},
 "4832890": {
 "id": "343865",
 "title": "A Healers Almanac"
+},
+"4832920": {
+"skip": "free to play",
+"title": "Project: Summer Ice Bowling Online"
 },
 "4891740": {
 "skip": "free to play",
@@ -991,6 +1003,10 @@
 "skip": "adult only",
 "title": "Slender Baddie"
 },
+"5608270": {
+"skip": "not a game",
+"title": "Racing (2 Player Cooperation Edition) (Challenge Mode) - Breakthrough Gaming Arcade"
+},
 "5617150": {
 "id": "343826",
 "title": "Shardfall"
@@ -1014,6 +1030,10 @@
 "5633260": {
 "skip": "free to play",
 "title": "Solitaire After Dark"
+},
+"5643200": {
+"skip": "not a game",
+"title": "ZJ the Ball Challenge (Level 4C)"
 },
 "5656570": {
 "skip": "free to play",
@@ -1039,6 +1059,10 @@
 "skip": "adult only",
 "title": "AraratNight"
 },
+"5669330": {
+"skip": "adult only",
+"title": "Hentai PromisedLand"
+},
 "5679260": {
 "skip": "free to play",
 "title": "Echoes of Liangzhou"
@@ -1054,6 +1078,10 @@
 "5707270": {
 "skip": "free to play",
 "title": "Empty Bed"
+},
+"5733780": {
+"skip": "adult only",
+"title": "Lewd Manager : Great North"
 },
 "5734740": {
 "skip": "not a game",
@@ -1119,6 +1147,10 @@
 "skip": "not a game",
 "title": "NoBody Found Demo"
 },
+"5872980": {
+"skip": "not a game",
+"title": "Beacon Shore: A Desktop Lighthouse Demo"
+},
 "5880660": {
 "skip": "not a game",
 "title": "OverlayBoard - Daily Flow"
@@ -1138,6 +1170,10 @@
 "590830": {
 "skip": "free to play",
 "title": "s&box"
+},
+"5924330": {
+"skip": "not a game",
+"title": "One Eyed Ranger Demo"
 },
 "5926970": {
 "skip": "not a game",
