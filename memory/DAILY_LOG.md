@@ -1,6 +1,9 @@
 # Daily delta log (newest first, under 10 lines per entry, no secrets: repo is public)
 
 ## 2026-12-29
+- Did: added 5 Govee tracked links to gear.html (+gear_shop.json)
+- Changed: don't rerun gear_shop.py, gear.html has newer hand edits it would undo
+- Open: JLab shows not joined in Impact (program 14382); Govee outreach draft unneeded (already joined)
 - Did: daily SEO guide, Steam sale calendar 2027 (Dec 29)
 - Changed: guides index, sitemap
 - Decided: none

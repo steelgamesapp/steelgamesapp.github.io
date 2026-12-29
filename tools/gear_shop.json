@@ -77,6 +77,13 @@
         "type": "impact",
         "base": "https://lemorele.sjv.io/X4jj45"
       }
+    },
+    "Govee": {
+      "product_url": "https://store.govee.com/products/{handle}",
+      "link": {
+        "type": "impact",
+        "base": "https://govee.sjv.io/c/8059330/970740/12845"
+      }
     }
   },
   "shopify_cdn": "https://cdn.shopify.com/s/files/",
@@ -978,6 +985,77 @@
               "Any platform"
             ]
           ]
+        }
+      ]
+    },
+    {
+      "brand": "Govee",
+      "title": "Govee gaming room lights",
+      "items": [
+        {
+          "name": "Govee Gaming Wall Light",
+          "handle": "govee-gaming-wall-light",
+          "img": "1/0512/3489/8105/files/6063_e0988535-2077-41d3-86c9-a486c9e6523c.png",
+          "blurb": "A wall light made for gaming rooms.",
+          "chips": [
+            [
+              "pc",
+              "PC"
+            ]
+          ],
+          "price": null
+        },
+        {
+          "name": "Govee Gaming Pixel Light",
+          "handle": "govee-gaming-pixel-light",
+          "img": "1/0512/3489/8105/files/ID_logo_1_5b8f258c-298b-420e-9ab5-88348463a9b6.png",
+          "blurb": "A pixel display panel for your desk or wall.",
+          "chips": [
+            [
+              "pc",
+              "PC"
+            ]
+          ],
+          "price": null
+        },
+        {
+          "name": "Govee RGBIC LED Strip Light",
+          "handle": "govee-rgbic-basic-bluetooth-led-strip-lights-with-smart-control",
+          "img": "1/0512/3489/8105/files/617F.png",
+          "blurb": "A Bluetooth LED strip with color effects, for behind a desk or TV.",
+          "chips": [
+            [
+              "pc",
+              "PC"
+            ]
+          ],
+          "price": null
+        },
+        {
+          "name": "Govee RGBIC Neon Rope Light",
+          "handle": "govee-rgbic-outdoor-neon-rope-light",
+          "img": "1/0512/3489/8105/files/H61A8_2321c9ef-3496-4d8f-b0b3-b197bbdc4b60.png",
+          "blurb": "A flexible neon rope light rated for outdoor use.",
+          "chips": [
+            [
+              "pc",
+              "PC"
+            ]
+          ],
+          "price": null
+        },
+        {
+          "name": "Govee RGBIC Ceiling Light",
+          "handle": "govee-rgbww-rgbic-smart-ceiling-light",
+          "img": "1/0512/3489/8105/files/H60A1.png",
+          "blurb": "A 12-inch smart ceiling light with color effects.",
+          "chips": [
+            [
+              "pc",
+              "PC"
+            ]
+          ],
+          "price": null
         }
       ]
     }
