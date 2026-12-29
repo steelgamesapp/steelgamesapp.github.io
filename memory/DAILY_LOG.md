@@ -1,5 +1,11 @@
 # Daily delta log (newest first, under 10 lines per entry, no secrets: repo is public)
 
+## 2026-12-29
+- Did: daily SEO guide, Steam sale calendar 2027 (Dec 29)
+- Changed: guides index, sitemap
+- Decided: none
+- Open: none
+
 ## 2026-12-28
 - Did: daily SEO guide, best Warner Bros PC game deals (Dec 28)
 - Changed: guides index, sitemap
