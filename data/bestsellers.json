@@ -1,5 +1,5 @@
 {
-"updated": "2026-12-30T11:51:03Z",
+"updated": "2026-12-30T19:28:44Z",
 "source": "Amazon Best Sellers: PC Games & Accessories",
 "items": [
 {
@@ -157,21 +157,21 @@
 },
 {
 "rank": 22,
-"asin": "B0CJ2PWSWP",
-"name": "AMZDM Controller Grip for Meta Quest 3S Oculus Quest 3 VR Accessories Grips Cover for VR Touch Controllers Straps Silicone Co",
-"short": "AMZDM Controller Grip for Meta Quest 3S Oculus Quest 3 VR",
-"img": "https://images-na.ssl-images-amazon.com/images/I/61TwYKl3iwL._AC_SL400_.jpg",
-"url": "https://www.amazon.com/dp/B0CJ2PWSWP?tag=steelgames-20",
-"kind": "controller"
-},
-{
-"rank": 23,
 "asin": "B0DZ28ZGYL",
 "name": "AULA S99 Gaming Keyboard, Wireless Green Creamy Computer Keyboards | Tri-Mode Bluetooth/2.4GHz/USB-C Membrane Keyboard with N",
 "short": "AULA S99 Gaming Keyboard Tri-Mode Bluetooth/2.4GHz/USB-C",
 "img": "https://images-na.ssl-images-amazon.com/images/I/61r9aziJGFL._AC_SL400_.jpg",
 "url": "https://www.amazon.com/dp/B0DZ28ZGYL?tag=steelgames-20",
 "kind": "keyboard"
+},
+{
+"rank": 23,
+"asin": "B0CJ2PWSWP",
+"name": "AMZDM Controller Grip for Meta Quest 3S Oculus Quest 3 VR Accessories Grips Cover for VR Touch Controllers Straps Silicone Co",
+"short": "AMZDM Controller Grip for Meta Quest 3S Oculus Quest 3 VR",
+"img": "https://images-na.ssl-images-amazon.com/images/I/61TwYKl3iwL._AC_SL400_.jpg",
+"url": "https://www.amazon.com/dp/B0CJ2PWSWP?tag=steelgames-20",
+"kind": "controller"
 },
 {
 "rank": 24,
@@ -210,7 +210,7 @@
 "kind": "mouse"
 },
 {
-"rank": 30,
+"rank": 29,
 "asin": "B0BXBC26X8",
 "name": "Razer Basilisk V3 X HyperSpeed Customizable Wireless Gaming Mouse, Black | Mechanical Switches Gen-2, 5G Advanced 18K Optical",
 "short": "Razer Basilisk V3 X HyperSpeed Customizable Wireless Gaming",
