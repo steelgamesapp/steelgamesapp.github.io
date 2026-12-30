@@ -859,6 +859,10 @@
 "skip": "free to play",
 "title": "raythm"
 },
+"4978440": {
+"skip": "not a game",
+"title": "Steam Frame Ergonomic Accessories Kit"
+},
 "4979060": {
 "skip": "free to play",
 "title": "END_LINE_65"
@@ -1078,6 +1082,10 @@
 "5620250": {
 "skip": "not a game",
 "title": "60 Days Adrift Demo"
+},
+"5620780": {
+"skip": "adult only",
+"title": "The Time the Ice Melts"
 },
 "5624770": {
 "id": "343772",
@@ -1303,6 +1311,10 @@
 "skip": "not a game",
 "title": "\u3059\u3070\u3089\u3057\u304d\u3053\u306e\u7570\u754c\u3078 Demo"
 },
+"5901900": {
+"skip": "adult only",
+"title": "\u5bdd\u53d6\u3089\u305b\u6e29\u6cc9\u65c5\u884c\uff13"
+},
 "590830": {
 "skip": "free to play",
 "title": "s&box"
@@ -1322,6 +1334,14 @@
 "5927120": {
 "skip": "not a game",
 "title": "Chess Discovery Lab Demo"
+},
+"5936560": {
+"skip": "not a game",
+"title": "Automobilista 2 - Circuit du Mans 1971"
+},
+"5936580": {
+"skip": "not a game",
+"title": "Automobilista 2 - Historical Endurance Pack Pt3"
 },
 "5936600": {
 "skip": "not a game",
