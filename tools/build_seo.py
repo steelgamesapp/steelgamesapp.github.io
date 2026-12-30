@@ -24,6 +24,8 @@ import gear
 import pros
 import kinguin_keys
 import videos_page
+import contact_page
+import index_rules
 from datetime import datetime, timezone
 
 SITE = "https://steelgamesapp.com"
@@ -794,9 +796,17 @@ def main():
                             ("/shop/", "shop/index.html"), ("/black-friday/", "black-friday/index.html")):
             if os.path.exists(os.path.join(ROOT, path)):
                 urls.append(SITE + extra)
+        urls.append(f"{SITE}/contact.html")
         urls = list(dict.fromkeys(urls))
     except Exception as ex:
         print("sitemap extras skipped", ex, file=sys.stderr)
+    open(os.path.join(ROOT, "contact.html"), "w").write(contact_page.build())
+    try:  # most game pages are noindex and stay out of the sitemap: see tools/index_rules.py
+        hidden = {f"{SITE}/game/{s}/" for s in index_rules.apply()}
+        urls = [u for u in urls if u not in hidden]
+    except Exception as ex:
+        print("index rules failed", ex, file=sys.stderr)
+        FAILED.append("index rules")
     iso = datetime.now(timezone.utc).strftime("%Y-%m-%d")
     open(os.path.join(ROOT, "sitemap.xml"), "w").write(
         '<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n'

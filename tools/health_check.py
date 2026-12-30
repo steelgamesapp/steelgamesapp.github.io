@@ -200,7 +200,8 @@ def check_sitemap():
         base = os.path.join(ROOT, sec)
         if os.path.isdir(base):
             for name in sorted(os.listdir(base)):
-                if os.path.isfile(os.path.join(base, name, "index.html")) and f"/{sec}/{name}/" not in listed:
+                if os.path.isfile(os.path.join(base, name, "index.html")) and f"/{sec}/{name}/" not in listed \
+                        and 'content="noindex' not in read(os.path.join(base, name, "index.html")):
                     unlisted.append(f"/{sec}/{name}/")
     if unlisted:
         add("medium", "Sitemap", "Pages on the site that the sitemap does not list (Google may never find them)", unlisted)

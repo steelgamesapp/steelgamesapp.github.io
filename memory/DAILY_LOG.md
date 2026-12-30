@@ -1,5 +1,11 @@
 # Daily delta log (newest first, under 10 lines per entry, no secrets: repo is public)
 
+## 2026-12-30
+- Did: AdSense 'low value content' fix
+- Changed: most /game/ pages noindex + out of sitemap (allow list data/indexed_games.json, tools/index_rules.py); added /contact.html
+- Decided: request AdSense review about 2 weeks after Dec 30
+- Open: review request; do not remove the noindex rule
+
 ## 2026-12-29
 - Did: added 5 Govee tracked links to gear.html (+gear_shop.json)
 - Changed: don't rerun gear_shop.py, gear.html has newer hand edits it would undo
