@@ -365,6 +365,13 @@ def game_page(gid, g, stores, today):
     medal_html = medals.badge(_medal, _mdetail) if _medal else ""
     _wom = waitometer.assess(cur, reg, low, datetime.now(timezone.utc).date(), _h, stores[str(best['storeID'])])
     label, detail = _wom['label'], waitometer.faq_text(_wom)
+    # Cross-sell: shoppers comparing game prices often want game credit. Gift cards
+    # (Kinguin/Loaded/Gameseal Impact links) are our highest-urgency revenue item.
+    gc_html = (
+        '<section class="block"><div class="wrap"><h2 style="font-size:20px">Need game credit?</h2>'
+        '<p class="fine">PlayStation, Xbox, Nintendo eShop, Steam Wallet and Roblox gift cards are often '
+        'under face value. Compare live prices from our affiliate stores → '
+        '<a href="/gift-cards/">/gift-cards/</a></p></div></section>')
     slug = f"{slugify(title)}-{gid}"
     url = f"{SITE}/game/{slug}/"
     rows = "".join(f"<tr><td>{e(stores[str(d['storeID'])])}</td><td>{money(d['price'])}</td><td class=\"was\">{money(d['retailPrice'])}</td><td><a class=\"go\" rel=\"sponsored noopener\" href=\"https://www.cheapshark.com/redirect?dealID={e(str(d.get('dealID','')))}\">Buy</a></td></tr>" for d in deals)
@@ -425,6 +432,8 @@ def game_page(gid, g, stores, today):
 </div></section>
 {meta_html}
 {gear_html}
+{gc_html}
+{layout.ad_slot('game_page')}
 <section class="block"><div class="wrap"><h2>Questions</h2><div class="faq">{faq_html}</div></div></section>
 </main>
 """ + layout.footer())

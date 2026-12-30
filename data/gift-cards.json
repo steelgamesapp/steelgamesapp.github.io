@@ -1,0 +1,14 @@
+{
+  "_note": "REFERENCE ONLY. The live /gift-cards/ page is generated from data/giftcards.json (no dash) by scripts/update_prices.py with live Impact feed prices (Kinguin/Loaded/Gameseal). This file mirrors that structure so tooling stays consistent. Denominations match PSDeals/XBDeals: PSN $10/20/25/50/75/100, Xbox $10/15/20/25/50/100.",
+  "header": "Instant Digital Gift Cards – email delivery in seconds",
+  "description": "Email delivery in seconds. Buy PlayStation Network, Xbox, Nintendo eShop, Steam Wallet, or Roblox gift cards under face value.",
+  "grid": [
+    {"brand": "PlayStation Network", "tab": "psn", "url": "/gift-cards/?p=psn", "range": "$10, $20, $25, $50, $75, $100", "note": "PSN wallet codes – under face value via Kinguin/Loaded. Matches PSDeals."},
+    {"brand": "Xbox", "tab": "xbox", "url": "/gift-cards/?p=xbox", "range": "$10, $15, $20, $25, $50, $100", "note": "Xbox Live/Microsoft codes – under face value via Kinguin/Loaded. Matches XBDeals."},
+    {"brand": "Nintendo eShop", "tab": "nintendo", "url": "/gift-cards/?p=nintendo", "range": "$10, $20, $35, $50, $70, $99", "note": "eShop codes via Gameseal (US). Verify region before buying."},
+    {"brand": "Steam Wallet", "tab": "steam", "url": "/gift-cards/?p=steam", "range": "$5, $10, $20, $50, $100", "note": "Steam Wallet codes. Steam gift cards can run ABOVE face value – official store often cheaper."},
+    {"brand": "Roblox", "tab": "roblox", "url": "/gift-cards/?p=roblox", "range": "$10, $25, $50", "note": "Roblox cards via Gameseal/Loaded. US-only codes."}
+  ],
+  "banner_cta": "Shop gift cards → /gift-cards/",
+  "utm_tags": "?utm_source=steelgamesapp&utm_medium=gift-cards&utm_campaign=digital_cards"
+}

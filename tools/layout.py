@@ -58,6 +58,7 @@ def footer():
     return f"""<footer class="site-footer">
   <div class="wrap">
     <span class="vet-badge">{STAR}Veteran-owned and operated</span>
+    {ad_slot('footer')}
     <div class="footer-links">
       <a href="/games.html">Games</a><a href="/game/">All game prices</a><a href="/keys.html">Key resellers</a><a href="/bundles/">Game bundles</a><a href="/deals/">Deal lists</a><a href="/gear.html">Shop gear</a><a href="/pros/">Pro setups</a><a href="/military.html">Veteran discounts</a>
       <a href="/about.html">About</a><a href="/privacy.html">Privacy policy</a><a href="/terms.html">Terms of use</a><a href="/advertise.html">Advertise</a>
@@ -70,6 +71,28 @@ def footer():
 </body>
 </html>
 """
+
+
+def ad_slot(place="footer", slot=None):
+    """One responsive AdSense unit. Returns '' until data/adsense.json has enabled=true
+    and a real slot for this place. The loader is already in <head>, so this only
+    renders the ad unit itself (no extra loader)."""
+    import json, os
+    try:
+        cfg = json.load(open(os.path.join(os.path.dirname(os.path.dirname(os.path.abspath(__file__))), "data", "adsense.json")))
+    except Exception:
+        return ""
+    if not cfg.get("enabled"):
+        return ""
+    s = slot or cfg.get("slots", {}).get(place) or ""
+    if not s or s == "0000000000":
+        return ""
+    client = cfg.get("client", "ca-pub-3613204296597380")
+    return (f'<div style="max-width:100%;margin:18px auto;text-align:center">'
+            f'<ins class="adsbygoogle" style="display:block" data-ad-client="{client}" '
+            f'data-ad-slot="{s}" data-ad-format="{cfg.get("format","auto")}" '
+            f'crossorigin="anonymous"></ins>'
+            f'<script>(adsbygoogle = window.adsbygoogle || []).push({{}});</script></div>')
 
 
 def img_for(d):

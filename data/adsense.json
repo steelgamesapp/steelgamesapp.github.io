@@ -1,0 +1,13 @@
+{
+  "_note": "AdSense display-ad config. enabled=false keeps the pages ad-free (current state). To turn on: set enabled=true and put the ad-unit slot IDs below (create them in the AdSense dashboard for ca-pub-3613204296597380). Only one ad unit per page is recommended.",
+  "enabled": false,
+  "client": "ca-pub-3613204296597380",
+  "slots": {
+    "footer": "8821435701",
+    "game_page": "8821435702",
+    "gear": "0000000000",
+    "home": "0000000000"
+  },
+  "format": "auto",
+  "placement_note": "Footer ad sits above the footer on every generated page; game_page ad sits after the gear section."
+}
