@@ -1,6 +1,10 @@
 # Daily delta log (newest first, under 10 lines per entry, no secrets: repo is public)
 
 ## 2026-12-30
+- Did: daily SEO guide, cheapest way to buy January 2027 PC releases (Dec 30)
+- Changed: guides index, sitemap
+- Decided: none
+- Open: none
 - Did: AdSense 'low value content' fix
 - Changed: most /game/ pages noindex + out of sitemap (allow list data/indexed_games.json, tools/index_rules.py); added /contact.html
 - Decided: request AdSense review about 2 weeks after Dec 30
