@@ -26,7 +26,7 @@ def load_key():
         return f.readline().strip()
 
 
-FAST_MODELS = ["gpt-oss-120b", "qwen3.8-27b", "nemotron-3.5-lightning", "nemotron-3-ultra-550b", "gemma-4-31b-it", "llama-4-scout"]
+FAST_MODELS = ["gpt-oss-120b", "nemotron-3.5-lightning", "qwen3.8-27b", "nemotron-3-ultra-550b", "gemma-4-31b-it", "auto"]
 
 
 def call_free_batch(key, items, idx=0):
