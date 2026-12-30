@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-29T23:44:25Z",
+ "updated": "2026-12-30T06:39:06Z",
  "gear": [
   {
    "brand": "Satechi",
@@ -45,15 +45,6 @@
    "off": 30,
    "url": "https://solakaka.sjv.io/c/8059330/4088125/59170?prodsku=10464499859759&u=https%3A%2F%2Fsolakaka.com%2Fproducts%2Fsolakaka-ki75-gaming-keyboard&intsrc=APIG_37975",
    "img": "https://cdn.shopify.com/s/files/1/0910/3661/4959/files/Ki75WirelessKeyboard.png?v=1792119354"
-  },
-  {
-   "brand": "SOLAKAKA",
-   "name": "SOLAKAKA A75 and SM822 Keyboard and Mouse Combo",
-   "price": 80.99,
-   "was": 115.99,
-   "off": 30,
-   "url": "https://solakaka.sjv.io/c/8059330/4088125/59170?prodsku=16050768544047&u=https%3A%2F%2Fsolakaka.com%2Fproducts%2Fsolakaka-a75-and-sm822-wireless-keyboard-and-mouse-combo&intsrc=APIG_37975",
-   "img": "https://cdn.shopify.com/s/files/1/0910/3661/4959/files/A75-SM822-purple-keyboard.png?v=1793687109"
   },
   {
    "brand": "SOLAKAKA",
@@ -108,6 +99,15 @@
    "off": 22,
    "url": "https://solakaka.sjv.io/c/8059330/4088125/59170?prodsku=10406144475439&u=https%3A%2F%2Fsolakaka.com%2Fproducts%2Fsm600-wireless-gaming-mouse&intsrc=APIG_37975",
    "img": "https://cdn.shopify.com/s/files/1/0910/3661/4959/files/SOLAKAKA_SM600_Wireless_Gaming_Mouse.png?v=1776046234"
+  },
+  {
+   "brand": "SOLAKAKA",
+   "name": "SOLAKAKA KI99 Pro and SM822 Mouse ,Wireless Keyboard and Mouse Combo",
+   "price": 75.99,
+   "was": 95.99,
+   "off": 21,
+   "url": "https://solakaka.sjv.io/c/8059330/4088125/59170?prodsku=16042394747183&u=https%3A%2F%2Fsolakaka.com%2Fproducts%2Fsolakaka-ki99-pro-and-sm822-wireless-keyboard-and-mouse-combo&intsrc=APIG_37975",
+   "img": "https://cdn.shopify.com/s/files/1/0910/3661/4959/files/KI99Pro-SM822.png?v=1783058464"
   },
   {
    "brand": "Satechi",
@@ -220,6 +220,14 @@
    "img": "https://cdn.loaded.com/500x706/media/catalog/product/1/1/111-1119967_cyberpunk-2077-yellow-plain-background-wallpaper-cyberpunk-2077_4.jpg"
   },
   {
+   "name": "HELLDIVERS 2 Super Citizen Edition PC",
+   "price": 35.49,
+   "was": 59.99,
+   "off": 41,
+   "url": "https://go.loaded.com/c/8059330/1625317/18216?prodsku=HLDV2SEPC&u=https%3A%2F%2Fwww.loaded.com%2Fhelldivers-2-super-citizen-edition-pc-steam%3F__currency%3Dusd&intsrc=APIG_12134",
+   "img": "https://cdn.loaded.com/500x706/media/catalog/product/n/e/new_project_-_2023-10-02t111721.509_1.jpg"
+  },
+  {
    "name": "Black Myth: Wukong PC",
    "price": 38.69,
    "was": 59.99,
@@ -276,14 +284,6 @@
    "img": "https://cdn.loaded.com/500x706/media/catalog/product/s/i/sims4cl.jpg"
   },
   {
-   "name": "The Sims 4 - Get Together PC",
-   "price": 10.99,
-   "was": 39.99,
-   "off": 73,
-   "url": "https://go.loaded.com/c/8059330/1625317/18216?prodsku=5035224112753&u=https%3A%2F%2Fwww.loaded.com%2Fthe-sims-4-get-together-pc-cd-key-origin%3F__currency%3Dusd&intsrc=APIG_12134",
-   "img": "https://cdn.loaded.com/500x706/media/catalog/product/s/i/sims4gte.jpg"
-  },
-  {
    "name": "HELLDIVERS 2 PC",
    "price": 23.19,
    "was": 39.99,
@@ -316,14 +316,6 @@
    "img": "https://cdn.loaded.com/500x706/media/catalog/product/n/e/new_project_7__2.jpg"
   },
   {
-   "name": "Assassin's Creed Brotherhood (PC)",
-   "price": 3.59,
-   "was": 16.09,
-   "off": 78,
-   "url": "https://go.loaded.com/c/8059330/1625317/18216?prodsku=3307217926909&u=https%3A%2F%2Fwww.loaded.com%2Fassassin-s-creed-brotherhood-pc%3F__currency%3Dusd&intsrc=APIG_12134",
-   "img": "https://cdn.loaded.com/500x706/media/catalog/product/a/s/assassin_s_creed_brotherhood_pc.png"
-  },
-  {
    "name": "Assassin's Creed Revelations PC",
    "price": 4.59,
    "was": 16.09,
@@ -338,6 +330,14 @@
    "off": 61,
    "url": "https://go.loaded.com/c/8059330/1625317/18216?prodsku=FINALFANT13PC&u=https%3A%2F%2Fwww.loaded.com%2Ffinal-fantasy-xiii-pc-steam%3F__currency%3Dusd&intsrc=APIG_12134",
    "img": "https://cdn.loaded.com/500x706/media/catalog/product/f/i/final_fantasy_xiii_pc.jpg"
+  },
+  {
+   "name": "Assassin's Creed 2 PC",
+   "price": 3.19,
+   "was": 12.89,
+   "off": 75,
+   "url": "https://go.loaded.com/c/8059330/1625317/18216?prodsku=ASSNSCR2PC&u=https%3A%2F%2Fwww.loaded.com%2Fassassins-creed-2-uplay-pc%3F__currency%3Dusd&intsrc=APIG_12134",
+   "img": "https://cdn.loaded.com/500x706/media/catalog/product/a/s/assassins-creed-2-pc-cover-cdkeys.jpg"
   }
  ],
  "cards": [
@@ -351,67 +351,67 @@
    "url": "https://kinguin.sjv.io/c/8059330/3856237/50048?prodsku=19173&u=https%3A%2F%2Fwww.kinguin.net%2Fen%2Fcategory%2F19173%2Fxbox-live-usd-100-prepaid-card-us%3Fnosalesbooster%3D1%26currency%3DUSD&intsrc=APIG_32658&subId1=site-bf-card-xbox100-kinguin"
   },
   {
-   "card": "Nintendo eShop",
-   "face": 10,
-   "store": "Kinguin",
-   "usd": 8.64,
-   "approx": true,
-   "off": 14,
-   "url": "https://kinguin.sjv.io/c/8059330/3856237/50048?prodsku=3926&u=https%3A%2F%2Fwww.kinguin.net%2Fen%2Fcategory%2F3926%2Fnintendo-eshop-prepaid-card-usd-10-us-key%3Fnosalesbooster%3D1%26currency%3DUSD&intsrc=APIG_32658&subId1=site-bf-card-nintendo10-kinguin"
-  },
-  {
    "card": "Xbox",
    "face": 50,
    "store": "Kinguin",
-   "usd": 45.44,
+   "usd": 43.29,
    "approx": true,
-   "off": 9,
+   "off": 13,
    "url": "https://kinguin.sjv.io/c/8059330/3856237/50048?prodsku=7234&u=https%3A%2F%2Fwww.kinguin.net%2Fen%2Fcategory%2F7234%2Fxbox-live-usd-50-prepaid-card-us%3Fnosalesbooster%3D1%26currency%3DUSD&intsrc=APIG_32658&subId1=site-bf-card-xbox50-kinguin"
   },
   {
    "card": "Nintendo eShop",
-   "face": 35,
-   "store": "Gameseal",
-   "usd": 32.01,
-   "approx": false,
-   "off": 9,
-   "url": "https://impact.gameseal.com/c/8059330/3035464/25825?prodsku=1004&u=https%3A%2F%2Fgameseal.com%2Fnintendo-eshop-card-35-usd-key-united-states%3Fcurrency%3DUSD&intsrc=APIG_24509&subId1=site-bf-card-nintendo35-gameseal"
+   "face": 10,
+   "store": "Kinguin",
+   "usd": 8.65,
+   "approx": true,
+   "off": 13,
+   "url": "https://kinguin.sjv.io/c/8059330/3856237/50048?prodsku=3926&u=https%3A%2F%2Fwww.kinguin.net%2Fen%2Fcategory%2F3926%2Fnintendo-eshop-prepaid-card-usd-10-us-key%3Fnosalesbooster%3D1%26currency%3DUSD&intsrc=APIG_32658&subId1=site-bf-card-nintendo10-kinguin"
   },
   {
    "card": "PlayStation Store",
    "face": 100,
    "store": "Kinguin",
-   "usd": 92.14,
+   "usd": 91.11,
+   "approx": true,
+   "off": 9,
+   "url": "https://kinguin.sjv.io/c/8059330/3856237/50048?prodsku=38378&u=https%3A%2F%2Fwww.kinguin.net%2Fen%2Fcategory%2F38378%2Fplaystation-network-card-usd-100-gift-card-us%3Fnosalesbooster%3D1%26currency%3DUSD&intsrc=APIG_32658&subId1=site-bf-card-psn100-kinguin"
+  },
+  {
+   "card": "Nintendo eShop",
+   "face": 20,
+   "store": "Gameseal",
+   "usd": 18.49,
+   "approx": false,
+   "off": 8,
+   "url": "https://impact.gameseal.com/c/8059330/3035464/25825?prodsku=1003&u=https%3A%2F%2Fgameseal.com%2Fnintendo-eshop-card-20-usd-key-united-states%3Fcurrency%3DUSD&intsrc=APIG_24509&subId1=site-bf-card-nintendo20-gameseal"
+  },
+  {
+   "card": "Nintendo eShop",
+   "face": 70,
+   "store": "Kinguin",
+   "usd": 64.74,
    "approx": true,
    "off": 8,
-   "url": "https://kinguin.sjv.io/c/8059330/3856237/50048?prodsku=38378&u=https%3A%2F%2Fwww.kinguin.net%2Fen%2Fcategory%2F38378%2Fplaystation-network-card-usd-100-gift-card-us%3Fnosalesbooster%3D1%26currency%3DUSD&intsrc=APIG_32658&subId1=site-bf-card-psn100-kinguin"
+   "url": "https://kinguin.sjv.io/c/8059330/3856237/50048?prodsku=58185&u=https%3A%2F%2Fwww.kinguin.net%2Fen%2Fcategory%2F58185%2Fnintendo-eshop-prepaid-card-usd-70-key-us%3Fnosalesbooster%3D1%26currency%3DUSD&intsrc=APIG_32658&subId1=site-bf-card-nintendo70-kinguin"
   },
   {
    "card": "Xbox",
    "face": 15,
    "store": "Kinguin",
-   "usd": 13.74,
+   "usd": 13.91,
    "approx": true,
-   "off": 8,
+   "off": 7,
    "url": "https://kinguin.sjv.io/c/8059330/3856237/50048?prodsku=6319&u=https%3A%2F%2Fwww.kinguin.net%2Fen%2Fcategory%2F6319%2Fxbox-live-usd-15-prepaid-card-us%3Fnosalesbooster%3D1%26currency%3DUSD&intsrc=APIG_32658&subId1=site-bf-card-xbox15-kinguin"
   },
   {
-   "card": "Nintendo eShop",
+   "card": "Roblox",
    "face": 50,
    "store": "Gameseal",
-   "usd": 46.4,
-   "approx": true,
+   "usd": 46.73,
+   "approx": false,
    "off": 7,
-   "url": "https://impact.gameseal.com/c/8059330/3722709/25825?prodsku=1005&u=https%3A%2F%2Fgameseal.com%2Fnintendo-eshop-card-50-usd-key-united-states%3Fcurrency%3DUSD&intsrc=APIG_29769&subId1=site-bf-card-nintendo50-gameseal"
-  },
-  {
-   "card": "Xbox",
-   "face": 10,
-   "store": "Kinguin",
-   "usd": 9.42,
-   "approx": true,
-   "off": 6,
-   "url": "https://kinguin.sjv.io/c/8059330/3856237/50048?prodsku=11097&u=https%3A%2F%2Fwww.kinguin.net%2Fen%2Fcategory%2F11097%2Fxbox-live-us-10-usd-prepaid%3Fnosalesbooster%3D1%26currency%3DUSD&intsrc=APIG_32658&subId1=site-bf-card-xbox10-kinguin"
+   "url": "https://impact.gameseal.com/c/8059330/3035464/25825?prodsku=48597&u=https%3A%2F%2Fgameseal.com%2Froblox-card-50-usd-key-united-states%3Fcurrency%3DUSD&intsrc=APIG_24509&subId1=site-bf-card-roblox50-gameseal"
   }
  ]
 }
