@@ -1,38 +1,38 @@
 {
   "header": "Instant Digital Gift Cards – email delivery in seconds",
-  "description": "Email delivery in seconds. Buy Steam, Epic, Xbox, PlayStation, or Amazon e-gift cards.",
+  "description": "Compare live US PlayStation, Xbox, Nintendo eShop, and Roblox gift card listings under face value.",
   "grid": [
     {
-      "brand": "Steam",
-      "url": "/gift-cards/steam",
-      "range": "$10‑$100",
-      "note": "Steam Wallet codes emailed instantly"
-    },
-    {
-      "brand": "Epic Games",
-      "url": "/gift-cards/epic",
-      "range": "$10‑$100",
-      "note": "Epic Games Store credit"
+      "brand": "PlayStation",
+      "url": "/gift-cards/#p-psn",
+      "range": "$10-$100",
+      "note": "US PlayStation Network digital codes"
     },
     {
       "brand": "Xbox",
-      "url": "/gift-cards/xbox",
-      "range": "$10‑$100",
-      "note": "Xbox Live/Microsoft Store codes"
+      "url": "/gift-cards/#p-xbox",
+      "range": "$10-$100",
+      "note": "US Xbox / Microsoft Store digital codes"
     },
     {
-      "brand": "PlayStation",
-      "url": "/gift-cards/playstation",
-      "range": "$10‑$100",
-      "note": "PS Store codes emailed instantly"
+      "brand": "Nintendo eShop",
+      "url": "/gift-cards/#p-nintendo",
+      "range": "$10-$50",
+      "note": "US Nintendo eShop digital credit"
     },
     {
-      "brand": "Amazon",
-      "url": "/gift-cards/amazon",
-      "range": "any amount",
-      "note": "Amazon e-gift card, any amount"
+      "brand": "Steam",
+      "url": "/gift-cards/#p-steam",
+      "range": "$20-$100",
+      "note": "PC Steam digital gift cards (availability varies)"
+    },
+    {
+      "brand": "Roblox",
+      "url": "/gift-cards/#p-roblox",
+      "range": "$10-$100",
+      "note": "Roblox digital gift card listings"
     }
   ],
-  "banner_cta": "Shop now → /gift-cards",
-  "utm_tags": "? utm_source=steelgamesapp&utm_medium=gift-cards&utm_campaign=digital_cards"
+  "banner_cta": "Shop now -> /gift-cards/",
+  "utm_tags": "?utm_source=steelgamesapp&utm_medium=gift-cards&utm_campaign=digital_cards"
 }
