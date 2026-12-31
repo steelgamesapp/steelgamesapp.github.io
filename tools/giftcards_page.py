@@ -144,6 +144,53 @@ CSS = """<style>
 @media (max-width:640px){.gk-row{grid-template-columns:1fr auto}.gk-buy{grid-column:1/-1;text-align:center}}
 </style>"""
 
+SCHEMA_LD = """<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "ItemList",
+      "name": "US Gaming Gift Cards Compared Live by SteelGames",
+      "description": "Live comparison of US PlayStation Store, Xbox, Nintendo eShop, Steam Wallet, and Roblox gift cards across third-party key stores and official stores.",
+      "url": "https://steelgamesapp.com/gift-cards/",
+      "numberOfItems": 5,
+      "itemListElement": [
+        {"@type": "ListItem", "position": 1, "item": {"@type": "Product", "name": "PlayStation Store Gift Cards (US)", "description": "Digital US PlayStation Network codes compared across affiliate and official stores.", "url": "https://steelgamesapp.com/gift-cards/#p-psn"}},
+        {"@type": "ListItem", "position": 2, "item": {"@type": "Product", "name": "Xbox Gift Cards (US)", "description": "Digital US Xbox prepaid codes compared across affiliate and official stores.", "url": "https://steelgamesapp.com/gift-cards/#p-xbox"}},
+        {"@type": "ListItem", "position": 3, "item": {"@type": "Product", "name": "Nintendo eShop Gift Cards (US)", "description": "Digital US Nintendo eShop codes for Switch and Switch 2 compared across affiliate and official stores.", "url": "https://steelgamesapp.com/gift-cards/#p-nintendo"}},
+        {"@type": "ListItem", "position": 4, "item": {"@type": "Product", "name": "Steam Wallet Gift Cards (US)", "description": "US Steam Wallet denominations compared against official Steam digital gift cards; buy direct at face value when third-party listings sit over face value.", "url": "https://steelgamesapp.com/gift-cards/#p-steam"}},
+        {"@type": "ListItem", "position": 5, "item": {"@type": "Product", "name": "Roblox Gift Cards (US)", "description": "Digital Roblox gift cards compared across affiliate and official stores.", "url": "https://steelgamesapp.com/gift-cards/#p-roblox"}}
+      ]
+    },
+    {
+      "@type": "FAQPage",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "Which US gaming gift cards and stores does SteelGames compare?",
+          "acceptedAnswer": {"@type": "Answer", "text": "SteelGames compares US PlayStation Store, Xbox, Nintendo eShop, Steam Wallet, and Roblox gift cards across Kinguin, Loaded, and Gameseal alongside each platform's official store."}
+        },
+        {
+          "@type": "Question",
+          "name": "Should you buy Steam Wallet or console gift cards listed above face value?",
+          "acceptedAnswer": {"@type": "Answer", "text": "No. When a third-party listing or its checkout fees push the final total above face value, buy directly from the official store at face value instead."}
+        },
+        {
+          "@type": "Question",
+          "name": "Do US PlayStation, Xbox, Nintendo eShop, and Roblox gift cards work outside the US?",
+          "acceptedAnswer": {"@type": "Answer", "text": "No. US gift card codes only redeem on US accounts. Always verify the region in the listing before buying."}
+        },
+        {
+          "@type": "Question",
+          "name": "How often do gift card prices update on SteelGames?",
+          "acceptedAnswer": {"@type": "Answer", "text": "Listed prices refresh every few hours from each store's product feed."}
+        }
+      ]
+    }
+  ]
+}
+</script>"""
+
 JS = """<script>
 (function(){
  var tabs=document.querySelectorAll('.gk-tab');
@@ -198,7 +245,7 @@ def build():
 """
     page = (layout.head("Cheapest PlayStation, Xbox, Nintendo, Steam and Roblox gift cards (US), compared live | SteelGames",
                         "Compare live prices for US PlayStation, Xbox, Nintendo eShop, Steam and Roblox gift cards across trusted stores.",
-                        layout.SITE + "/gift-cards/", CSS) + layout.header("gifts") + body + JS + layout.footer())
+                        layout.SITE + "/gift-cards/", CSS + "\n" + SCHEMA_LD) + layout.header("gifts") + body + JS + layout.footer())
     os.makedirs(os.path.dirname(OUT), exist_ok=True)
     open(OUT, "w").write(page)
     print(f"wrote {OUT}: {sum(len(o) for c in d['cards'].values() for o in c['faces'].values())} offers")

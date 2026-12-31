@@ -96,6 +96,11 @@ def exists_local(href):
 def check_pages():
     pages = html_pages()
     notes.append(f"{len(pages)} pages scanned")
+    tracked_slugs = set()
+    try:
+        tracked_slugs = set(json.load(open(os.path.join(ROOT, "game", "tracked.json"), encoding="utf-8")).values())
+    except Exception:
+        tracked_slugs = set()
     no_title, no_desc, no_canon, no_h1, bad_links, bad_imgs = [], [], [], [], {}, {}
     amazon_untagged, sponsor_rel, stale, undated = [], [], [], []
     outside_links, outside_imgs = {}, {}
@@ -142,6 +147,9 @@ def check_pages():
             elif src.startswith("http"):
                 outside_imgs.setdefault(src, u)
         if "/game/" in path.replace(os.sep, "/") and path.endswith("index.html") and os.path.dirname(path) != os.path.join(ROOT, "game"):
+            slug = os.path.basename(os.path.dirname(path))
+            if tracked_slugs and slug not in tracked_slugs:
+                continue  # Evicted anti-404 archive pages stay up without triggering stale-price alerts
             game_pages += 1
             m = re.search(r"Updated ([A-Z][a-z]+ \d{1,2}, \d{4})", s)
             if not m:

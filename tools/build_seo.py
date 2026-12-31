@@ -231,6 +231,71 @@ def tracked_slugs():
         return {}
 
 
+def steam_deals_fallback(slugs_map):
+    """Build fallback deal rows from live Steam Store API when CheapShark is rate-limited (HTTP 429)."""
+    try:
+        req = urllib.request.Request(
+            "https://store.steampowered.com/api/featuredcategories/?cc=us&l=english",
+            headers={"User-Agent": "SteelGames-SEO-Builder"},
+        )
+        with urllib.request.urlopen(req, timeout=20) as r:
+            fc = json.load(r)
+    except Exception as ex:
+        print("steam fallback failed:", ex, file=sys.stderr)
+        return []
+    pop_map = {}
+    try:
+        pop_map = json.load(open(os.path.join(ROOT, "tools", "popular_map.json"), encoding="utf-8"))
+    except Exception:
+        pass
+    seen, out = set(), []
+    for sec in ("specials", "top_sellers"):
+        for it in (fc.get(sec) or {}).get("items") or []:
+            appid = str(it.get("id") or "")
+            if not appid or appid in seen or not it.get("discounted"):
+                continue
+            seen.add(appid)
+            final_c = it.get("final_price") or 0
+            orig_c = it.get("original_price") or final_c
+            if final_c <= 0 or orig_c <= 0:
+                continue
+            pm = pop_map.get(appid) or {}
+            gid = str(pm.get("id") or f"steam-{appid}")
+            out.append({
+                "gameID": gid,
+                "storeID": "1",
+                "salePrice": f"{final_c / 100:.2f}",
+                "normalPrice": f"{orig_c / 100:.2f}",
+                "savings": str(it.get("discount_percent") or 0),
+                "steamAppID": appid,
+                "title": it.get("name") or "",
+                "thumb": it.get("large_capsule_image") or it.get("header_image") or "",
+                "steamFallbackUrl": f"https://store.steampowered.com/app/{appid}/",
+            })
+    return out
+
+
+def filter_steam_deals(p, items):
+    """Filter live Steam deals to approximate CheapShark query p['q'] cleanly without inventing values."""
+    q = p.get("q") or {}
+    if q.get("storeID") and str(q["storeID"]) != "1":
+        return []
+    if q.get("title") or q.get("metacritic") or q.get("steamRating"):
+        return []
+    if q.get("upperPrice") == 0:
+        return []
+    res = list(items)
+    if "upperPrice" in q:
+        up = float(q["upperPrice"])
+        res = [d for d in res if float(d["salePrice"]) <= up]
+    if "lowerPrice" in q:
+        lo = float(q["lowerPrice"])
+        res = [d for d in res if float(d["salePrice"]) >= lo]
+    if q.get("sortBy") == "Savings":
+        res.sort(key=lambda d: -float(d.get("savings") or 0))
+    return res
+
+
 def page_html(p, deals, stores, today):
     e = html.escape
     slugs = tracked_slugs()
@@ -251,7 +316,7 @@ def page_html(p, deals, stores, today):
         rating = f" · {rate}% positive ({e(d.get('steamRatingText') or '')})" if rate and rate != "0" else ""
         _gid = str(d.get("gameID"))
         # Link to the indexable game page when we have one; /deal/ is a noindex, client-rendered fallback.
-        link = f"{SITE}/game/{slugs[_gid]}/" if _gid in slugs else f"{SITE}/deal/?id={_gid}"
+        link = f"{SITE}/game/{slugs[_gid]}/" if _gid in slugs else (d.get("steamFallbackUrl") or f"{SITE}/deal/?id={_gid}")
         price = float(d.get("salePrice") or 0)
         price_txt = "Free" if price == 0 else money(price)
         was = f'<span class="was">{money(d.get("normalPrice"))}</span>' if sav > 0 else ""
@@ -371,7 +436,7 @@ def game_page(gid, g, stores, today):
     # (Kinguin/Loaded/Gameseal Impact links) are our highest-urgency revenue item.
     gc_html = (
         '<section class="block"><div class="wrap"><h2 style="font-size:20px">Need game credit?</h2>'
-        '<p class="fine">PlayStation, Xbox, Nintendo eShop, Steam Wallet and Roblox gift cards are often '
+        '<p class="fine">PlayStation, Xbox, Nintendo eShop and Roblox gift cards are often '
         'under face value. Compare live prices from our affiliate stores → '
         '<a href="/gift-cards/">/gift-cards/</a></p></div></section>')
     slug = f"{slugify(title)}-{gid}"
@@ -670,17 +735,20 @@ def main():
     else:
         try:
             stores = {s["storeID"]: s["storeName"] for s in get("/stores")}
+            fetch = lambda q: get("/deals", {**q, "pageSize": 40, "onSale": 1})
         except Exception as ex:
-            # Nothing can be refreshed without the store list. Leave the site as it is and finish cleanly.
-            print(f"::warning title=Price API unavailable::skipped this run ({ex}); existing pages left unchanged")
-            return
-        fetch = lambda q: get("/deals", {**q, "pageSize": 40, "onSale": 1})
+            print(f"::warning title=Price API unavailable::using Steam fallback for /deals/ ({ex})")
+            stores = {"1": "Steam"}
+            fetch = None
     urls = [f"{SITE}/", f"{SITE}/games.html", f"{SITE}/keys.html", f"{SITE}/get-app/", f"{SITE}/gear.html", f"{SITE}/gifts/", f"{SITE}/gift-cards/", f"{SITE}/gta-6/", f"{SITE}/reviews.html", f"{SITE}/about.html", f"{SITE}/military.html", f"{SITE}/advertise.html", f"{SITE}/deals/", f"{SITE}/international.html"]
     # Per-game pages first (most of the site), while the price API budget is fresh.
     # Per-game pages: seed with today's top deals, then rebuild every tracked game.
     try:
         if sample:
             seeds = ["1"]; fg = lambda gid: data["game"]
+            urls += build_games(stores, today, seeds, fg)
+        elif fetch is None:
+            raise RateLimited("Price API /stores unavailable; skipping CheapShark game loop")
         else:
             seeds = []
             for pg in range(6):
@@ -696,7 +764,7 @@ def main():
             except Exception as ex:
                 print("popular games step skipped:", ex, file=sys.stderr)
             fg = batched_games()
-        urls += build_games(stores, today, seeds, fg)
+            urls += build_games(stores, today, seeds, fg)
     except Exception as ex:
         print("games step failed", ex, file=sys.stderr)
         FAILED.append("games")
@@ -705,20 +773,27 @@ def main():
         if os.path.isdir(gbase):
             urls.append(f"{SITE}/game/")
             urls += [f"{SITE}/game/{n}/" for n in sorted(os.listdir(gbase)) if os.path.isdir(os.path.join(gbase, n))]
+    steam_fb_items = None
     for p in PAGES:
+        deals = []
         try:
-            deals = fetch(p["q"])
+            if fetch is not None:
+                deals = fetch(p["q"])
         except Exception as ex:
             print("fetch failed for", p["slug"], ex, file=sys.stderr)
             FAILED.append(p["slug"])
-            # Keep yesterday's page (and its sitemap entry) rather than dropping it.
-            if os.path.exists(os.path.join(ROOT, "deals", p["slug"], "index.html")):
-                urls.append(f"{SITE}/deals/{p['slug']}/")
-            continue
+        if not deals and not sample:
+            if steam_fb_items is None:
+                steam_fb_items = steam_deals_fallback(tracked_slugs())
+            fb = filter_steam_deals(p, steam_fb_items)
+            if fb:
+                deals = fb
+                print("steam fallback used for", p["slug"], len(deals))
         d = os.path.join(ROOT, "deals", p["slug"])
-        if not deals and os.path.exists(os.path.join(d, "index.html")):
-            print("no deals returned for", p["slug"], "- keeping yesterday's page", file=sys.stderr)
-            urls.append(f"{SITE}/deals/{p['slug']}/")
+        if not deals:
+            if os.path.exists(os.path.join(d, "index.html")):
+                print("no deals returned for", p["slug"], "- keeping yesterday's page", file=sys.stderr)
+                urls.append(f"{SITE}/deals/{p['slug']}/")
             continue
         os.makedirs(d, exist_ok=True)
         open(os.path.join(d, "index.html"), "w").write(page_html(p, deals, stores, today))
