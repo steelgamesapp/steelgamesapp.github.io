@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-31T14:45:45Z",
+ "updated": "2026-12-31T17:16:18Z",
  "stores": {
   "kinguin": {
    "name": "Kinguin",
@@ -27,41 +27,41 @@
       "price": 9.79,
       "name": "PlayStation Store Gift Card - 10 USD (US)",
       "url": "https://go.loaded.com/c/8059330/1625317/18216?prodsku=CDK0727965236&u=https%3A%2F%2Fwww.loaded.com%2F10-playstation-store-gift-card-ps3-ps4-ps-vita-digital-code%3F__currency%3Dusd&intsrc=APIG_12134",
-      "checked": "2026-12-31T14:45:45Z"
+      "checked": "2026-12-31T17:16:18Z"
      },
      {
       "store": "kinguin",
-      "usd": 9.88,
+      "usd": 9.89,
       "approx": true,
       "cur": "GBP",
       "price": 7.78,
       "name": "PlayStation Network Card USD 10 Gift Card US",
       "url": "https://kinguin.sjv.io/c/8059330/3856237/50048?prodsku=3292&u=https%3A%2F%2Fwww.kinguin.net%2Fen%2Fcategory%2F3292%2Fplaystation-network-card-usd-10-gift-card-us%3Fnosalesbooster%3D1%26currency%3DUSD&intsrc=APIG_32658",
-      "checked": "2026-12-31T14:45:45Z"
+      "checked": "2026-12-31T17:16:18Z"
      }
     ],
     "20": [
      {
       "store": "kinguin",
-      "usd": 20.65,
+      "usd": 20.66,
       "approx": true,
       "cur": "GBP",
       "price": 16.26,
       "name": "PlayStation Network Card USD 20 Gift Card US",
       "url": "https://kinguin.sjv.io/c/8059330/3856237/50048?prodsku=3427&u=https%3A%2F%2Fwww.kinguin.net%2Fen%2Fcategory%2F3427%2Fplaystation-network-card-usd-20-gift-card-us%3Fnosalesbooster%3D1%26currency%3DUSD&intsrc=APIG_32658",
-      "checked": "2026-12-31T14:45:45Z"
+      "checked": "2026-12-31T17:16:18Z"
      }
     ],
     "25": [
      {
       "store": "kinguin",
-      "usd": 23.45,
+      "usd": 23.47,
       "approx": true,
       "cur": "GBP",
       "price": 18.47,
       "name": "PlayStation Network Card USD 25 Gift Card US",
       "url": "https://kinguin.sjv.io/c/8059330/3856237/50048?prodsku=51810&u=https%3A%2F%2Fwww.kinguin.net%2Fen%2Fcategory%2F51810%2Fplaystation-network-card-usd-25-gift-card-us%3Fnosalesbooster%3D1%26currency%3DUSD&intsrc=APIG_32658",
-      "checked": "2026-12-31T14:45:45Z"
+      "checked": "2026-12-31T17:16:18Z"
      },
      {
       "store": "loaded",
@@ -71,7 +71,7 @@
       "price": 24.49,
       "name": "PlayStation Network (PSN) Card - 25 USD",
       "url": "https://go.loaded.com/c/8059330/1625317/18216?prodsku=PSN25USD&u=https%3A%2F%2Fwww.loaded.com%2Fplaystation-network-psn-card-25-usd%3F__currency%3Dusd&intsrc=APIG_12134",
-      "checked": "2026-12-31T14:45:45Z"
+      "checked": "2026-12-31T17:16:18Z"
      }
     ],
     "50": [
@@ -93,7 +93,7 @@
       "price": 48.49,
       "name": "PLAYSTATION STORE GIFT CARD - 50 USD (US)",
       "url": "https://go.loaded.com/c/8059330/1625317/18216?prodsku=CDK0728352011&u=https%3A%2F%2Fwww.loaded.com%2F50-playstation-store-gift-card-ps3-ps4-ps-vita-digital-code%3F__currency%3Dusd&intsrc=APIG_12134",
-      "checked": "2026-12-31T14:45:45Z"
+      "checked": "2026-12-31T17:16:18Z"
      }
     ],
     "75": [
@@ -105,29 +105,29 @@
       "price": 71.99,
       "name": "PLAYSTATION STORE GIFT CARD - 75 USD (USA)",
       "url": "https://go.loaded.com/c/8059330/1625317/18216?prodsku=PSN75USD_US&u=https%3A%2F%2Fwww.loaded.com%2Fplaystation-network-psn-card-75-usd-usa%3F__currency%3Dusd&intsrc=APIG_12134",
-      "checked": "2026-12-31T14:45:45Z"
+      "checked": "2026-12-31T17:16:18Z"
      },
      {
       "store": "kinguin",
-      "usd": 74.94,
+      "usd": 74.98,
       "approx": true,
       "cur": "GBP",
       "price": 59.01,
       "name": "PlayStation Network Card USD 75 Gift Card US",
       "url": "https://kinguin.sjv.io/c/8059330/3856237/50048?prodsku=41259&u=https%3A%2F%2Fwww.kinguin.net%2Fen%2Fcategory%2F41259%2Fplaystation-network-card-usd-75-gift-card-us%3Fnosalesbooster%3D1%26currency%3DUSD&intsrc=APIG_32658",
-      "checked": "2026-12-31T14:45:45Z"
+      "checked": "2026-12-31T17:16:18Z"
      }
     ],
     "100": [
      {
       "store": "kinguin",
-      "usd": 91.56,
+      "usd": 91.62,
       "approx": true,
       "cur": "GBP",
       "price": 72.1,
       "name": "PlayStation Network Card USD 100 Gift Card US",
       "url": "https://kinguin.sjv.io/c/8059330/3856237/50048?prodsku=38378&u=https%3A%2F%2Fwww.kinguin.net%2Fen%2Fcategory%2F38378%2Fplaystation-network-card-usd-100-gift-card-us%3Fnosalesbooster%3D1%26currency%3DUSD&intsrc=APIG_32658",
-      "checked": "2026-12-31T14:45:45Z"
+      "checked": "2026-12-31T17:16:18Z"
      },
      {
       "store": "loaded",
@@ -137,7 +137,7 @@
       "price": 97.49,
       "name": "PLAYSTATION STORE GIFT CARD - 100 USD (US)",
       "url": "https://go.loaded.com/c/8059330/1625317/18216?prodsku=PSN100USD_US&u=https%3A%2F%2Fwww.loaded.com%2Fplaystation-network-psn-card-100-usd-usa%3F__currency%3Dusd&intsrc=APIG_12134",
-      "checked": "2026-12-31T14:45:45Z"
+      "checked": "2026-12-31T17:16:18Z"
      }
     ]
    }
@@ -148,13 +148,13 @@
     "10": [
      {
       "store": "kinguin",
-      "usd": 8.85,
+      "usd": 8.86,
       "approx": true,
       "cur": "GBP",
       "price": 6.97,
       "name": "XBOX Live $10 Prepaid Card US",
       "url": "https://kinguin.sjv.io/c/8059330/3856237/50048?prodsku=11097&u=https%3A%2F%2Fwww.kinguin.net%2Fen%2Fcategory%2F11097%2Fxbox-live-us-10-usd-prepaid%3Fnosalesbooster%3D1%26currency%3DUSD&intsrc=APIG_32658",
-      "checked": "2026-12-31T14:45:45Z"
+      "checked": "2026-12-31T17:16:18Z"
      },
      {
       "store": "gameseal",
@@ -176,19 +176,19 @@
       "price": 11.69,
       "name": "XBOX Live USD 15 Prepaid Card US",
       "url": "https://kinguin.sjv.io/c/8059330/3856237/50048?prodsku=6319&u=https%3A%2F%2Fwww.kinguin.net%2Fen%2Fcategory%2F6319%2Fxbox-live-usd-15-prepaid-card-us%3Fnosalesbooster%3D1%26currency%3DUSD&intsrc=APIG_32658",
-      "checked": "2026-12-31T14:45:45Z"
+      "checked": "2026-12-31T17:16:18Z"
      }
     ],
     "20": [
      {
       "store": "kinguin",
-      "usd": 18.64,
+      "usd": 18.65,
       "approx": true,
       "cur": "GBP",
       "price": 14.68,
       "name": "XBOX Live USD 20 Prepaid Card US",
       "url": "https://kinguin.sjv.io/c/8059330/3856237/50048?prodsku=4497&u=https%3A%2F%2Fwww.kinguin.net%2Fen%2Fcategory%2F4497%2Fxbox-live-usd-20-prepaid-card-us%3Fnosalesbooster%3D1%26currency%3DUSD&intsrc=APIG_32658",
-      "checked": "2026-12-31T14:45:45Z"
+      "checked": "2026-12-31T17:16:18Z"
      },
      {
       "store": "loaded",
@@ -198,7 +198,7 @@
       "price": 18.99,
       "name": "Xbox Gift Card - 20 USD",
       "url": "https://go.loaded.com/c/8059330/1625317/18216?prodsku=CDK0624513975&u=https%3A%2F%2Fwww.loaded.com%2Fxbox-gift-card-20-usd%3F__currency%3Dusd&intsrc=APIG_12134",
-      "checked": "2026-12-31T14:45:45Z"
+      "checked": "2026-12-31T17:16:18Z"
      },
      {
       "store": "gameseal",
@@ -214,37 +214,37 @@
     "25": [
      {
       "store": "kinguin",
-      "usd": 23.39,
+      "usd": 23.56,
       "approx": true,
       "cur": "GBP",
-      "price": 18.42,
+      "price": 18.54,
       "name": "XBOX Live USD 25 Prepaid Card US",
       "url": "https://kinguin.sjv.io/c/8059330/3856237/50048?prodsku=6320&u=https%3A%2F%2Fwww.kinguin.net%2Fen%2Fcategory%2F6320%2Fxbox-live-usd-25-prepaid-card-us%3Fnosalesbooster%3D1%26currency%3DUSD&intsrc=APIG_32658",
-      "checked": "2026-12-31T14:45:45Z"
+      "checked": "2026-12-31T17:16:18Z"
      }
     ],
     "50": [
      {
       "store": "kinguin",
-      "usd": 46.27,
+      "usd": 46.3,
       "approx": true,
       "cur": "GBP",
       "price": 36.44,
       "name": "XBOX Live USD 50 Prepaid Card US",
       "url": "https://kinguin.sjv.io/c/8059330/3856237/50048?prodsku=7234&u=https%3A%2F%2Fwww.kinguin.net%2Fen%2Fcategory%2F7234%2Fxbox-live-usd-50-prepaid-card-us%3Fnosalesbooster%3D1%26currency%3DUSD&intsrc=APIG_32658",
-      "checked": "2026-12-31T14:45:45Z"
+      "checked": "2026-12-31T17:16:18Z"
      }
     ],
     "100": [
      {
       "store": "kinguin",
-      "usd": 86.86,
+      "usd": 87.01,
       "approx": true,
       "cur": "GBP",
-      "price": 68.4,
+      "price": 68.47,
       "name": "XBOX Live USD 100 Prepaid Card US",
       "url": "https://kinguin.sjv.io/c/8059330/3856237/50048?prodsku=19173&u=https%3A%2F%2Fwww.kinguin.net%2Fen%2Fcategory%2F19173%2Fxbox-live-usd-100-prepaid-card-us%3Fnosalesbooster%3D1%26currency%3DUSD&intsrc=APIG_32658",
-      "checked": "2026-12-31T14:45:45Z"
+      "checked": "2026-12-31T17:16:18Z"
      },
      {
       "store": "gameseal",
@@ -264,7 +264,7 @@
       "price": 94.99,
       "name": "Xbox Gift Card - 100 USD",
       "url": "https://go.loaded.com/c/8059330/1625317/18216?prodsku=CDK0649243463&u=https%3A%2F%2Fwww.loaded.com%2Fxbox-gift-card-100-usd%3F__currency%3Dusd&intsrc=APIG_12134",
-      "checked": "2026-12-31T14:45:45Z"
+      "checked": "2026-12-31T17:16:18Z"
      }
     ]
    }
@@ -275,23 +275,23 @@
     "10": [
      {
       "store": "kinguin",
-      "usd": 8.58,
+      "usd": 8.6,
       "approx": true,
       "cur": "GBP",
-      "price": 6.76,
+      "price": 6.77,
       "name": "Nintendo eShop Prepaid Card USD 10 US Key",
       "url": "https://kinguin.sjv.io/c/8059330/3856237/50048?prodsku=3926&u=https%3A%2F%2Fwww.kinguin.net%2Fen%2Fcategory%2F3926%2Fnintendo-eshop-prepaid-card-usd-10-us-key%3Fnosalesbooster%3D1%26currency%3DUSD&intsrc=APIG_32658",
-      "checked": "2026-12-31T14:45:45Z"
+      "checked": "2026-12-31T17:16:18Z"
      },
      {
       "store": "gameseal",
-      "usd": 8.71,
+      "usd": 8.72,
       "approx": true,
       "cur": "GBP",
       "price": 6.86,
       "name": "Nintendo eShop Card 10 USD Key - UNITED STATES",
       "url": "https://impact.gameseal.com/c/8059330/3035393/25825?prodsku=1002&u=https%3A%2F%2Fgameseal.com%2Fnintendo-eshop-card-10-usd-key-united-states%3Fcurrency%3DUSD&intsrc=APIG_24506",
-      "checked": "2026-12-31T14:45:45Z"
+      "checked": "2026-12-31T17:16:18Z"
      },
      {
       "store": "loaded",
@@ -301,7 +301,7 @@
       "price": 9.49,
       "name": "Nintendo eShop Gift Card - 10 USD",
       "url": "https://go.loaded.com/c/8059330/1625317/18216?prodsku=NESC15USD&u=https%3A%2F%2Fwww.loaded.com%2Fnintendo-eshop-card-10-usd%3F__currency%3Dusd&intsrc=APIG_12134",
-      "checked": "2026-12-31T14:45:45Z"
+      "checked": "2026-12-31T17:16:18Z"
      }
     ],
     "20": [
@@ -313,7 +313,7 @@
       "price": 18.44,
       "name": "Nintendo eShop Card 20 USD Key - UNITED STATES",
       "url": "https://impact.gameseal.com/c/8059330/3035464/25825?prodsku=1003&u=https%3A%2F%2Fgameseal.com%2Fnintendo-eshop-card-20-usd-key-united-states%3Fcurrency%3DUSD&intsrc=APIG_24509",
-      "checked": "2026-12-31T14:45:45Z"
+      "checked": "2026-12-31T17:16:18Z"
      },
      {
       "store": "loaded",
@@ -323,7 +323,7 @@
       "price": 18.79,
       "name": "Nintendo eShop Gift Card - 20 USD",
       "url": "https://go.loaded.com/c/8059330/1625317/18216?prodsku=NES20USD&u=https%3A%2F%2Fwww.loaded.com%2Fnintendo-eshop-card-20-usd%3F__currency%3Dusd&intsrc=APIG_12134",
-      "checked": "2026-12-31T14:45:45Z"
+      "checked": "2026-12-31T17:16:18Z"
      }
     ],
     "35": [
@@ -335,7 +335,7 @@
       "price": 31.79,
       "name": "Nintendo eShop Card 35 USD Key - UNITED STATES",
       "url": "https://impact.gameseal.com/c/8059330/3035464/25825?prodsku=1004&u=https%3A%2F%2Fgameseal.com%2Fnintendo-eshop-card-35-usd-key-united-states%3Fcurrency%3DUSD&intsrc=APIG_24509",
-      "checked": "2026-12-31T14:45:45Z"
+      "checked": "2026-12-31T17:16:18Z"
      }
     ],
     "50": [
@@ -347,7 +347,7 @@
       "price": 46.99,
       "name": "Nintendo eShop Gift Card - 50 USD",
       "url": "https://go.loaded.com/c/8059330/1625317/18216?prodsku=NESC50USD&u=https%3A%2F%2Fwww.loaded.com%2Fnintendo-eshop-card-50-usd%3F__currency%3Dusd&intsrc=APIG_12134",
-      "checked": "2026-12-31T14:45:45Z"
+      "checked": "2026-12-31T17:16:18Z"
      },
      {
       "store": "gameseal",
@@ -357,19 +357,19 @@
       "price": 50.04,
       "name": "Nintendo eShop Card 50 USD Key - NORTH AMERICA",
       "url": "https://impact.gameseal.com/c/8059330/3035464/25825?prodsku=131815&u=https%3A%2F%2Fgameseal.com%2Fnintendo-eshop-card-50-usd-key-north-america%3Fcurrency%3DUSD&intsrc=APIG_24509",
-      "checked": "2026-12-31T14:45:45Z"
+      "checked": "2026-12-31T17:16:18Z"
      }
     ],
     "70": [
      {
       "store": "kinguin",
-      "usd": 66.11,
+      "usd": 66.15,
       "approx": true,
       "cur": "GBP",
       "price": 52.06,
       "name": "Nintendo eShop Prepaid Card USD 70 Key US",
       "url": "https://kinguin.sjv.io/c/8059330/3856237/50048?prodsku=58185&u=https%3A%2F%2Fwww.kinguin.net%2Fen%2Fcategory%2F58185%2Fnintendo-eshop-prepaid-card-usd-70-key-us%3Fnosalesbooster%3D1%26currency%3DUSD&intsrc=APIG_32658",
-      "checked": "2026-12-31T14:45:45Z"
+      "checked": "2026-12-31T17:16:18Z"
      },
      {
       "store": "gameseal",
@@ -379,19 +379,19 @@
       "price": 68.19,
       "name": "Nintendo eShop Card 70 USD Key - UNITED STATES",
       "url": "https://impact.gameseal.com/c/8059330/3035464/25825?prodsku=31772&u=https%3A%2F%2Fgameseal.com%2Fnintendo-eshop-card-70-usd-key-united-states%3Fcurrency%3DUSD&intsrc=APIG_24509",
-      "checked": "2026-12-31T14:45:45Z"
+      "checked": "2026-12-31T17:16:18Z"
      }
     ],
     "99": [
      {
       "store": "gameseal",
-      "usd": 100.7,
-      "approx": true,
-      "cur": "GBP",
-      "price": 79.3,
+      "usd": 100.71,
+      "approx": false,
+      "cur": "USD",
+      "price": 100.71,
       "name": "Nintendo eShop Card 99 USD Key - UNITED STATES",
-      "url": "https://impact.gameseal.com/c/8059330/3035393/25825?prodsku=46749&u=https%3A%2F%2Fgameseal.com%2Fnintendo-eshop-card-99-usd-key-united-states%3Fcurrency%3DUSD&intsrc=APIG_24506",
-      "checked": "2026-12-31T14:45:45Z"
+      "url": "https://impact.gameseal.com/c/8059330/3035464/25825?prodsku=46749&u=https%3A%2F%2Fgameseal.com%2Fnintendo-eshop-card-99-usd-key-united-states%3Fcurrency%3DUSD&intsrc=APIG_24509",
+      "checked": "2026-12-31T17:16:18Z"
      }
     ]
    }
@@ -408,43 +408,43 @@
       "price": 4.84,
       "name": "Steam Wallet USD 5 Gift Card US",
       "url": "https://kinguin.sjv.io/c/8059330/3856237/50048?prodsku=41288&u=https%3A%2F%2Fwww.kinguin.net%2Fen%2Fcategory%2F41288%2Fsteam-wallet-usd-5-gift-card-us%3Fnosalesbooster%3D1%26currency%3DUSD&intsrc=APIG_32658",
-      "checked": "2026-12-31T14:45:45Z"
+      "checked": "2026-12-31T17:16:18Z"
      }
     ],
     "10": [
      {
       "store": "kinguin",
-      "usd": 11.91,
+      "usd": 11.92,
       "approx": true,
       "cur": "GBP",
       "price": 9.38,
       "name": "Steam Wallet USD 10 Gift Card US",
       "url": "https://kinguin.sjv.io/c/8059330/3856237/50048?prodsku=130561&u=https%3A%2F%2Fwww.kinguin.net%2Fen%2Fcategory%2F130561%2Fsteam-wallet-usd-10-gift-card-us%3Fnosalesbooster%3D1%26currency%3DUSD&intsrc=APIG_32658",
-      "checked": "2026-12-31T14:45:45Z"
+      "checked": "2026-12-31T17:16:18Z"
      }
     ],
     "20": [
      {
       "store": "kinguin",
-      "usd": 21.94,
+      "usd": 21.96,
       "approx": true,
       "cur": "GBP",
       "price": 17.28,
       "name": "Steam Wallet USD 20 Gift Card US",
       "url": "https://kinguin.sjv.io/c/8059330/3856237/50048?prodsku=13938&u=https%3A%2F%2Fwww.kinguin.net%2Fen%2Fcategory%2F13938%2Fsteam-wallet-usd-20-gift-card-us%3Fnosalesbooster%3D1%26currency%3DUSD&intsrc=APIG_32658",
-      "checked": "2026-12-31T14:45:45Z"
+      "checked": "2026-12-31T17:16:18Z"
      }
     ],
     "50": [
      {
       "store": "kinguin",
-      "usd": 57.06,
+      "usd": 58.41,
       "approx": true,
       "cur": "GBP",
-      "price": 44.93,
+      "price": 45.97,
       "name": "Steam Wallet USD 50 Gift Card US",
       "url": "https://kinguin.sjv.io/c/8059330/3856237/50048?prodsku=13939&u=https%3A%2F%2Fwww.kinguin.net%2Fen%2Fcategory%2F13939%2Fsteam-wallet-usd-50-gift-card-us%3Fnosalesbooster%3D1%26currency%3DUSD&intsrc=APIG_32658",
-      "checked": "2026-12-31T14:45:45Z"
+      "checked": "2026-12-31T17:16:18Z"
      }
     ],
     "100": []
@@ -462,7 +462,7 @@
       "price": 9.99,
       "name": "Roblox Card 10 USD Key - UNITED STATES",
       "url": "https://impact.gameseal.com/c/8059330/3035464/25825?prodsku=13143&u=https%3A%2F%2Fgameseal.com%2Froblox-card-10-usd-key-united-states%3Fcurrency%3DUSD&intsrc=APIG_24509",
-      "checked": "2026-12-31T14:45:45Z"
+      "checked": "2026-12-31T17:16:18Z"
      }
     ],
     "25": [
@@ -474,17 +474,17 @@
       "price": 23.69,
       "name": "Roblox Gift Card - 25 USD",
       "url": "https://go.loaded.com/c/8059330/1625317/18216?prodsku=ROBLOX25USGC&u=https%3A%2F%2Fwww.loaded.com%2Froblox-25-usd-gift-card%3F__currency%3Dusd&intsrc=APIG_12134",
-      "checked": "2026-12-31T14:45:45Z"
+      "checked": "2026-12-31T17:16:18Z"
      },
      {
       "store": "gameseal",
-      "usd": 23.94,
+      "usd": 23.95,
       "approx": true,
       "cur": "GBP",
       "price": 18.85,
       "name": "Roblox Card 25 USD Key - UNITED STATES",
       "url": "https://impact.gameseal.com/c/8059330/3035393/25825?prodsku=26368&u=https%3A%2F%2Fgameseal.com%2Froblox-card-25-usd-key-united-states%3Fcurrency%3DUSD&intsrc=APIG_24506",
-      "checked": "2026-12-31T14:45:45Z"
+      "checked": "2026-12-31T17:16:18Z"
      }
     ],
     "50": [
@@ -496,7 +496,7 @@
       "price": 46.99,
       "name": "Roblox Gift Card - 50 USD",
       "url": "https://go.loaded.com/c/8059330/1625317/18216?prodsku=ROBLOX50USDGC&u=https%3A%2F%2Fwww.loaded.com%2Froblox-50-usd-gift-card%3F__currency%3Dusd&intsrc=APIG_12134",
-      "checked": "2026-12-31T14:45:45Z"
+      "checked": "2026-12-31T17:16:18Z"
      },
      {
       "store": "gameseal",
@@ -506,7 +506,7 @@
       "price": 47.61,
       "name": "Roblox Card 50 USD Key - UNITED STATES",
       "url": "https://impact.gameseal.com/c/8059330/3035464/25825?prodsku=48597&u=https%3A%2F%2Fgameseal.com%2Froblox-card-50-usd-key-united-states%3Fcurrency%3DUSD&intsrc=APIG_24509",
-      "checked": "2026-12-31T14:45:45Z"
+      "checked": "2026-12-31T17:16:18Z"
      }
     ]
    }

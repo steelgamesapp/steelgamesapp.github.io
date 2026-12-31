@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-31T14:47:14Z",
+ "updated": "2026-12-31T17:17:29Z",
  "gear": [
   {
    "brand": "Satechi",
@@ -280,6 +280,14 @@
    "img": "https://cdn.loaded.com/500x706/media/catalog/product/u/n/untitled_design.png"
   },
   {
+   "name": "Minecraft: Java & Bedrock Edition PC (WW)",
+   "price": 12.89,
+   "was": 32.19,
+   "off": 60,
+   "url": "https://go.loaded.com/c/8059330/1625317/18216?prodsku=MNCJBEPC_WW&u=https%3A%2F%2Fwww.loaded.com%2Fminecraft-java-bedrock-edition-pc-ww%3F__currency%3Dusd&intsrc=APIG_12134",
+   "img": "https://cdn.loaded.com/500x706/media/catalog/product/n/e/new_project_88__2_1.jpg"
+  },
+  {
    "name": "Silent Hill Homecoming PC",
    "price": 2.79,
    "was": 23.19,
@@ -294,14 +302,6 @@
    "off": 80,
    "url": "https://go.loaded.com/c/8059330/1625317/18216?prodsku=5050013388898&u=https%3A%2F%2Fwww.loaded.com%2Fdoom-pc-cd-key-steam%3F__currency%3Dusd&intsrc=APIG_12134",
    "img": "https://cdn.loaded.com/500x706/media/catalog/product/n/e/new_project_7__2.jpg"
-  },
-  {
-   "name": "Assassin's Creed Revelations PC",
-   "price": 4.59,
-   "was": 16.09,
-   "off": 71,
-   "url": "https://go.loaded.com/c/8059330/1625317/18216?prodsku=3307215588277&u=https%3A%2F%2Fwww.loaded.com%2Fassassin-s-creed-revelations-pc%3F__currency%3Dusd&intsrc=APIG_12134",
-   "img": "https://cdn.loaded.com/500x706/media/catalog/product/a/s/assassin_s_creed_revelations_pc.png"
   }
  ],
  "cards": [
@@ -309,7 +309,7 @@
    "card": "Nintendo eShop",
    "face": 10,
    "store": "Kinguin",
-   "usd": 8.58,
+   "usd": 8.6,
    "approx": true,
    "off": 14,
    "url": "https://kinguin.sjv.io/c/8059330/3856237/50048?prodsku=3926&u=https%3A%2F%2Fwww.kinguin.net%2Fen%2Fcategory%2F3926%2Fnintendo-eshop-prepaid-card-usd-10-us-key%3Fnosalesbooster%3D1%26currency%3DUSD&intsrc=APIG_32658&subId1=site-bf-card-nintendo10-kinguin"
@@ -318,7 +318,7 @@
    "card": "Xbox",
    "face": 100,
    "store": "Kinguin",
-   "usd": 86.86,
+   "usd": 87.01,
    "approx": true,
    "off": 13,
    "url": "https://kinguin.sjv.io/c/8059330/3856237/50048?prodsku=19173&u=https%3A%2F%2Fwww.kinguin.net%2Fen%2Fcategory%2F19173%2Fxbox-live-usd-100-prepaid-card-us%3Fnosalesbooster%3D1%26currency%3DUSD&intsrc=APIG_32658&subId1=site-bf-card-xbox100-kinguin"
@@ -327,9 +327,9 @@
    "card": "Xbox",
    "face": 10,
    "store": "Kinguin",
-   "usd": 8.85,
+   "usd": 8.86,
    "approx": true,
-   "off": 12,
+   "off": 11,
    "url": "https://kinguin.sjv.io/c/8059330/3856237/50048?prodsku=11097&u=https%3A%2F%2Fwww.kinguin.net%2Fen%2Fcategory%2F11097%2Fxbox-live-us-10-usd-prepaid%3Fnosalesbooster%3D1%26currency%3DUSD&intsrc=APIG_32658&subId1=site-bf-card-xbox10-kinguin"
   },
   {
@@ -345,7 +345,7 @@
    "card": "PlayStation Store",
    "face": 100,
    "store": "Kinguin",
-   "usd": 91.56,
+   "usd": 91.62,
    "approx": true,
    "off": 8,
    "url": "https://kinguin.sjv.io/c/8059330/3856237/50048?prodsku=38378&u=https%3A%2F%2Fwww.kinguin.net%2Fen%2Fcategory%2F38378%2Fplaystation-network-card-usd-100-gift-card-us%3Fnosalesbooster%3D1%26currency%3DUSD&intsrc=APIG_32658&subId1=site-bf-card-psn100-kinguin"
@@ -363,7 +363,7 @@
    "card": "Xbox",
    "face": 20,
    "store": "Kinguin",
-   "usd": 18.64,
+   "usd": 18.65,
    "approx": true,
    "off": 7,
    "url": "https://kinguin.sjv.io/c/8059330/3856237/50048?prodsku=4497&u=https%3A%2F%2Fwww.kinguin.net%2Fen%2Fcategory%2F4497%2Fxbox-live-usd-20-prepaid-card-us%3Fnosalesbooster%3D1%26currency%3DUSD&intsrc=APIG_32658&subId1=site-bf-card-xbox20-kinguin"
@@ -372,7 +372,7 @@
    "card": "Xbox",
    "face": 50,
    "store": "Kinguin",
-   "usd": 46.27,
+   "usd": 46.3,
    "approx": true,
    "off": 7,
    "url": "https://kinguin.sjv.io/c/8059330/3856237/50048?prodsku=7234&u=https%3A%2F%2Fwww.kinguin.net%2Fen%2Fcategory%2F7234%2Fxbox-live-usd-50-prepaid-card-us%3Fnosalesbooster%3D1%26currency%3DUSD&intsrc=APIG_32658&subId1=site-bf-card-xbox50-kinguin"
