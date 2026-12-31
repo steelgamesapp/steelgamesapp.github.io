@@ -2,12 +2,47 @@
   "title": "SteelGames Gaming Guides",
   "description": "Quick 2-minute guides for optimizing your gaming setup. Each guide ends with a CTA linking to relevant deals.",
   "guides": [
-    {"id": "guide-1", "title": "Set up NVIDIA Control Panel for max FPS (CS2/Apex)", "content": "Optimize NVIDIA Control Panel for best performance in CS2 and Apex Legends. Get higher FPS and smoother gameplay.", "cta": "Want to boost your FPS? Check our /fps deals and /gift-cards for game credits!", "shortlink": "/fps", "affiliate": "Amazon GPU deals, Impact/Awin Kinguin gift cards"},
-    {"id": "guide-2", "title": "Switch 2 pre-order checklist & performance tips", "content": "Complete checklist for Nintendo Switch 2 pre-order, including performance tips, compatible accessories, and setup instructions.", "cta": "Get ready for Switch 2! Check out /gift-cards/psn for Nintendo eShop credit and accessories.", "shortlink": "/ally", "affiliate": "Impact/Awin Nintendo eShop, Kinguin/Loaded gift cards"},
-    {"id": "guide-3", "title": "144 Hz monitor buying & setup guide", "content": "Buying guide for 144Hz gaming monitors. Covers budget vs. premium options, setup, and getting the most refresh rate for your money.", "cta": "Looking for a 144Hz monitor? Check our /mouse /fps deals and Amazon links for budget and premium options.", "shortlink": "/gpu", "affiliate": "Amazon 144Hz monitors, Impact/Awin partner peripherals"},
-    {"id": "guide-4", "title": "Steam Family Sharing for multiple accounts", "content": "How to set up Steam Family Sharing to share your game library across multiple accounts. Perfect for families and roommates.", "cta": "Want to share your games? Grab a Steam gift-card via /gift-cards/steam and start sharing today!", "shortlink": "/steam", "affiliate": "Steam gift cards, Amazon wallet codes"},
-    {"id": "guide-5", "title": "ROG Ally X performance tweaks", "content": "Performance tweaks and optimization tips for ROG Ally X handheld. Includes battery life extension, mode switching, and FPS optimization.", "cta": "Optimize your Ally X! Check /ally X accessories and /gift-cards for game credits and gift cards.", "shortlink": "/ally", "affiliate": "Impact/Awin Ally X accessories, Amazon gift cards"}
+    {
+      "id": "guide-1",
+      "title": "Set up NVIDIA Control Panel for max FPS (CS2/Apex)",
+      "content": "Learn how to optimize your NVIDIA Control Panel settings for the best performance in CS2 and Apex Legends. Get higher FPS and smoother gameplay.",
+      "cta": "Want to boost your FPS? Check out our /fps deals and /gift-cards for game credits!",
+      "shortlink": "/fps",
+      "affiliate": "Amazon GPU deals, Impact/Awin Kinguin gift cards"
+    },
+    {
+      "id": "guide-2",
+      "title": "Switch 2 pre-order checklist & performance tips",
+      "content": "Complete checklist for Nintendo Switch 2 pre-order, including performance tips, compatible accessories, and setup instructions.",
+      "cta": "Get ready for Switch 2! Check out /gift-cards for Nintendo eShop credit and accessories.",
+      "shortlink": "/ally",
+      "affiliate": "Impact/Awin Nintendo eShop, Kinguin/Loaded gift cards"
+    },
+    {
+      "id": "guide-3",
+      "title": "144 Hz monitor buying & setup guide",
+      "content": "Buying guide for 144Hz gaming monitors. Covers budget vs. premium options, setup, and getting the most refresh rate for your money.",
+      "cta": "Looking for a 144Hz monitor? Check our /mouse /fps deals and Amazon links for budget and premium options.",
+      "shortlink": "/gpu",
+      "affiliate": "Amazon 144Hz monitors, Impact/Awin partner peripherals"
+    },
+    {
+      "id": "guide-4",
+      "title": "Steam Family Sharing for multiple accounts",
+      "content": "How to set up Steam Family Sharing to share your game library across multiple accounts. Perfect for families and roommates.",
+      "cta": "Want to share your games? Browse official PC game deals via /deals/ and console credit via /gift-cards/!",
+      "shortlink": "/deals",
+      "affiliate": "Official PC game stores, console gift cards"
+    },
+    {
+      "id": "guide-5",
+      "title": "ROG Ally X performance tweaks",
+      "content": "Performance tweaks and optimization tips for ROG Ally X handheld. Includes battery life extension, mode switching, and FPS optimization.",
+      "cta": "Optimize your Ally X! Check /ally X accessories and /gift-cards for game credits and gift cards.",
+      "shortlink": "/ally",
+      "affiliate": "Impact/Awin Ally X accessories, Amazon gift cards"
+    }
   ],
-  "cta_layout": "Each guide ends with a CTA button linking to the relevant /gift-cards or /shop short-link (e.g., 'Buy the Steam gift-card to play CS2 now').",
-  "utm_tags": "? utm_source=steelgamesapp&utm_medium=guides&utm_campaign=gaming_guides"
+  "cta_layout": "Each guide ends with a CTA button linking to the relevant /gift-cards/ or /shop/ short-link.",
+  "utm_tags": "?utm_source=steelgamesapp&utm_medium=guides&utm_campaign=gaming_guides"
 }
