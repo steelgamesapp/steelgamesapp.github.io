@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-31T23:41:17Z",
+ "updated": "2027-01-01T07:01:51Z",
  "gear": [
   {
    "brand": "Satechi",
@@ -160,14 +160,6 @@
    "img": "https://cdn.loaded.com/500x706/media/catalog/product/b/a/battlefield_6_pc_cdkeys_1.png"
   },
   {
-   "name": "Black Myth: Wukong Digital Deluxe Edition PC",
-   "price": 43.19,
-   "was": 69.99,
-   "off": 38,
-   "url": "https://go.loaded.com/c/8059330/1625317/18216?prodsku=BCKMWGDEPC&u=https%3A%2F%2Fwww.loaded.com%2Fblack-myth-wukong-digital-deluxe-edition-pc-steam%3F__currency%3Dusd&intsrc=APIG_12134",
-   "img": "https://cdn.loaded.com/500x706/media/catalog/product/b/l/black_myth_wukong_de.jpg"
-  },
-  {
    "name": "Hogwarts Legacy PC",
    "price": 5.49,
    "was": 64.49,
@@ -198,14 +190,6 @@
    "off": 36,
    "url": "https://go.loaded.com/c/8059330/1625317/18216?prodsku=BCKMWGPC&u=https%3A%2F%2Fwww.loaded.com%2Fblack-myth-wukong-pc-steam%3F__currency%3Dusd&intsrc=APIG_12134",
    "img": "https://cdn.loaded.com/500x706/media/catalog/product/b/l/black-myth-wukong-steam.jpg"
-  },
-  {
-   "name": "FINAL FANTASY XVI PC",
-   "price": 18.99,
-   "was": 57.99,
-   "off": 67,
-   "url": "https://go.loaded.com/c/8059330/1625317/18216?prodsku=FLFYXVIPC&u=https%3A%2F%2Fwww.loaded.com%2Ffinal-fantasy-xvi-pc-steam%3F__currency%3Dusd&intsrc=APIG_12134",
-   "img": "https://cdn.loaded.com/500x706/media/catalog/product/f/i/final_fantasy_xvi_.png"
   },
   {
    "name": "SILENT HILL: Townfall PC",
@@ -302,50 +286,75 @@
    "off": 80,
    "url": "https://go.loaded.com/c/8059330/1625317/18216?prodsku=5050013388898&u=https%3A%2F%2Fwww.loaded.com%2Fdoom-pc-cd-key-steam%3F__currency%3Dusd&intsrc=APIG_12134",
    "img": "https://cdn.loaded.com/500x706/media/catalog/product/n/e/new_project_7__2.jpg"
+  },
+  {
+   "name": "Assassin's Creed Revelations PC",
+   "price": 4.59,
+   "was": 16.09,
+   "off": 71,
+   "url": "https://go.loaded.com/c/8059330/1625317/18216?prodsku=3307215588277&u=https%3A%2F%2Fwww.loaded.com%2Fassassin-s-creed-revelations-pc%3F__currency%3Dusd&intsrc=APIG_12134",
+   "img": "https://cdn.loaded.com/500x706/media/catalog/product/a/s/assassin_s_creed_revelations_pc.png"
+  },
+  {
+   "name": "Final Fantasy III PC",
+   "price": 5.49,
+   "was": 14.19,
+   "off": 61,
+   "url": "https://go.loaded.com/c/8059330/1625317/18216?prodsku=FINALFANT3PC&u=https%3A%2F%2Fwww.loaded.com%2Ffinal-fantasy-3-pc-steam%3F__currency%3Dusd&intsrc=APIG_12134",
+   "img": "https://cdn.loaded.com/500x706/media/catalog/product/f/f/ffcover_1_.jpg"
   }
  ],
  "cards": [
   {
-   "card": "Nintendo eShop",
-   "face": 10,
-   "store": "Kinguin",
-   "usd": 8.59,
-   "approx": true,
-   "off": 14,
-   "url": "https://kinguin.sjv.io/c/8059330/3856237/50048?prodsku=3926&u=https%3A%2F%2Fwww.kinguin.net%2Fen%2Fcategory%2F3926%2Fnintendo-eshop-prepaid-card-usd-10-us-key%3Fnosalesbooster%3D1%26currency%3DUSD&intsrc=APIG_32658&subId1=site-bf-card-nintendo10-kinguin"
-  },
-  {
    "card": "Xbox",
    "face": 100,
-   "store": "Kinguin",
-   "usd": 87.01,
-   "approx": true,
-   "off": 13,
-   "url": "https://kinguin.sjv.io/c/8059330/3856237/50048?prodsku=19173&u=https%3A%2F%2Fwww.kinguin.net%2Fen%2Fcategory%2F19173%2Fxbox-live-usd-100-prepaid-card-us%3Fnosalesbooster%3D1%26currency%3DUSD&intsrc=APIG_32658&subId1=site-bf-card-xbox100-kinguin"
+   "store": "Gameseal",
+   "usd": 88.61,
+   "approx": false,
+   "off": 11,
+   "url": "https://impact.gameseal.com/c/8059330/3035464/25825?prodsku=1730&u=https%3A%2F%2Fgameseal.com%2Fxbox-live-gift-card-100-usd-xbox-live-key-united-states%3Fcurrency%3DUSD&intsrc=APIG_24509&subId1=site-bf-card-xbox100-gameseal"
   },
   {
    "card": "Nintendo eShop",
    "face": 35,
    "store": "Gameseal",
-   "usd": 31.79,
+   "usd": 31.63,
    "approx": false,
-   "off": 9,
+   "off": 10,
    "url": "https://impact.gameseal.com/c/8059330/3035464/25825?prodsku=1004&u=https%3A%2F%2Fgameseal.com%2Fnintendo-eshop-card-35-usd-key-united-states%3Fcurrency%3DUSD&intsrc=APIG_24509&subId1=site-bf-card-nintendo35-gameseal"
   },
   {
    "card": "PlayStation Store",
    "face": 100,
    "store": "Kinguin",
-   "usd": 91.77,
+   "usd": 91.56,
    "approx": true,
    "off": 8,
    "url": "https://kinguin.sjv.io/c/8059330/3856237/50048?prodsku=38378&u=https%3A%2F%2Fwww.kinguin.net%2Fen%2Fcategory%2F38378%2Fplaystation-network-card-usd-100-gift-card-us%3Fnosalesbooster%3D1%26currency%3DUSD&intsrc=APIG_32658&subId1=site-bf-card-psn100-kinguin"
   },
   {
+   "card": "Xbox",
+   "face": 25,
+   "store": "Kinguin",
+   "usd": 23.07,
+   "approx": true,
+   "off": 8,
+   "url": "https://kinguin.sjv.io/c/8059330/3856237/50048?prodsku=6320&u=https%3A%2F%2Fwww.kinguin.net%2Fen%2Fcategory%2F6320%2Fxbox-live-usd-25-prepaid-card-us%3Fnosalesbooster%3D1%26currency%3DUSD&intsrc=APIG_32658&subId1=site-bf-card-xbox25-kinguin"
+  },
+  {
+   "card": "Nintendo eShop",
+   "face": 10,
+   "store": "Kinguin",
+   "usd": 9.21,
+   "approx": true,
+   "off": 8,
+   "url": "https://kinguin.sjv.io/c/8059330/3856237/50048?prodsku=3926&u=https%3A%2F%2Fwww.kinguin.net%2Fen%2Fcategory%2F3926%2Fnintendo-eshop-prepaid-card-usd-10-us-key%3Fnosalesbooster%3D1%26currency%3DUSD&intsrc=APIG_32658&subId1=site-bf-card-nintendo10-kinguin"
+  },
+  {
    "card": "Nintendo eShop",
    "face": 20,
    "store": "Gameseal",
-   "usd": 18.44,
+   "usd": 18.35,
    "approx": false,
    "off": 8,
    "url": "https://impact.gameseal.com/c/8059330/3035464/25825?prodsku=1003&u=https%3A%2F%2Fgameseal.com%2Fnintendo-eshop-card-20-usd-key-united-states%3Fcurrency%3DUSD&intsrc=APIG_24509&subId1=site-bf-card-nintendo20-gameseal"
@@ -354,7 +363,7 @@
    "card": "Nintendo eShop",
    "face": 50,
    "store": "Gameseal",
-   "usd": 46.13,
+   "usd": 46.1,
    "approx": true,
    "off": 8,
    "url": "https://impact.gameseal.com/c/8059330/3722709/25825?prodsku=1005&u=https%3A%2F%2Fgameseal.com%2Fnintendo-eshop-card-50-usd-key-united-states%3Fcurrency%3DUSD&intsrc=APIG_29769&subId1=site-bf-card-nintendo50-gameseal"
@@ -363,19 +372,10 @@
    "card": "Xbox",
    "face": 10,
    "store": "Kinguin",
-   "usd": 9.33,
+   "usd": 9.32,
    "approx": true,
    "off": 7,
    "url": "https://kinguin.sjv.io/c/8059330/3856237/50048?prodsku=11097&u=https%3A%2F%2Fwww.kinguin.net%2Fen%2Fcategory%2F11097%2Fxbox-live-us-10-usd-prepaid%3Fnosalesbooster%3D1%26currency%3DUSD&intsrc=APIG_32658&subId1=site-bf-card-xbox10-kinguin"
-  },
-  {
-   "card": "Xbox",
-   "face": 20,
-   "store": "Kinguin",
-   "usd": 18.65,
-   "approx": true,
-   "off": 7,
-   "url": "https://kinguin.sjv.io/c/8059330/3856237/50048?prodsku=4497&u=https%3A%2F%2Fwww.kinguin.net%2Fen%2Fcategory%2F4497%2Fxbox-live-usd-20-prepaid-card-us%3Fnosalesbooster%3D1%26currency%3DUSD&intsrc=APIG_32658&subId1=site-bf-card-xbox20-kinguin"
   }
  ]
 }
