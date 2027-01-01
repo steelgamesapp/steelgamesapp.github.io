@@ -963,6 +963,10 @@
 "skip": "free to play",
 "title": "FLATBED"
 },
+"5200180": {
+"skip": "free to play",
+"title": "Unglamorous"
+},
 "5222520": {
 "skip": "free to play",
 "title": "Burrito Aftermath"
@@ -1094,6 +1098,10 @@
 "5554130": {
 "skip": "free to play",
 "title": "TACTICTOE"
+},
+"5563480": {
+"skip": "free to play",
+"title": "Sanpo Overlay"
 },
 "5569420": {
 "skip": "adult only",
@@ -1239,6 +1247,10 @@
 "skip": "not a game",
 "title": "\u9519\u8bef\u9884\u8b66\uff1aA Short List of Maybes Demo"
 },
+"5705110": {
+"skip": "free to play",
+"title": "Akviyo"
+},
 "5706160": {
 "skip": "free to play",
 "title": "Nimbora Desktop Companions"
@@ -1327,6 +1339,10 @@
 "skip": "free to play",
 "title": "Aidacra"
 },
+"5818140": {
+"id": "344536",
+"title": "PLC Simulator"
+},
 "5819180": {
 "skip": "adult only",
 "title": "Android Fuck Machine Simulator"
@@ -1346,6 +1362,10 @@
 "582660": {
 "id": "231604",
 "title": "Black Desert"
+},
+"5828670": {
+"skip": "free to play",
+"title": "Espivan Arena"
 },
 "5829580": {
 "skip": "not a game",
@@ -1390,6 +1410,10 @@
 "5880660": {
 "skip": "not a game",
 "title": "OverlayBoard - Daily Flow"
+},
+"5895240": {
+"skip": "not a game",
+"title": "The Long Drive GrassLand Demo"
 },
 "5899360": {
 "skip": "adult only",
@@ -1450,6 +1474,14 @@
 "594650": {
 "id": "290324",
 "title": "Hunt: Showdown 1896"
+},
+"5978980": {
+"skip": "not a game",
+"title": "Free Company Demo"
+},
+"5999420": {
+"skip": "not a game",
+"title": "Technically Heroes Demo"
 },
 "620": {
 "id": "36",
