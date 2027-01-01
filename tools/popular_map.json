@@ -299,6 +299,10 @@
 "id": "97936",
 "title": "PAYDAY 2"
 },
+"2186680": {
+"id": "279070",
+"title": "Warhammer 40000 Rogue Trader"
+},
 "221100": {
 "id": "104077",
 "title": "DayZ"
@@ -398,6 +402,10 @@
 "252950": {
 "skip": "not on the price API",
 "title": "Rocket League\u00ae"
+},
+"2551780": {
+"id": "275068",
+"title": "Midnight Monitor: Anomaly Watch"
 },
 "2584990": {
 "skip": "free to play",
@@ -691,6 +699,10 @@
 "id": "331996",
 "title": "Dressmaker"
 },
+"4068830": {
+"skip": "free to play",
+"title": "Tiny Realms"
+},
 "4078430": {
 "id": "321328",
 "title": "STAR WARS: Galactic Racer"
@@ -823,6 +835,10 @@
 "skip": "adult only",
 "title": "Who's My Manito?"
 },
+"4561460": {
+"skip": "adult only",
+"title": "Housewife Simulator"
+},
 "4705100": {
 "skip": "free to play",
 "title": "\u65e0\u540d\u4f5c"
@@ -842,6 +858,10 @@
 "4775510": {
 "skip": "free to play",
 "title": "Phemx"
+},
+"4783880": {
+"skip": "free to play",
+"title": "Wild Magic"
 },
 "4820160": {
 "skip": "free to play",
@@ -951,9 +971,17 @@
 "skip": "free to play",
 "title": "Dubbed"
 },
+"5145090": {
+"skip": "adult only",
+"title": "Mafia Wife: Forbidden Affair"
+},
 "5175310": {
 "id": "336944",
 "title": "Worst Class Ever"
+},
+"5176190": {
+"skip": "free to play",
+"title": "Rasante"
 },
 "5177950": {
 "skip": "not a game",
@@ -990,6 +1018,10 @@
 "5278520": {
 "skip": "free to play",
 "title": "ARUFA - The Blade of Fate"
+},
+"5305850": {
+"skip": "free to play",
+"title": "ArcMages"
 },
 "5319540": {
 "skip": "adult only",
@@ -1046,6 +1078,10 @@
 "548430": {
 "id": "178632",
 "title": "Deep Rock Galactic"
+},
+"5488700": {
+"skip": "not a game",
+"title": "SketchBrawl Demo"
 },
 "5496000": {
 "skip": "not a game",
@@ -1115,9 +1151,17 @@
 "skip": "not a game",
 "title": "Timefront Demo"
 },
+"5588000": {
+"skip": "free to play",
+"title": "AFK Throne"
+},
 "5590960": {
 "id": "343863",
 "title": "Biathlon Manager 2027"
+},
+"5590970": {
+"skip": "free to play",
+"title": "Octo Reticula - Desert Mountains"
 },
 "5593770": {
 "skip": "adult only",
@@ -1150,6 +1194,10 @@
 "5617150": {
 "id": "343826",
 "title": "Shardfall"
+},
+"5617620": {
+"skip": "not a game",
+"title": "sportsbook Demo"
 },
 "5620250": {
 "skip": "not a game",
@@ -1271,6 +1319,10 @@
 "skip": "not a game",
 "title": "Tea Fungus Demo"
 },
+"5769210": {
+"skip": "not a game",
+"title": "Double Entry Demo"
+},
 "5773550": {
 "skip": "free to play",
 "title": "Mixo PIX: Wonderful World"
@@ -1355,6 +1407,10 @@
 "id": "189379",
 "title": "MONSTER HUNTER: WORLD"
 },
+"5820320": {
+"skip": "not a game",
+"title": "Popaholic Demo"
+},
 "5824390": {
 "skip": "free to play",
 "title": "Before Tuonela"
@@ -1375,9 +1431,17 @@
 "skip": "not a game",
 "title": "Mineral Zone Demo"
 },
+"5835230": {
+"skip": "free to play",
+"title": "Boop Squad"
+},
 "5838740": {
 "skip": "not a game",
 "title": "Scawy Game - Kenguin\u2019s Cwistmas"
+},
+"5838920": {
+"id": "344565",
+"title": "Ironwood Hold"
 },
 "5843300": {
 "skip": "free to play",
@@ -1474,6 +1538,10 @@
 "594650": {
 "id": "290324",
 "title": "Hunt: Showdown 1896"
+},
+"5973120": {
+"skip": "not a game",
+"title": "ColdBurn: Ghosts Of Dead Stars"
 },
 "5978980": {
 "skip": "not a game",
