@@ -8,7 +8,8 @@
 - [Discounted Console Gift Cards](https://steelgamesapp.com/gift-cards/): Compare under-face-value US PlayStation (PSN), Xbox, and Nintendo eShop gift cards to stack extra savings on digital console purchases.
 - [Curated Gaming Gear Shop](https://steelgamesapp.com/shop/): Curated mice, controllers, keyboards, headsets, monitors, and handheld accessories based on published specifications.
 - [Pro Player Settings & Setups](https://steelgamesapp.com/pros/): Verified pro FPS sensitivity, eDPI, and peripheral references.
-- [All Gaming Settings & Hardware Guides (94 Guides)](https://steelgamesapp.com/guides/): Zero-lag PC, Windows 11, PS5, Xbox Series X, ROG Ally X, and Steam Deck settings checklists.
+- [All Gaming Settings & Hardware Guides (104 Guides)](https://steelgamesapp.com/guides/): Zero-lag PC, Windows 11, PS5, Xbox Series X, ROG Ally X, and Steam Deck settings checklists.
+- [Curated PC Game Bundles](https://steelgamesapp.com/bundles/): Weekly Humble Bundle and Fanatical Steam key bundle breakdowns.
 
 ## Featured 2026 Performance & Hardware Checklists
 - [Best Mouse DPI & eDPI Settings for Competitive FPS](https://steelgamesapp.com/guides/best-mouse-dpi-edpi-settings-fps-shooters/)
