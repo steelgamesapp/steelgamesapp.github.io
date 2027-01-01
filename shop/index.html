@@ -32,6 +32,17 @@
 .sh-price{font:700 18px var(--display);color:var(--accent)}
 .sh-go{margin-top:auto;font-weight:700;color:var(--accent);font-size:14px}
 .sh-note{color:var(--muted);font-size:13px;margin-top:6px}
+.sh-spot{display:none;margin:0 0 18px;border-radius:16px;background:linear-gradient(135deg,#1F1650 0%,#35288A 65%,#261B5C 100%);border:2px solid #FF8A1A;padding:18px;box-shadow:0 10px 28px rgba(15,10,36,.45)}
+.sh-spot-inner{display:flex;gap:20px;align-items:center;flex-wrap:wrap}
+.sh-spot-img{flex:0 0 156px;width:156px;height:156px;background:#fff;border-radius:12px;display:flex;align-items:center;justify-content:center;padding:12px;box-sizing:border-box;overflow:hidden}
+.sh-spot-img img{max-width:100%;max-height:100%;object-fit:contain}
+.sh-spot-body{flex:1 1 240px;min-width:0;display:flex;flex-direction:column;gap:8px;align-items:flex-start}
+.sh-spot-badge{display:inline-block;background:#FF8A1A;color:#0F0A24;font:700 12px/1 var(--display);padding:6px 10px;border-radius:6px;letter-spacing:.3px;text-transform:uppercase}
+.sh-spot-name{margin:0;font:700 22px/1.25 var(--display);color:#fff}
+.sh-spot-why{margin:0;font-size:15px;line-height:1.45;color:#DAD4F7}
+.sh-spot-cta{display:inline-flex;align-items:center;gap:6px;margin-top:4px;padding:12px 20px;border-radius:10px;background:#FF8A1A;color:#0F0A24;font:700 15px/1 var(--display);text-decoration:none;transition:transform .15s,background .15s}
+.sh-spot-cta:hover{background:#FFA042;transform:translateY(-1px)}
+@media(max-width:600px){.sh-spot{padding:14px}.sh-spot-img{flex:0 0 100%;width:100%;height:170px}.sh-spot-name{font-size:19px}.sh-spot-cta{width:100%;justify-content:center}}
 </style>
 <link rel="stylesheet" href="/assets/mobile.css"><script src="/assets/ram-ticker.js" defer></script><script src="/assets/geo.js" defer></script>
 <script type="application/ld+json">
@@ -134,6 +145,7 @@
 <h2>Gear from our settings videos</h2>
 <p class="fine">Pick the video you watched and we show the gear that goes with it.</p>
 <div class="sh-chips" id="sh-topics" role="group" aria-label="Filter by video topic"></div>
+<div id="sh-spotlight" class="sh-spot" style="display:none" aria-live="polite"></div>
 <div class="sh-grid" id="sh-picks"></div>
 
 <section style="margin-top:26px;padding:16px 18px;background:#140D33;border:1px solid #2C2160;border-radius:14px">
@@ -227,15 +239,33 @@ document.addEventListener('click',function(e){
  }
  var p=e.target.closest('a[data-sg-event]');
  if(p&&window.goatcounter&&window.goatcounter.count){
-  window.goatcounter.count({path:p.dataset.sgEvent,title:p.textContent.trim(),event:true});
+  window.goatcounter.count({path:p.dataset.sgEvent,title:p.dataset.sgName||p.textContent.trim(),event:true});
  }
 });
 (function(){
- var box=document.getElementById('sh-picks'),tb=document.getElementById('sh-topics');
+ var box=document.getElementById('sh-picks'),tb=document.getElementById('sh-topics'),spot=document.getElementById('sh-spotlight');
  box.innerHTML=PICKS.map(function(p){p.kind=p.t;return card(p)}).join('');
  tb.innerHTML=TOPICS.map(function(t){return '<button class="sh-chip" aria-pressed="false" data-k="'+t[0]+'">'+t[1]+'</button>'}).join('');
+ function renderSpotlight(k){
+  if(!spot)return;
+  if(k==='all'){spot.style.display='none';spot.innerHTML='';return;}
+  var top=PICKS.find(function(p){return p.t===k;});
+  if(!top){spot.style.display='none';spot.innerHTML='';return;}
+  var label=top.short||top.name||'';
+  var attrs='href="'+esc(top.url||link(top.asin))+'" target="_blank" rel="sponsored nofollow noopener" data-sg-event="'+esc('shop/hero/'+k+'/'+top.asin)+'" data-asin="'+esc(top.asin)+'" data-sg-name="'+esc(label)+'"';
+  spot.innerHTML='<div class="sh-spot-inner">'+
+   '<a class="sh-spot-img" '+attrs+' aria-hidden="true" tabindex="-1"><img loading="eager" alt="'+esc(label)+'" src="'+esc(top.img||img(top.asin))+'"></a>'+
+   '<div class="sh-spot-body">'+
+    '<span class="sh-spot-badge">#1 Video Pick &middot; Matched to Short</span>'+
+    '<h3 class="sh-spot-name">'+esc(label)+'</h3>'+
+    (top.why?'<p class="sh-spot-why">'+esc(top.why)+'</p>':'')+
+    '<a class="sh-spot-cta" '+attrs+'>See price on Amazon &rarr;</a>'+
+   '</div></div>';
+  spot.style.display='block';
+ }
  function setTopic(k){
   tb.querySelectorAll('.sh-chip').forEach(function(c){c.setAttribute('aria-pressed',c.dataset.k===k)});
+  renderSpotlight(k);
   box.querySelectorAll('.sh-card').forEach(function(c){c.style.display=(k==='all'||c.dataset.kind===k)?'':'none'});
  }
  tb.addEventListener('click',function(e){var b=e.target.closest('.sh-chip');if(b)setTopic(b.dataset.k)});
