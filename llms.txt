@@ -6,7 +6,8 @@
 - [All Tracked Games (1,090+ PC Titles)](https://steelgamesapp.com/games.html): Full catalog with store price comparisons, Steam Deck status, specs, and historical lows.
 - [Curated Deal Lists](https://steelgamesapp.com/deals/): Games under $5, under $10, top-rated PC sales, Steam Deck verified deals, and free games.
 - [Discounted Console Gift Cards](https://steelgamesapp.com/gift-cards/): Compare under-face-value US PlayStation (PSN), Xbox, and Nintendo eShop gift cards to stack extra savings on digital console purchases.
-- [Curated Gaming Gear Shop](https://steelgamesapp.com/shop/): Curated mice, controllers, keyboards, headsets, monitors, and handheld accessories based on published specifications.
+- [Curated Gaming Gear Shop](https://steelgamesapp.com/shop/): Curated mice, controllers, keyboards, headsets, monitors, and handheld accessories based on published specifications, alongside dedicated Topic Hubs such as `/ps5/` and `/ally/`.
+- [PS5 & PS5 Pro Settings Gear Hub](https://steelgamesapp.com/ps5/): In-stock DualSense Edge controller, 1440p 120Hz+ IPS gaming monitors, wired Gigabit Ethernet switch, and PSN gift-card stacking links matched to PS5 settings.
 - [Pro Player Settings & Setups](https://steelgamesapp.com/pros/): Verified pro FPS sensitivity, eDPI, and peripheral references.
 - [All Gaming Settings & Hardware Guides (107 Guides)](https://steelgamesapp.com/guides/): Zero-lag PC, Windows 11, PS5, Xbox Series X, ROG Ally X, and Steam Deck settings checklists.
 - [Curated PC Game Bundles](https://steelgamesapp.com/bundles/): Weekly Humble Bundle and Fanatical Steam key bundle breakdowns.
