@@ -1454,18 +1454,6 @@
               "PC"
             ]
           ]
-        },
-        {
-          "asin": "B07HC782D5",
-          "name": "ARCTIC P12 PWM PST Case Fans (5 Pack)",
-          "blurb": "Five quiet 120mm fans that daisy-chain off one header to add airflow to any case.",
-          "chips": [
-            [
-              "pc",
-              "PC"
-            ]
-          ],
-          "top": true
         }
       ]
     }
