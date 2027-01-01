@@ -1,5 +1,11 @@
 # Daily delta log (newest first, under 10 lines per entry, no secrets: repo is public)
 
+## 2027-01-01
+- Did: daily SEO guide, Steam Deck Verified deals under $10 (Jan 1)
+- Changed: guides index, sitemap
+- Decided: none
+- Open: none
+
 ## 2026-12-31
 - Did: daily SEO guide, when winter sales end (Steam/GOG/Epic) (Dec 31)
 - Changed: guides index, sitemap
