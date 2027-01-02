@@ -274,9 +274,10 @@
     const a = e.target.closest('a[href]');
     if (!a || !window.goatcounter || !window.goatcounter.count) return;
     const h = a.getAttribute('href') || '';
+    const orig = a.dataset.sgOrig || h;
     if (a.dataset.sgEvent) { window.goatcounter.count({ path: a.dataset.sgEvent, title: a.textContent.trim().slice(0, 60), event: true }); return; }
-    if (h.includes('steelgames-20')) {
-      const m = h.match(/\/dp\/([A-Z0-9]{10})/i);
+    if (orig.includes('steelgames-20')) {
+      const m = orig.match(/\/dp\/([A-Z0-9]{10})/i);
       window.goatcounter.count({ path: 'aff/amazon/' + (m ? m[1] : 'link'), title: (a.textContent || 'Amazon').trim().slice(0, 60), event: true });
     } else if (/sjv\.io|redragonshop\.com|loaded\.com|gameseal\.com|awin1\.com/i.test(h)) {
       const host = (h.match(/^https?:\/\/([^/]+)/i) || ['', 'partner'])[1].replace(/^www\./, '');

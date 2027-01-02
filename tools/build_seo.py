@@ -402,7 +402,7 @@ def verdict(cur, reg, low):
     if low <= 0:
         return ("Good deal" if off >= 50 else "Consider waiting"), f"{off}% off right now. We don't have its full price history yet."
     if cur <= low * 1.05:
-        return "Buy now", "This is the lowest price it has been." if cur <= low else "Within 5% of its lowest price ever (%s)." % money(low)
+        return "Buy now", "This is the lowest price it has been." if cur <= low else f"Within 5% of its lowest price ever ({money(low)})."
     if off >= 40 and cur <= low * 1.35:
         return "Good deal", f"{off}% off. It has been {money(low)} before, so waiting could save {money(cur - low)}."
     return "Wait for a better price", f"It has been as low as {money(low)}. Track it and check back."

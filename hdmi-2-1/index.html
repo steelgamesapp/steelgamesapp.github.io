@@ -1,0 +1,400 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>HDMI 2.1 / 120Hz Console &amp; Monitor Checker (2027) | SteelGames</title>
+<meta name="description" content="Check whether your PS5, PS5 Pro, Xbox Series X, or PC, TV/monitor port, and HDMI cable can actually run 4K 120Hz, 1440p 120Hz, VRR, and HDR — plus exact settings paths.">
+<meta name="robots" content="index,follow">
+<link rel="canonical" href="https://steelgamesapp.com/hdmi-2-1/">
+<meta property="og:title" content="HDMI 2.1 / 120Hz Console &amp; Monitor Checker (2027) | SteelGames">
+<meta property="og:description" content="Instant client-side HDMI 2.1 bandwidth, chroma fallback, VRR, and 120Hz bottleneck checker for PS5, PS5 Pro, Xbox Series X, and PC.">
+<meta property="og:url" content="https://steelgamesapp.com/hdmi-2-1/">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="SteelGames">
+<meta property="og:image" content="https://steelgamesapp.com/assets/og-steelgames.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:image" content="https://steelgamesapp.com/assets/og-steelgames.png">
+<link rel="icon" href="/favicon.ico" sizes="any"><link rel="icon" type="image/svg+xml" href="/favicon.svg"><link rel="apple-touch-icon" href="/apple-touch-icon.png"><meta name="theme-color" content="#0F0A24">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Space+Grotesk:wght@500;600;700&display=swap">
+<link rel="stylesheet" href="/assets/pages.css">
+<meta name="google-adsense-account" content="ca-pub-3613204296597380">
+<script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-3613204296597380" crossorigin="anonymous"></script>
+<script data-goatcounter="https://steelgames.goatcounter.com/count" async src="//gc.zgo.at/count.js"></script>
+<script src="/assets/shop.js" defer></script>
+<script src="/assets/ram-ticker.js" defer></script>
+<script src="/assets/geo.js" defer></script>
+<style>
+.sg-hub{max-width:1000px;margin:0 auto;padding:24px 0 48px}
+.sg-hub-hero{background:linear-gradient(135deg,#1F1650 0%,#2E1F6E 58%,#FF7A1A 175%);border:1px solid var(--line-strong);border-radius:18px;padding:26px 24px;margin:12px 0 22px}
+.sg-hub-hero h1{margin:8px 0 10px;font-size:clamp(28px,4.5vw,42px)}
+.sg-box{background:var(--surface);border:1px solid var(--line-strong);border-radius:16px;padding:20px;margin:18px 0}
+.sg-box h2{font-size:clamp(20px,3vw,26px);margin:0 0 10px;color:#fff}
+.calc-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:14px;margin-top:12px}
+.field{display:flex;flex-direction:column;gap:6px}
+.field label{font:600 13px var(--display);color:#DAD4F7;letter-spacing:.3px}
+.field select{background:#0F0A24;border:1px solid var(--line-strong);border-radius:10px;padding:11px 12px;color:#fff;font:500 15px var(--body);min-height:44px}
+.field select:focus{outline:2px solid #FF8A1A;border-color:#FF8A1A}
+.calc-actions{display:flex;gap:12px;flex-wrap:wrap;align-items:center;margin-top:16px}
+.sg-btn-primary{display:inline-flex;align-items:center;gap:8px;padding:13px 20px;border-radius:12px;background:#FF8A1A;color:#140D33;font:700 15px var(--display);text-decoration:none;border:1px solid #FF8A1A;cursor:pointer}
+.sg-btn-primary:hover{background:#ffa042;color:#140D33}
+.sg-btn-secondary{display:inline-flex;align-items:center;gap:8px;padding:12px 18px;border-radius:12px;background:rgba(15,10,36,.78);border:1px solid var(--line-strong);color:#fff;font:600 14px var(--display);text-decoration:none;cursor:pointer}
+.sg-btn-secondary:hover{border-color:#FF8A1A;color:#fff}
+.verdict-banner{margin-top:18px;padding:16px 18px;border-radius:14px;background:#0F0A24;border:2px solid #FF8A1A}
+.verdict-banner.ok{border-color:#22C55E}
+.verdict-banner.warn{border-color:#FFB020}
+.verdict-banner.fail{border-color:#EF4444}
+.verdict-pill{display:inline-block;padding:4px 10px;border-radius:999px;font:700 11px var(--display);text-transform:uppercase;letter-spacing:.7px;margin-bottom:8px;background:#FF8A1A;color:#140D33}
+.verdict-banner.ok .verdict-pill{background:#22C55E;color:#052e16}
+.verdict-banner.warn .verdict-pill{background:#FFB020;color:#1A0E04}
+.verdict-banner.fail .verdict-pill{background:#EF4444;color:#fff}
+.verdict-banner h3{margin:0 0 6px;font-size:20px;color:#fff}
+.verdict-banner p{margin:0;color:#DAD4F7;line-height:1.5;font-size:15px}
+.res-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(175px,1fr));gap:12px;margin-top:14px}
+.res-card{background:var(--raised);border:1px solid var(--line-strong);border-radius:14px;padding:14px 16px}
+.res-card small{display:block;font:700 11px var(--display);text-transform:uppercase;letter-spacing:.7px;color:#FFB020;margin-bottom:4px}
+.res-card strong{display:block;font:700 22px var(--display);color:#fff}
+.res-card span{display:block;font-size:13px;color:var(--muted);margin-top:4px}
+.menu-list{list-style:none;padding:0;margin:14px 0 0;display:grid;gap:8px}
+.menu-list li{background:#0F0A24;border:1px solid var(--line);border-radius:10px;padding:10px 14px;color:#DAD4F7;font-size:14px;line-height:1.45}
+.menu-list li strong{color:#FFB020;font-family:var(--display)}
+.sg-ggrid{display:grid;grid-template-columns:repeat(auto-fill,minmax(220px,1fr));gap:14px;margin-top:14px}
+.sg-gcard{display:flex;flex-direction:column;background:var(--raised);border:1px solid var(--line-strong);border-radius:14px;overflow:hidden;color:#fff;text-decoration:none;transition:border-color .15s,transform .15s}
+.sg-gcard:hover{border-color:#FF8A1A;transform:translateY(-2px);color:#fff}
+.sg-gimg{background:#fff;height:150px;display:flex;align-items:center;justify-content:center;padding:12px}
+.sg-gimg img{max-width:100%;max-height:100%;object-fit:contain}
+.sg-gbody{padding:12px 14px 14px;display:flex;flex-direction:column;gap:5px;flex:1}
+.sg-gtag{font:700 11px/1 var(--display);text-transform:uppercase;letter-spacing:.7px;color:#FFB020}
+.sg-gbody h3{font-size:15px;line-height:1.3;margin:0}
+.sg-gbody p{font-size:13px;color:var(--muted);margin:0;flex:1}
+.sg-gcta{display:block;margin-top:8px;padding:9px 12px;border-radius:10px;background:#FF8A1A;color:#1A0E04;font:700 13px var(--display);text-align:center}
+.sg-links{display:flex;gap:10px;flex-wrap:wrap;margin-top:14px}
+.sg-links a{padding:9px 14px;border-radius:10px;background:var(--bg);border:1px solid var(--line-strong);color:#DAD4F7;text-decoration:none;font-weight:600;font-size:14px}
+.sg-links a:hover{border-color:#FF8A1A;color:#fff}
+</style>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "SoftwareApplication",
+      "name": "SteelGames HDMI 2.1 / 120Hz Console & Monitor Checker",
+      "applicationCategory": "UtilitiesApplication",
+      "operatingSystem": "Web",
+      "url": "https://steelgamesapp.com/hdmi-2-1/",
+      "description": "Free client-side HDMI 2.1 bandwidth, 120Hz, VRR, HDR, and chroma subsampling checker for PS5, PS5 Pro, Xbox Series X, and PC with exact settings menu paths.",
+      "offers": {"@type": "Offer", "price": "0", "priceCurrency": "USD"}
+    },
+    {
+      "@type": "FAQPage",
+      "mainEntity": [
+        {"@type": "Question", "name": "Why does PS5 drop to 4:2:2 chroma at 4K 120Hz HDR?", "acceptedAnswer": {"@type": "Answer", "text": "Standard PS5 caps HDMI 2.1 output at 32 Gbps (4 lanes at 8 Gbps FRL4), which is enough for 4K 120Hz HDR using 4:2:2 chroma subsampling but not uncompressed 4:4:4 RGB. PS5 Pro and Xbox Series X support 40 Gbps (FRL5) for full 10-bit 4:4:4 at 4K 120Hz."}},
+        {"@type": "Question", "name": "Can HDMI 2.0 (18Gbps) run 120Hz on PS5 or Xbox Series X?", "acceptedAnswer": {"@type": "Answer", "text": "Yes at 1080p 120Hz and on many 1440p 120Hz monitors, but native 4K 120Hz on PS5 and Xbox Series X requires an HDMI 2.1 port and an Ultra High Speed 48Gbps cable."}},
+        {"@type": "Question", "name": "How do I know if my HDMI cable is the bottleneck?", "acceptedAnswer": {"@type": "Answer", "text": "If your TV or monitor has an HDMI 2.1 port with Enhanced/Deep Color enabled but 120Hz stays greyed out or flickers, an older High Speed 18Gbps cable is capping link training. Swap to a certified Ultra High Speed 48Gbps HDMI 2.1 cable."}}
+      ]
+    }
+  ]
+}
+</script>
+<link rel="stylesheet" href="/assets/mobile.css">
+</head>
+<body><a class="skip" href="#main" onclick="var m=document.querySelector('main');if(m){m.setAttribute('tabindex','-1');m.focus();m.scrollIntoView();}return false;">Skip to content</a>
+<header class="site-header">
+  <div class="wrap">
+    <a class="brand" href="/" aria-label="SteelGames home"><svg width="30" height="30" viewBox="0 0 32 32" aria-hidden="true"><path d="M16 2 28 9v14l-12 7L4 23V9z" fill="#261B5C" stroke="#DAD4F7" stroke-width="2" stroke-linejoin="round"/><path d="M20 11h-6a2.5 2.5 0 0 0 0 5h4a2.5 2.5 0 0 1 0 5h-6" fill="none" stroke="#FF7A1A" stroke-width="2.4" stroke-linecap="round"/></svg><span>STEELGAMES</span></a>
+    <nav class="nav" aria-label="Site"><a href="/games.html">Games</a><a href="/keys.html">Keys</a><a href="/news.html">News</a><a href="/shop/" aria-current="page">Shop</a><a href="/gear.html">Gear</a><a href="/gifts/">Gifts</a><a href="/pros/">Pro setups</a><a href="/setups/">Setups</a><a href="/military.html">Veterans</a><a class="nav-cta" href="/app/#/account">Profile</a></nav>
+  </div>
+</header>
+<main id="main"><div class="wrap sg-hub">
+  <p class="crumbs"><a href="/">Home</a> / <a href="/ps5/">PS5 &amp; Console Hub</a> / HDMI 2.1 Checker</p>
+  <section class="sg-hub-hero">
+    <p class="eyebrow">Zero-Backend Display Tool &bull; Free Client-Side Checker</p>
+    <h1>HDMI 2.1 / 120Hz Console &amp; Monitor Checker</h1>
+    <p class="lede">Verify whether your PS5, PS5 Pro, Xbox Series X, or PC, display port, and HDMI cable can hit full 4K 120Hz RGB/4:4:4 with HDR and VRR — or pinpoint the exact bottleneck and menu path to fix it.</p>
+  </section>
+
+  <section class="sg-box" aria-labelledby="chk-heading">
+    <h2 id="chk-heading">1. Select Your Device, Target Mode, Port &amp; Cable</h2>
+    <div class="calc-grid">
+      <div class="field">
+        <label for="deviceSelect">Device</label>
+        <select id="deviceSelect">
+          <option value="ps5">PS5 (32 Gbps FRL4 cap)</option>
+          <option value="ps5pro">PS5 Pro (40 Gbps FRL5)</option>
+          <option value="xsx">Xbox Series X (40 Gbps FRL5)</option>
+          <option value="switch2">Nintendo Switch 2 (Docked HDMI 2.1 / 4K60 &amp; 1080p/1440p 120Hz)</option>
+          <option value="pc">PC (HDMI 2.1 / DisplayPort 1.4)</option>
+        </select>
+      </div>
+      <div class="field">
+        <label for="modeSelect">Target Mode</label>
+        <select id="modeSelect">
+          <option value="4k120">4K 120Hz (HDR + VRR)</option>
+          <option value="1440p120">1440p 120Hz (HDR + VRR)</option>
+          <option value="1080p120">1080p 120Hz (HDR + VRR)</option>
+          <option value="4k60">4K 60Hz (HDR)</option>
+        </select>
+      </div>
+      <div class="field">
+        <label for="portSelect">TV / Monitor Port</label>
+        <select id="portSelect">
+          <option value="hdmi21_48">HDMI 2.1 (48Gbps)</option>
+          <option value="hdmi21_40">HDMI 2.1 (40Gbps / FRL)</option>
+          <option value="hdmi20_18">HDMI 2.0 (18Gbps)</option>
+          <option value="dp14">DisplayPort 1.4</option>
+        </select>
+      </div>
+      <div class="field">
+        <label for="cableSelect">Cable Used</label>
+        <select id="cableSelect">
+          <option value="48g">Ultra High Speed 48Gbps</option>
+          <option value="18g">High Speed 18Gbps</option>
+          <option value="unsure">Not Sure / Included</option>
+        </select>
+      </div>
+    </div>
+    <div class="calc-actions">
+      <button type="button" class="sg-btn-primary" id="checkBtn">Check Bandwidth &amp; Settings</button>
+      <a class="sg-btn-secondary" href="/ps5/" data-sg-event="hdmi/nav/ps5-hub">PS5 120Hz Gear Hub &rarr;</a>
+      <a class="sg-btn-secondary" href="/guides/best-ps5-pro-tv-settings-hdr-120hz-vrr/" data-sg-event="hdmi/nav/ps5-guide">PS5 Pro TV Checklist &rarr;</a>
+    </div>
+
+    <div class="verdict-banner ok" id="verdictBox" aria-live="polite">
+      <span class="verdict-pill" id="verdictPill">PASS</span>
+      <h3 id="verdictTitle">Checking signal chain&hellip;</h3>
+      <p id="verdictDesc"></p>
+    </div>
+
+    <div class="res-grid" aria-live="polite">
+      <div class="res-card"><small>Required Bandwidth</small><strong id="outReq">32.1 Gbps</strong><span id="outReqNote">Target signal rate (CVT-R2 / FRL)</span></div>
+      <div class="res-card"><small>Effective Chain Cap</small><strong id="outCap">32 Gbps</strong><span id="outCapNote">Lowest limit across device, port &amp; cable</span></div>
+      <div class="res-card"><small>Color &amp; VRR Status</small><strong id="outColor">4:2:2 HDR + VRR</strong><span id="outBottle">No cable/port bottleneck</span></div>
+    </div>
+
+    <h3 style="margin:20px 0 4px;font-size:17px;color:#fff">Exact Settings Menu Path (<span id="outMenuDevice">PS5</span>)</h3>
+    <ul class="menu-list" id="menuList"></ul>
+  </section>
+
+  <section class="sg-box">
+    <h2>2. Certified Cables, 120Hz+ Monitors &amp; Capture Gear</h2>
+    <p class="fine">If your check flagged an 18Gbps cable or HDMI 2.0 monitor bottleneck, verify live prices and stock on Amazon or partner stores below. Recommendations are based on published hardware specs, not hands-on lab tests.</p>
+    <div class="sg-ggrid">
+      <a class="sg-gcard" href="https://www.amazon.com/s?k=hdmi+2.1+certified+cable+48gbps&tag=steelgames-20" target="_blank" rel="sponsored nofollow noopener" data-sg-event="hdmi/card/cable-search"><div class="sg-gimg"><img src="https://m.media-amazon.com/images/P/B0CPFWXMBL.01._SCLZZZZZZZ_.jpg" alt="Certified Ultra High Speed 48Gbps HDMI 2.1 Cables" loading="lazy" width="220" height="150"></div><div class="sg-gbody"><span class="sg-gtag">48Gbps Cable Fix</span><h3>Certified HDMI 2.1 Cables (48Gbps)</h3><p>Shop Ultra High Speed HDMI 2.1 cables on Amazon to unlock full 4K 120Hz, VRR, and HDR bandwidth.</p><span class="sg-gcta">Shop HDMI 2.1 Cables on Amazon &rarr;</span></div></a>
+      <a class="sg-gcard" href="https://www.amazon.com/dp/B0BVWMSP1V?tag=steelgames-20" target="_blank" rel="sponsored nofollow noopener" data-sg-event="hdmi/card/lg-27gr75q"><div class="sg-gimg"><img src="https://m.media-amazon.com/images/I/61oA23YaGlL._AC_SL400_.jpg" alt="LG 27GR75Q 27-inch 1440p 165Hz Monitor" loading="lazy" width="220" height="150"></div><div class="sg-gbody"><span class="sg-gtag">1440p 120Hz+ IPS</span><h3>LG 27GR75Q 27&quot; 1440p 165Hz Monitor</h3><p>27-inch QHD 1ms IPS display suited for native PS5, Xbox, and PC 1440p 120Hz+ play.</p><span class="sg-gcta">See price on Amazon &rarr;</span></div></a>
+      <a class="sg-gcard" href="https://www.amazon.com/dp/B0CWCWL81G?tag=steelgames-20" target="_blank" rel="sponsored nofollow noopener" data-sg-event="hdmi/card/sansui-27-1440p"><div class="sg-gimg"><img src="https://m.media-amazon.com/images/I/71CfZv5EvpL._AC_SL400_.jpg" alt="SANSUI 27-inch 1440p 180Hz IPS Monitor" loading="lazy" width="220" height="150"></div><div class="sg-gbody"><span class="sg-gtag">Value 1440p 180Hz</span><h3>SANSUI 27&quot; 1440p 180Hz IPS Monitor</h3><p>High-refresh QHD IPS monitor for smooth console desk setups and PC DisplayPort gaming.</p><span class="sg-gcta">See price on Amazon &rarr;</span></div></a>
+      <a class="sg-gcard" href="https://www.amazon.com/dp/B0CPFWXMBL?tag=steelgames-20" target="_blank" rel="sponsored nofollow noopener" data-sg-event="hdmi/card/elgato-4kx"><div class="sg-gimg"><img src="https://m.media-amazon.com/images/P/B0CPFWXMBL.01._SCLZZZZZZZ_.jpg" alt="Elgato 4K X Capture Card HDMI 2.1" loading="lazy" width="220" height="150"></div><div class="sg-gbody"><span class="sg-gtag">HDMI 2.1 Capture</span><h3>Elgato 4K X Capture Card</h3><p>Full HDMI 2.1 passthrough up to 4K144 with VRR support so capturing never bottlenecks your display.</p><span class="sg-gcta">See price on Amazon &rarr;</span></div></a>
+    </div>
+    <div class="sg-links">
+      <a href="/shop/?topic=gpu" data-sg-event="hdmi/links/shop-gpu">All Display &amp; GPU Gear in Shop &rarr;</a>
+      <a href="/ps5/" data-sg-event="hdmi/links/ps5">PS5 &amp; PS5 Pro Gear Hub &rarr;</a>
+      <a href="https://uperfect.sjv.io/1GBBGg" target="_blank" rel="sponsored nofollow noopener" data-sg-event="hdmi/links/uperfect">UPERFECT 120Hz+ Portable Monitors &#8599;</a>
+      <a href="/gift-cards/" data-sg-event="hdmi/links/giftcards">Discounted PSN &amp; Xbox Gift Cards &rarr;</a>
+    </div>
+  </section>
+
+  <section class="sg-box">
+    <h2>Frequently Asked Questions</h2>
+    <details style="background:rgba(31,22,80,.55);border:1px solid rgba(218,212,247,.16);border-radius:12px;padding:12px 14px;margin:8px 0"><summary style="cursor:pointer;font-weight:600;color:#fff">Why does PS5 drop to 4:2:2 chroma at 4K 120Hz HDR?</summary><p style="margin:8px 0 0;color:#DAD4F7;line-height:1.55">Standard PS5 caps HDMI 2.1 output at 32 Gbps (FRL4), which fits 4K 120Hz HDR using 4:2:2 chroma subsampling rather than full 4:4:4 RGB. PS5 Pro and Xbox Series X support 40 Gbps (FRL5) for full 10-bit 4:4:4 at 4K 120Hz.</p></details>
+    <details style="background:rgba(31,22,80,.55);border:1px solid rgba(218,212,247,.16);border-radius:12px;padding:12px 14px;margin:8px 0"><summary style="cursor:pointer;font-weight:600;color:#fff">Can HDMI 2.0 (18Gbps) run 120Hz on PS5 or Xbox Series X?</summary><p style="margin:8px 0 0;color:#DAD4F7;line-height:1.55">Yes at 1080p 120Hz and on many 1440p 120Hz monitors, but native 4K 120Hz on PS5 and Xbox Series X requires an HDMI 2.1 port and an Ultra High Speed 48Gbps cable.</p></details>
+    <details style="background:rgba(31,22,80,.55);border:1px solid rgba(218,212,247,.16);border-radius:12px;padding:12px 14px;margin:8px 0"><summary style="cursor:pointer;font-weight:600;color:#fff">How do I know if my HDMI cable is the bottleneck?</summary><p style="margin:8px 0 0;color:#DAD4F7;line-height:1.55">If your TV or monitor port supports HDMI 2.1 with Enhanced/Deep Color enabled but 120Hz stays greyed out or flickers, an older High Speed 18Gbps cable is capping link training. Swap to a certified Ultra High Speed 48Gbps HDMI 2.1 cable.</p></details>
+  </section>
+</div></main>
+<footer class="site-footer">
+  <div class="wrap">
+    <span class="vet-badge"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="#8FB4E3" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 2l2.6 5.6 6 .7-4.5 4.1 1.2 6L12 15.4l-5.3 3 1.2-6L3.4 8.3l6-.7z"/></svg>Veteran-owned and operated</span>
+    <div class="footer-links">
+      <a href="/games.html">Games</a><a href="/game/">All game prices</a><a href="/keys.html">Key resellers</a><a href="/deals/">Deal lists</a><a href="/shop/">Shop gear</a><a href="/gift-cards/">Gift cards</a><a href="/pros/">Pro setups</a><a href="/military.html">Veteran discounts</a>
+      <a href="/about.html">About</a><a href="/contact.html">Contact</a><a href="/privacy.html">Privacy policy</a><a href="/terms.html">Terms of use</a>
+      <a href="mailto:steelgames.app@outlook.com">Contact us</a><span>&copy; 2027 Lonestar PPS, LLC</span>
+    </div>
+    <p>As an Amazon Associate, SteelGames earns from qualifying purchases. We earn a commission from links on this site, including Amazon and Impact.com partners, at no extra cost to you. Prices can change at any time.</p>
+    <p>SteelGames is a product of Lonestar PPS, LLC, a veteran-owned company. Not affiliated with Valve, Epic Games, Microsoft, Sony or Nintendo.</p>
+  </div>
+</footer>
+<script>
+(() => {
+  const $ = id => document.getElementById(id);
+  const DEVICES = {
+    ps5: { name: 'PS5', cap: 32, dpNative: false },
+    ps5pro: { name: 'PS5 Pro', cap: 40, dpNative: false },
+    xsx: { name: 'Xbox Series X', cap: 40, dpNative: false },
+    switch2: { name: 'Nintendo Switch 2 (Docked)', cap: 32, dpNative: false },
+    pc: { name: 'PC (HDMI / DP)', cap: 48, dpNative: true }
+  };
+  const MODES = {
+    '4k120': { label: '4K 120Hz (HDR + VRR)', rgbReq: 40.1, subReq: 32.0, hdmi20Ok: false },
+    '1440p120': { label: '1440p 120Hz (HDR + VRR)', rgbReq: 17.8, subReq: 14.4, hdmi20Ok: true },
+    '1080p120': { label: '1080p 120Hz (HDR + VRR)', rgbReq: 10.2, subReq: 8.5, hdmi20Ok: true },
+    '4k60': { label: '4K 60Hz (HDR)', rgbReq: 17.8, subReq: 14.4, hdmi20Ok: true }
+  };
+  const PORTS = {
+    hdmi21_48: { label: 'HDMI 2.1 (48Gbps)', cap: 48, isDp: false, is21: true },
+    hdmi21_40: { label: 'HDMI 2.1 (40Gbps FRL)', cap: 40, isDp: false, is21: true },
+    hdmi20_18: { label: 'HDMI 2.0 (18Gbps)', cap: 18, isDp: false, is21: false },
+    dp14: { label: 'DisplayPort 1.4 (32.4Gbps / DSC)', cap: 32.4, isDp: true, is21: false }
+  };
+  const CABLES = {
+    '48g': { label: 'Ultra High Speed 48Gbps', cap: 48 },
+    '18g': { label: 'High Speed 18Gbps', cap: 18 },
+    unsure: { label: 'Not Sure / Included', cap: 18 }
+  };
+
+  function getMenus(devId) {
+    if (devId === 'ps5' || devId === 'ps5pro') {
+      if (devId === 'switch2') {
+      return [
+        ['Switch 2 Dock Output', 'System Settings > Display > TV Resolution: Automatic (or 1440p / 1080p for 120Hz Output)'],
+        ['120Hz & HDR Support', 'System Settings > Display > 120Hz Output: On (in supported modes) | HDR Output: On for Compatible Software'],
+        ['ALLM & RGB Range', 'System Settings > Display > Match TV Power State / ALLM: On | RGB Range: Automatic (use Full only on monitors)'],
+        ['Cable & Dock Port', 'Use the official Switch 2 Ultra High Speed HDMI cable directly into the TV/monitor HDMI 2.1 input (avoid unpowered splitters)']
+      ];
+    }
+    return [
+        ['Console Video Output', 'Settings > Screen and Video > Video Output > 120Hz Output: Automatic | VRR: Automatic | HDR: On When Supported'],
+        ['Transfer Rate (if flickering)', 'Settings > Screen and Video > Video Output > 4K Video Transfer Rate: Automatic (drop to -1 or -2 only if cable/TV drops signal)'],
+        ['1440p Monitors', 'Settings > Screen and Video > Video Output > Test 1440p Output (run test first so 1440p 120Hz unlocks)'],
+        ['TV Port Setting', 'Enable HDMI Signal Format: Enhanced / HDMI Ultra HD Deep Color / Input Signal Plus on the TV port + Game Mode ON']
+      ];
+    }
+    if (devId === 'xsx') {
+      if (devId === 'switch2') {
+      return [
+        ['Switch 2 Dock Output', 'System Settings > Display > TV Resolution: Automatic (or 1440p / 1080p for 120Hz Output)'],
+        ['120Hz & HDR Support', 'System Settings > Display > 120Hz Output: On (in supported modes) | HDR Output: On for Compatible Software'],
+        ['ALLM & RGB Range', 'System Settings > Display > Match TV Power State / ALLM: On | RGB Range: Automatic (use Full only on monitors)'],
+        ['Cable & Dock Port', 'Use the official Switch 2 Ultra High Speed HDMI cable directly into the TV/monitor HDMI 2.1 input (avoid unpowered splitters)']
+      ];
+    }
+    return [
+        ['Console Resolution & Refresh', 'Settings > General > TV & display options > Resolution: 4K UHD (or 1440p) | Refresh rate: 120 Hz'],
+        ['VRR & HDR Modes', 'Settings > General > TV & display options > Video modes > Allow variable refresh rate: Always On | Allow HDR10 / Auto HDR: On'],
+        ['Fidelity Check', 'Settings > General > TV & display options > 4K TV details (confirm green checkmarks for 4K 120Hz & VRR)'],
+        ['TV Port Setting', 'Enable Enhanced HDMI / Input Signal Plus + Game Mode (ALLM) on your TV HDMI 2.1 input']
+      ];
+    }
+    if (devId === 'switch2') {
+      return [
+        ['Switch 2 Dock Output', 'System Settings > Display > TV Resolution: Automatic (or 1440p / 1080p for 120Hz Output)'],
+        ['120Hz & HDR Support', 'System Settings > Display > 120Hz Output: On (in supported modes) | HDR Output: On for Compatible Software'],
+        ['ALLM & RGB Range', 'System Settings > Display > Match TV Power State / ALLM: On | RGB Range: Automatic (use Full only on monitors)'],
+        ['Cable & Dock Port', 'Use the official Switch 2 Ultra High Speed HDMI cable directly into the TV/monitor HDMI 2.1 input (avoid unpowered splitters)']
+      ];
+    }
+    return [
+      ['Windows Refresh Rate', 'Windows Settings > System > Display > Advanced display > Choose a refresh rate: 120 Hz (or monitor max)'],
+      ['NVIDIA / AMD Color Format', 'NVIDIA Control Panel > Change resolution > Output color format: RGB, Output color depth: 10 bpc, Full dynamic range (or AMD Adrenalin > Display > Pixel Format: RGB 4:4:4)'],
+      ['Windows VRR & HDR', 'Windows Settings > System > Display > Graphics > Default graphics settings > Variable refresh rate: On | Use HDR: On'],
+      ['Monitor OSD', 'Enable DisplayPort 1.4 / HDMI 2.1 + Adaptive-Sync / FreeSync / G-SYNC Compatible inside the monitor menu']
+    ];
+  }
+
+  function render(track) {
+    const devId = $('deviceSelect').value;
+    const modeId = $('modeSelect').value;
+    const portId = $('portSelect').value;
+    const cableId = $('cableSelect').value;
+
+    const dev = DEVICES[devId];
+    const mode = MODES[modeId];
+    const port = PORTS[portId];
+    const cable = CABLES[cableId];
+
+    let chainCap = Math.min(dev.cap, port.cap, port.isDp ? 32.4 : cable.cap);
+    let statusClass = 'ok', pill = 'FULL PASS', title = '', desc = '', colorTxt = 'Full RGB / 4:4:4 + HDR + VRR', bottleTxt = 'No bottleneck detected';
+
+    if (port.isDp && !dev.dpNative) {
+      statusClass = 'fail';
+      pill = 'ADAPTER / PORT MISMATCH';
+      title = `${dev.name} does not have a native DisplayPort output`;
+      desc = 'Consoles output HDMI only. Plug into an HDMI 2.1 port on your monitor instead; active HDMI-to-DP adapters usually break VRR and 4K 120Hz.';
+      colorTxt = 'Blocked without active adapter';
+      bottleTxt = 'Console HDMI-only vs DisplayPort input';
+    } else if (modeId === '4k120' && !port.is21 && !port.isDp) {
+      statusClass = 'fail';
+      pill = 'PORT BOTTLENECK (HDMI 2.0)';
+      title = 'HDMI 2.0 (18Gbps) blocks native console 4K 120Hz';
+      desc = 'Your display port tops out at 18Gbps (14.4Gbps data). Drop to 1440p 120Hz or 1080p 120Hz, or switch to an HDMI 2.1 port (often labeled HDMI 3 or 4 on TVs).';
+      colorTxt = '4K 60Hz max (or 1440p/1080p 120Hz)';
+      bottleTxt = 'Bottleneck: TV/Monitor HDMI 2.0 port';
+    } else if (modeId === '4k120' && !port.isDp && cableId !== '48g') {
+      statusClass = cableId === 'unsure' ? 'warn' : 'fail';
+      pill = cableId === 'unsure' ? 'CHECK CABLE' : 'CABLE BOTTLENECK (18Gbps)';
+      title = cableId === 'unsure'
+        ? '4K 120Hz requires a 48Gbps Ultra High Speed cable'
+        : 'High Speed 18Gbps cable blocks 4K 120Hz RGB/HDR';
+      desc = cableId === 'unsure'
+        ? 'The OEM cable included with PS5, PS5 Pro, and Xbox Series X supports 48Gbps HDMI 2.1. If you are using an older wall/third-party cable, swap to a certified Ultra High Speed 48Gbps cable.'
+        : 'Even with an HDMI 2.1 port, an 18Gbps High Speed cable caps link bandwidth and forces 4K 60Hz or unstable black screens. Upgrade to an Ultra High Speed 48Gbps cable.';
+      colorTxt = cableId === 'unsure' ? '48Gbps needed (OEM box cable OK)' : 'Capped at 18Gbps by cable';
+      bottleTxt = 'Bottleneck: HDMI cable bandwidth';
+    } else if (modeId === '4k120' && devId === 'ps5' && port.is21) {
+      statusClass = 'warn';
+      pill = 'PASS WITH 4:2:2 CHROMA';
+      title = 'PS5 hits 4K 120Hz + HDR + VRR (4:2:2 Chroma Fallback)';
+      desc = 'Standard PS5 caps HDMI 2.1 at 32Gbps (FRL4). It runs 4K 120Hz HDR + VRR smoothly by using 4:2:2 chroma subsampling instead of full 4:4:4 RGB — normal PS5 behavior.';
+      colorTxt = '4:2:2 10-bit HDR + VRR';
+      bottleTxt = 'PS5 hardware 32Gbps FRL4 limit';
+    } else if (modeId === '4k120' && port.isDp && dev.dpNative) {
+      statusClass = 'ok';
+      pill = 'PASS (DSC 1.2)';
+      title = 'PC hits 4K 120Hz HDR + VRR over DisplayPort 1.4';
+      desc = 'DisplayPort 1.4 (32.4Gbps) uses visually lossless DSC 1.2 compression on modern GPUs and monitors to deliver full 4K 120Hz 10-bit RGB with Adaptive-Sync VRR.';
+      colorTxt = 'RGB 4:4:4 10-bit (DSC) + VRR';
+      bottleTxt = 'Requires GPU & monitor DSC enabled';
+    } else if (modeId === '4k120') {
+      title = `${dev.name} hits full 4K 120Hz RGB/4:4:4 + HDR + VRR`;
+      desc = `Your ${dev.cap}Gbps device, ${port.label}, and 48Gbps cable clear the ~32–40Gbps requirement for 4K 120Hz without chroma fallback.`;
+      colorTxt = 'RGB / 4:4:4 10-bit + HDR + VRR';
+    } else if (modeId === '1440p120' && !port.is21 && !port.isDp) {
+      statusClass = 'warn';
+      pill = 'PASS (NO HDMI FORUM VRR)';
+      title = `${dev.name} runs 1440p 120Hz on HDMI 2.0 (VRR depends on panel)`;
+      desc = '1440p 120Hz fits inside 18Gbps in 8-bit SDR/4:2:2. Note: PS5 VRR requires HDMI 2.1, whereas Xbox Series X and PC support FreeSync over HDMI 2.0.';
+      colorTxt = devId === 'ps5' || devId === 'ps5pro' ? '8-bit/4:2:2, no PS5 VRR' : '1440p 120Hz + FreeSync';
+      bottleTxt = 'HDMI 2.0 limits PS5 HDMI Forum VRR';
+    } else if (modeId === '4k120' && devId === 'switch2' && port.is21) {
+      statusClass = 'warn';
+      pill = 'CHECK DOCKED OUTPUT';
+      title = 'Switch 2 targets 4K 60Hz or 1080p/1440p 120Hz docked';
+      desc = 'Your HDMI 2.1 port and 48Gbps cable easily handle Nintendo Switch 2 docked output (up to 4K 60Hz or 120Hz at 1080p/1440p in supported titles).';
+      colorTxt = '4K 60Hz HDR or 1080p/1440p 120Hz';
+      bottleTxt = 'Docked output depends on game 120Hz support';
+    } else {
+      title = `${dev.name} easily clears ${mode.label}`;
+      desc = `Your signal chain (${chainCap} Gbps effective limit) has plenty of headroom for ${mode.label} with full RGB / 4:4:4 color.`;
+    }
+
+    const box = $('verdictBox');
+    box.className = `verdict-banner ${statusClass}`;
+    $('verdictPill').textContent = pill;
+    $('verdictTitle').textContent = title;
+    $('verdictDesc').textContent = desc;
+
+    $('outReq').textContent = modeId === '4k120' ? '32–40.1 Gbps' : `${mode.rgbReq} Gbps`;
+    $('outReqNote').textContent = modeId === '4k120' ? '40.1 Gbps RGB 10-bit / ~32 Gbps 4:2:2' : mode.label;
+    $('outCap').textContent = `${chainCap} Gbps`;
+    $('outCapNote').textContent = `${dev.name} (${dev.cap}G) / ${port.label} / ${cable.label}`;
+    $('outColor').textContent = colorTxt;
+    $('outBottle').textContent = bottleTxt;
+    $('outMenuDevice').textContent = dev.name;
+
+    $('menuList').innerHTML = getMenus(devId).map(([k, v]) => `<li><strong>${k}:</strong> ${v}</li>`).join('');
+
+    if (track && window.goatcounter && typeof window.goatcounter.count === 'function') {
+      window.goatcounter.count({ path: `hdmi-2-1/check/${devId}/${modeId}/${portId}`, title: 'HDMI 2.1 Check', event: true });
+    }
+  }
+
+  ['deviceSelect', 'modeSelect', 'portSelect', 'cableSelect'].forEach(id => {
+    $(id).addEventListener('change', () => render(false));
+  });
+  $('checkBtn').addEventListener('click', () => render(true));
+  render(false);
+})();
+</script>
+</body>
+</html>

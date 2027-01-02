@@ -10,15 +10,17 @@
 - [PS5 & PS5 Pro Settings Gear Hub](https://steelgamesapp.com/ps5/): In-stock DualSense Edge controller, 1440p 120Hz+ IPS gaming monitors, wired Gigabit Ethernet switch, and PSN gift-card stacking links matched to PS5 settings.
 - [Pro Player Settings & Setups](https://steelgamesapp.com/pros/): Verified pro FPS sensitivity, eDPI, and peripheral references.
 - [eDPI Calculator & Cross-Game Sensitivity Converter](https://steelgamesapp.com/edpi/): Free client-side eDPI, cm/360, and yaw-based sensitivity converter for CS2, VALORANT, Apex Legends, Overwatch 2, Call of Duty, Fortnite, and Rainbow Six Siege.
-- [All Gaming Settings & Hardware Guides (108 Guides)](https://steelgamesapp.com/guides/): Zero-lag PC, Windows 11, PS5, Xbox Series X, ROG Ally X, and Steam Deck settings checklists.
+- [HDMI 2.1 / 120Hz Console & Monitor Checker](https://steelgamesapp.com/hdmi-2-1/): Free client-side HDMI 2.1 bandwidth, 4:2:2 vs RGB 4:4:4 chroma, VRR, and bottleneck checker for PS5, PS5 Pro, Xbox Series X, Nintendo Switch 2, and PC.
+- [All Gaming Settings & Hardware Guides (109 Guides)](https://steelgamesapp.com/guides/): Zero-lag PC, Windows 11, PS5, Xbox Series X, ROG Ally X, and Steam Deck settings checklists.
 - [Curated PC Game Bundles](https://steelgamesapp.com/bundles/): Weekly Humble Bundle and Fanatical Steam key bundle breakdowns.
 
-## Featured 2026 Performance & Hardware Checklists
+## Featured 2027 Performance & Hardware Checklists
 - [Best Mouse DPI & eDPI Settings for Competitive FPS](https://steelgamesapp.com/guides/best-mouse-dpi-edpi-settings-fps-shooters/)
 - [How to Fix Controller Input Lag on PC, PS5 & Xbox](https://steelgamesapp.com/guides/how-to-fix-controller-input-lag-pc-ps5-xbox/)
 - [Best Windows 11 Settings for Maximum Gaming FPS & Low Latency](https://steelgamesapp.com/guides/best-windows-11-settings-for-gaming-fps/)
 - [Best PS5 Pro & PS5 TV Settings for 120Hz, VRR, and HDR](https://steelgamesapp.com/guides/best-ps5-pro-tv-settings-hdr-120hz-vrr/)
 - [Best Xbox Series X|S TV & Monitor Settings for 120Hz and Low Lag](https://steelgamesapp.com/guides/best-xbox-series-x-tv-settings-120hz-vrr/)
+- [Xbox Series X 4K 120Hz HDMI 2.1 Settings Checklist](https://steelgamesapp.com/guides/xbox-series-x-4k-120hz-hdmi-2-1-settings/)
 - [Best ROG Ally X Settings for Higher FPS & Longer Battery Life](https://steelgamesapp.com/guides/best-rog-ally-x-settings-fps-battery-life/)
 - [ROG Xbox Ally X Battery: 4 Quick Settings Fixes for Longer Play](https://steelgamesapp.com/guides/rog-xbox-ally-x-battery-4-quick-settings-fixes/)
 - [Best Steam Deck OLED Settings for Smooth Frame Pacing & Battery](https://steelgamesapp.com/guides/best-steam-deck-oled-settings-60fps-battery/)
