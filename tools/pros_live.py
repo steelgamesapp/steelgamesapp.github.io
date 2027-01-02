@@ -189,10 +189,11 @@ def update_bestsellers():
     old = load(BEST, {"items": []})
     lists = [("https://www.amazon.com/Best-Sellers-Video-Games-PC-Accessories/zgbs/videogames/229575", "PC gaming"),
              ("https://www.amazon.com/gp/bestsellers/videogames/14210751/", "PC gaming")]
+    OOS_ASINS = {"B0C7GW9F88", "B07HC782D5"}
     items, seen = [], set()
     for url, src in lists:
         for it in parse_bestsellers(get(url)):
-            if it["asin"] in seen or SKIP.search(it["name"]):
+            if it["asin"] in seen or it["asin"] in OOS_ASINS or SKIP.search(it["name"]):
                 continue
             seen.add(it["asin"])
             it["kind"] = kind_of(it["name"])

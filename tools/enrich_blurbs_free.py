@@ -22,8 +22,8 @@ API_URL = "http://127.0.0.1:31415/v1/chat/completions"
 
 
 def load_key():
-    with open(KEY_PATH, "r", encoding="utf-8") as f:
-        return f.readline().strip()
+    with open(KEY_PATH, "r", encoding="utf-8-sig") as f:
+        return f.readline().lstrip("\ufeff").strip()
 
 
 FAST_MODELS = ["gpt-oss-120b", "nemotron-3.5-lightning", "qwen3.8-27b", "nemotron-3-ultra-550b", "gemma-4-31b-it", "auto"]

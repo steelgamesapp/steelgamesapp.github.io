@@ -38,8 +38,8 @@ TOPICS = [
 
 
 def load_key():
-    with open(KEY_PATH, "r", encoding="utf-8") as f:
-        return f.readline().strip()
+    with open(KEY_PATH, "r", encoding="utf-8-sig") as f:
+        return f.readline().lstrip("\ufeff").strip()
 
 
 FAST_MODELS = ["llama-4-scout", "llama-3.3-70b-fp8-fast", "gemma-4-31b-it", "gpt-oss-120b"]

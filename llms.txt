@@ -9,7 +9,8 @@
 - [Curated Gaming Gear Shop](https://steelgamesapp.com/shop/): Curated mice, controllers, keyboards, headsets, monitors, and handheld accessories based on published specifications, alongside dedicated Topic Hubs such as `/ps5/` and `/ally/`.
 - [PS5 & PS5 Pro Settings Gear Hub](https://steelgamesapp.com/ps5/): In-stock DualSense Edge controller, 1440p 120Hz+ IPS gaming monitors, wired Gigabit Ethernet switch, and PSN gift-card stacking links matched to PS5 settings.
 - [Pro Player Settings & Setups](https://steelgamesapp.com/pros/): Verified pro FPS sensitivity, eDPI, and peripheral references.
-- [All Gaming Settings & Hardware Guides (107 Guides)](https://steelgamesapp.com/guides/): Zero-lag PC, Windows 11, PS5, Xbox Series X, ROG Ally X, and Steam Deck settings checklists.
+- [eDPI Calculator & Cross-Game Sensitivity Converter](https://steelgamesapp.com/edpi/): Free client-side eDPI, cm/360, and yaw-based sensitivity converter for CS2, VALORANT, Apex Legends, Overwatch 2, Call of Duty, Fortnite, and Rainbow Six Siege.
+- [All Gaming Settings & Hardware Guides (108 Guides)](https://steelgamesapp.com/guides/): Zero-lag PC, Windows 11, PS5, Xbox Series X, ROG Ally X, and Steam Deck settings checklists.
 - [Curated PC Game Bundles](https://steelgamesapp.com/bundles/): Weekly Humble Bundle and Fanatical Steam key bundle breakdowns.
 
 ## Featured 2026 Performance & Hardware Checklists
@@ -19,6 +20,7 @@
 - [Best PS5 Pro & PS5 TV Settings for 120Hz, VRR, and HDR](https://steelgamesapp.com/guides/best-ps5-pro-tv-settings-hdr-120hz-vrr/)
 - [Best Xbox Series X|S TV & Monitor Settings for 120Hz and Low Lag](https://steelgamesapp.com/guides/best-xbox-series-x-tv-settings-120hz-vrr/)
 - [Best ROG Ally X Settings for Higher FPS & Longer Battery Life](https://steelgamesapp.com/guides/best-rog-ally-x-settings-fps-battery-life/)
+- [ROG Xbox Ally X Battery: 4 Quick Settings Fixes for Longer Play](https://steelgamesapp.com/guides/rog-xbox-ally-x-battery-4-quick-settings-fixes/)
 - [Best Steam Deck OLED Settings for Smooth Frame Pacing & Battery](https://steelgamesapp.com/guides/best-steam-deck-oled-settings-60fps-battery/)
 - [Best NVIDIA Control Panel & App Settings for Gaming FPS & Reflex](https://steelgamesapp.com/guides/best-nvidia-control-panel-settings-gaming-2026/)
 - [Best AMD Adrenalin Settings for Gaming FPS, Anti-Lag & FSR](https://steelgamesapp.com/guides/best-amd-adrenalin-settings-fps-anti-lag/)
