@@ -1,5 +1,5 @@
 {
-"updated": "2027-01-02T06:04:42Z",
+"updated": "2027-01-02T13:38:30Z",
 "source": "Amazon Best Sellers: PC Games & Accessories",
 "items": [
 {
@@ -175,21 +175,21 @@
 },
 {
 "rank": 25,
-"asin": "B0BXBC26X8",
-"name": "Razer Basilisk V3 X HyperSpeed Customizable Wireless Gaming Mouse, Black | Mechanical Switches Gen-2, 5G Advanced 18K Optical",
-"short": "Razer Basilisk V3 X HyperSpeed Customizable Wireless Gaming",
-"img": "https://images-na.ssl-images-amazon.com/images/I/71jvxQ6NoqL._AC_SL400_.jpg",
-"url": "https://www.amazon.com/dp/B0BXBC26X8?tag=steelgames-20",
-"kind": "mouse"
-},
-{
-"rank": 26,
 "asin": "B0CJ2PWSWP",
 "name": "AMZDM Controller Grip for Meta Quest 3S Oculus Quest 3 VR Accessories Grips Cover for VR Touch Controllers Straps Silicone Co",
 "short": "AMZDM Controller Grip for Meta Quest 3S Oculus Quest 3 VR",
 "img": "https://images-na.ssl-images-amazon.com/images/I/61TwYKl3iwL._AC_SL400_.jpg",
 "url": "https://www.amazon.com/dp/B0CJ2PWSWP?tag=steelgames-20",
 "kind": "controller"
+},
+{
+"rank": 26,
+"asin": "B0BXBC26X8",
+"name": "Razer Basilisk V3 X HyperSpeed Customizable Wireless Gaming Mouse, Black | Mechanical Switches Gen-2, 5G Advanced 18K Optical",
+"short": "Razer Basilisk V3 X HyperSpeed Customizable Wireless Gaming",
+"img": "https://images-na.ssl-images-amazon.com/images/I/71jvxQ6NoqL._AC_SL400_.jpg",
+"url": "https://www.amazon.com/dp/B0BXBC26X8?tag=steelgames-20",
+"kind": "mouse"
 },
 {
 "rank": 27,
@@ -211,12 +211,12 @@
 },
 {
 "rank": 29,
-"asin": "B092CB69Q4",
-"name": "Logitech G502 X Plus Wireless RGB Gaming Mouse - Black | Optical Switches, RGB, 13 Buttons , Infinite Scroll Toggle, <130 hr",
-"short": "Logitech G502 X Plus Wireless RGB Gaming Mouse",
-"img": "https://images-na.ssl-images-amazon.com/images/I/611N3puwGTL._AC_SL400_.jpg",
-"url": "https://www.amazon.com/dp/B092CB69Q4?tag=steelgames-20",
-"kind": "mouse"
+"asin": "B0DSMWJD6M",
+"name": "Aula WIN60 HE - 60% Mechanical Gaming Keyboard Wired, Magnetic Switch Hot Swappable, Adjustable Actuation Rapid Trigger Mode,",
+"short": "Aula WIN60 HE",
+"img": "https://images-na.ssl-images-amazon.com/images/I/61Qmeh+O2yL._AC_SL400_.jpg",
+"url": "https://www.amazon.com/dp/B0DSMWJD6M?tag=steelgames-20",
+"kind": "keyboard"
 }
 ]
 }
