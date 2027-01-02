@@ -1,5 +1,5 @@
 {
-"updated": "2027-01-02T13:38:30Z",
+"updated": "2027-01-02T19:25:28Z",
 "source": "Amazon Best Sellers: PC Games & Accessories",
 "items": [
 {
@@ -40,21 +40,21 @@
 },
 {
 "rank": 8,
-"asin": "B0DCBX86VD",
-"name": "Face Cushion Pad for Meta Quest 2 VR Facial Interface Replacement PU Leather Foam for Oculus Quest 2 Vr Cover",
-"short": "Face Cushion Pad for Meta Quest 2 VR Facial Interface",
-"img": "https://images-na.ssl-images-amazon.com/images/I/71PlczXFc8L._AC_SL400_.jpg",
-"url": "https://www.amazon.com/dp/B0DCBX86VD?tag=steelgames-20",
-"kind": "gear"
-},
-{
-"rank": 9,
 "asin": "B0FX3TJ5RX",
 "name": "8Bitdo Ultimate 2C Wireless Controller for Windows PC and Android, with 1000 Hz Polling Rate, Hall Effect Joysticks and Trigg",
 "short": "8Bitdo Ultimate 2C Wireless Controller for Windows PC and",
 "img": "https://images-na.ssl-images-amazon.com/images/I/61t8-7jBzGL._AC_SL400_.jpg",
 "url": "https://www.amazon.com/dp/B0FX3TJ5RX?tag=steelgames-20",
 "kind": "controller"
+},
+{
+"rank": 9,
+"asin": "B0DCBX86VD",
+"name": "Face Cushion Pad for Meta Quest 2 VR Facial Interface Replacement PU Leather Foam for Oculus Quest 2 Vr Cover",
+"short": "Face Cushion Pad for Meta Quest 2 VR Facial Interface",
+"img": "https://images-na.ssl-images-amazon.com/images/I/71PlczXFc8L._AC_SL400_.jpg",
+"url": "https://www.amazon.com/dp/B0DCBX86VD?tag=steelgames-20",
+"kind": "gear"
 },
 {
 "rank": 10,
@@ -94,21 +94,21 @@
 },
 {
 "rank": 16,
-"asin": "B0DR8V899R",
-"name": "8Bitdo Ultimate 2 Wireless Controller for PC, Apple, Steam & Android, Black | TMR Joysticks, Hall/Tactile Triggers, 8Speed 2.",
-"short": "8Bitdo Ultimate 2 Wireless Controller for PC",
-"img": "https://images-na.ssl-images-amazon.com/images/I/718TLhNbG-L._AC_SL400_.jpg",
-"url": "https://www.amazon.com/dp/B0DR8V899R?tag=steelgames-20",
-"kind": "controller"
-},
-{
-"rank": 17,
 "asin": "B0D14N2QZF",
 "name": "AULA F75 Pro Wireless Mechanical Keyboard,75% Hot Swappable Custom Keyboard with Knob,RGB Backlit,Pre-lubed Reaper Switches,S",
 "short": "AULA F75 Pro Wireless Mechanical Keyboard,75% Hot Swappable",
 "img": "https://images-na.ssl-images-amazon.com/images/I/61MC8BK0w0L._AC_SL400_.jpg",
 "url": "https://www.amazon.com/dp/B0D14N2QZF?tag=steelgames-20",
 "kind": "keyboard"
+},
+{
+"rank": 17,
+"asin": "B0DR8V899R",
+"name": "8Bitdo Ultimate 2 Wireless Controller for PC, Apple, Steam & Android, Black | TMR Joysticks, Hall/Tactile Triggers, 8Speed 2.",
+"short": "8Bitdo Ultimate 2 Wireless Controller for PC",
+"img": "https://images-na.ssl-images-amazon.com/images/I/718TLhNbG-L._AC_SL400_.jpg",
+"url": "https://www.amazon.com/dp/B0DR8V899R?tag=steelgames-20",
+"kind": "controller"
 },
 {
 "rank": 18,
@@ -139,6 +139,15 @@
 },
 {
 "rank": 21,
+"asin": "B0HDT94SVJ",
+"name": "GameSir G7 Pro 8K PC Wireless Gaming Controller for Esports - Black | 8000hz Polling Rate, 0.25ms Latency, Gen-2 TMR Anti-dri",
+"short": "GameSir G7 Pro 8K PC Wireless Gaming Controller for Esports",
+"img": "https://images-na.ssl-images-amazon.com/images/I/813woQfLQ2L._AC_SL400_.jpg",
+"url": "https://www.amazon.com/dp/B0HDT94SVJ?tag=steelgames-20",
+"kind": "controller"
+},
+{
+"rank": 22,
 "asin": "B09C13PZX7",
 "name": "Razer Basilisk V3 Customizable RGB Wired Ergonomic Gaming Mouse, Black | Fastest Gaming Mouse Switch, Chroma RGB Lighting, 26",
 "short": "Razer Basilisk V3 Customizable RGB Wired Ergonomic Gaming",
@@ -147,21 +156,12 @@
 "kind": "mouse"
 },
 {
-"rank": 22,
+"rank": 23,
 "asin": "B0FMYGPSP8",
 "name": "EasySMX X05Pro Wireless Gaming Controller for PC, Switch, Android/iOS | Hall Effect Joysticks, Ultra-Quiet Buttons, 2-Stage T",
 "short": "EasySMX X05Pro Wireless Gaming Controller for PC",
 "img": "https://images-na.ssl-images-amazon.com/images/I/71mZ9BA6hpL._AC_SL400_.jpg",
 "url": "https://www.amazon.com/dp/B0FMYGPSP8?tag=steelgames-20",
-"kind": "controller"
-},
-{
-"rank": 23,
-"asin": "B0HDT94SVJ",
-"name": "GameSir G7 Pro 8K PC Wireless Gaming Controller for Esports - Black | 8000hz Polling Rate, 0.25ms Latency, Gen-2 TMR Anti-dri",
-"short": "GameSir G7 Pro 8K PC Wireless Gaming Controller for Esports",
-"img": "https://images-na.ssl-images-amazon.com/images/I/813woQfLQ2L._AC_SL400_.jpg",
-"url": "https://www.amazon.com/dp/B0HDT94SVJ?tag=steelgames-20",
 "kind": "controller"
 },
 {
