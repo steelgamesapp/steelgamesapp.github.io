@@ -1,5 +1,11 @@
 # Daily delta log (newest first, under 10 lines per entry, no secrets: repo is public)
 
+## 2027-01-02
+- Did: daily SEO guide, how to spend a Steam gift card (Jan 2)
+- Changed: guides index, sitemap
+- Decided: none
+- Open: none
+
 ## 2027-01-01
 - Did: daily SEO guide, Steam Deck Verified deals under $10 (Jan 1)
 - Changed: guides index, sitemap
