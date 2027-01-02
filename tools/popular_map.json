@@ -171,6 +171,10 @@
 "id": "236053",
 "title": "God of War"
 },
+"1605140": {
+"skip": "free to play",
+"title": "Insane Town"
+},
 "1623730": {
 "id": "281411",
 "title": "Palworld"
@@ -502,6 +506,10 @@
 "3065800": {
 "id": "305770",
 "title": "Marathon"
+},
+"3121430": {
+"id": "328202",
+"title": "MK-ULTRA Psychic Defense"
 },
 "3156770": {
 "id": "265126",
@@ -839,6 +847,10 @@
 "skip": "adult only",
 "title": "Housewife Simulator"
 },
+"4602110": {
+"id": "344619",
+"title": "Chains of Vithra"
+},
 "4705100": {
 "skip": "free to play",
 "title": "\u65e0\u540d\u4f5c"
@@ -967,6 +979,10 @@
 "id": "343978",
 "title": "Esports Dynasty Manager"
 },
+"5110300": {
+"skip": "free to play",
+"title": "RecycleShopECO"
+},
 "5111470": {
 "skip": "free to play",
 "title": "Dubbed"
@@ -1043,6 +1059,10 @@
 "skip": "adult only",
 "title": "Sweet New Year 2"
 },
+"5402540": {
+"id": "344575",
+"title": "UNFIT"
+},
 "5403550": {
 "skip": "free to play",
 "title": "Runemoor"
@@ -1102,6 +1122,10 @@
 "5527700": {
 "skip": "free to play",
 "title": "DFC : Desktop Football Club"
+},
+"5528050": {
+"skip": "free to play",
+"title": "Iris Studio"
 },
 "552990": {
 "skip": "free to play",
@@ -1219,6 +1243,26 @@
 "skip": "adult only",
 "title": "Don't Trust Her"
 },
+"5632150": {
+"skip": "not a game",
+"title": "Drive Beyond Horizons City AK47"
+},
+"5632160": {
+"skip": "not a game",
+"title": "Drive Beyond Horizons City M4"
+},
+"5632170": {
+"skip": "not a game",
+"title": "Drive Beyond Horizons City Scar"
+},
+"5632180": {
+"skip": "not a game",
+"title": "Drive Beyond Horizons City Shotgun"
+},
+"5632200": {
+"skip": "not a game",
+"title": "Drive Beyond Horizons City SCAR20"
+},
 "5633260": {
 "skip": "free to play",
 "title": "Solitaire After Dark"
@@ -1307,6 +1351,10 @@
 "skip": "free to play",
 "title": "Empty Bed"
 },
+"5714400": {
+"skip": "adult only",
+"title": "Witch Potion Shop"
+},
 "5733780": {
 "skip": "adult only",
 "title": "Lewd Manager : Great North"
@@ -1370,6 +1418,10 @@
 "5781630": {
 "skip": "not a game",
 "title": "FLAKRIG Demo"
+},
+"5788200": {
+"skip": "adult only",
+"title": "The Suffering Madonna \u301cWhen Prayers Become a Lullaby\u301c"
 },
 "5797700": {
 "skip": "free to play",
@@ -1538,6 +1590,10 @@
 "594650": {
 "id": "290324",
 "title": "Hunt: Showdown 1896"
+},
+"5956460": {
+"skip": "not a game",
+"title": "INCORP: GNOME DLC"
 },
 "5973120": {
 "skip": "not a game",
